@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - میثاقِ بنی اسرائیل، حضرت جبرائیلؑ سے دشمنی، واقعہ ہاروت و ماروت | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.covenant-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.enmity-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.harut-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: میثاقِ بنی اسرائیل ==================== -->
+        <div class="part-header">
+            <h2>📜 حصہ اول: میثاقِ بنی اسرائیل — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 83-84)</p>
+        </div>
+
+        <div class="topic-card covenant-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>"میثاق" کے معنی پکے عہد اور مضبوط وعدے کے ہیں۔ اللہ تعالیٰ نے بنی اسرائیل (حضرت یعقوب علیہ السلام کی اولاد) کو فرعون کی غلامی سے نجات دینے اور تورات عطا کرنے کے بعد ان سے ایک تفصیلی اور مضبوط عہد لیا تھا، جسے قرآن مجید میں "میثاقِ بنی اسرائیل" کہا گیا ہے۔ سورہ البقرہ کی <strong>آیت نمبر 83 اور 84</strong> میں اس عہد کی اہم شقیں بیان کی گئی ہیں۔</p>
+
+            <h3>2۔ میثاقِ بنی اسرائیل کی بنیادی شقیں (Points of Covenant)</h3>
+            <p>اس تاریخی عہد کے دو بڑے حصے تھے؛ پہلا حصہ اللہ کے حقوق (حقوق اللہ) پر اور دوسرا حصہ بندوں کے حقوق (حقوق العباد) پر مشتمل تھا:</p>
+            <ul>
+                <li><strong>صرف اللہ کی عبادت (توحید):</strong> عہد کی پہلی اور بنیادی شرط یہ تھی کہ <strong>"لَا تَعْبُدُونَ إِلَّا اللَّهَ"</strong> (تم اللہ کے سوا کسی کی عبادت نہیں کرو گے)۔</li>
+                <li><strong>والدین کے ساتھ حسنِ سلوک:</strong> توحید کے فوراً بعد اللہ نے والدین کے ساتھ بھلائی اور اچھا برتاؤ کرنے کا حکم دیا۔</li>
+                <li><strong>رشتہ داروں، یتیموں اور مسکینوں کی مدد:</strong> معاشرے کے کمزور طبقوں یعنی قریبی رشتہ داروں، بے سہارا یتیم بچوں اور غریب مسکینوں کے حقوق کا خیال رکھنا اور ان کی مالی و اخلاقی مدد کرنا اس عہد کا حصہ تھا۔</li>
+                <li><strong>لوگوں سے اچھی بات کہنا:</strong> اللہ نے حکم دیا کہ <strong>"وَقُولُوا لِلنَّاسِ حُسْنًا"</strong> (اور لوگوں سے بھلی/اچھی بات کہنا)۔ یعنی گفتگو میں نرمی اور اچھے اخلاق کا مظاہرہ کرنا۔</li>
+                <li><strong>نماز اور زکوٰۃ کی پابندی:</strong> بدنی عبادت میں نماز قائم کرنے اور مالی عبادت میں زکوٰۃ ادا کرنے کا پکا وعدہ لیا گیا۔</li>
+                <li><strong>خون ریزی اور جلاوطنی کی ممانعت (آیت 84):</strong> آپس میں ایک دوسرے کا خون نہ بہانے (قتل نہ کرنے) اور اپنے ہی بھائی بندوں کو ان کے گھروں سے نہ نکالنے (جلاوطن نہ کرنے) کا سخت عہد لیا گیا تھا۔</li>
+            </ul>
+
+            <h3>3۔ بنی اسرائیل کا رویہ اور انجام</h3>
+            <div class="point-item">
+                <p>اللہ تعالیٰ فرماتا ہے کہ بنی اسرائیل نے اس پکے وعدے کے بعد نافرمانی کی: <em>"پھر تم میں سے چند لوگوں کے سوا سب (اس عہد سے) پھر گئے اور تم روگردانی کرنے والے ہی ہو"</em>۔ انہوں نے حقوق اللہ اور حقوق العباد دونوں کو پامال کیا، جس کی وجہ سے وہ اللہ کی رحمت اور فضیلت سے محروم ہو گئے۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ دوم: بنی اسرائیل کی حضرت جبرائیلؑ کے ساتھ دشمنی ==================== -->
+        <div class="part-header">
+            <h2>⚡ حصہ دوم: بنی اسرائیل کی حضرت جبرائیلؑ کے ساتھ دشمنی — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 97-98)</p>
+        </div>
+
+        <div class="topic-card enmity-card">
+            <h3>1۔ پس منظر (Background)</h3>
+            <p>جب نبی کریم ﷺ مدینہ منورہ تشریف لائے، تو مدینہ کے یہودی آپ ﷺ کا امتحان لینے کے لیے مختلف سوالات پوچھا کرتے تھے۔ ایک مرتبہ یہودیوں کے بڑے عالم (عبداللہ بن صوریا) نے آپ ﷺ سے پوچھا کہ آپ کے پاس آسمان سے وحی لے کر کون سا فرشتہ آتا ہے؟ رسول اللہ ﷺ نے فرمایا کہ میرے پاس <strong>حضرت جبرائیل علیہ السلام</strong> وحی لے کر آتے ہیں۔ یہ سن کر یہودیوں نے کہا کہ پھر ہم آپ پر ایمان نہیں لا سکتے، کیونکہ جبرائیلؑ ہمارا دشمن ہے۔</p>
+
+            <h3>2۔ یہودیوں کی دشمنی کی وجہ</h3>
+            <div class="point-item">
+                <p>یہودیوں کا اعتراض یہ تھا کہ حضرت جبرائیلؑ ہمیشہ عذاب، جنگ اور سخت احکام لے کر نازل ہوتے ہیں، اور انہوں نے ہی ہماری سلطنتوں کو تباہ کیا۔ (ان کا ایک حسد یہ بھی تھا کہ حضرت جبرائیلؑ وحی بنی اسرائیل کے بجائے بنو اسماعیل یعنی حضرت محمد ﷺ پر کیوں لے آئے)۔ یہودی کہتے تھے کہ اگر آپ کے پاس حضرت میکائیل علیہ السلام وحی لاتے (جو بارش اور رزق کے فرشتے ہیں)، تو ہم ایمان لے آتے۔</p>
+            </div>
+
+            <h3>3۔ قرآنی جواب اور انجام (سورہ البقرہ: 97-98)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 97)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "(اے نبی!) آپ کہہ دیجیے کہ جو شخص جبرائیل کا دشمن ہو (وہ یاد رکھے کہ) اس نے تو اس قرآن کو اللہ کے حکم سے آپ کے دل پر نازل کیا ہے..."</p>
+
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 98)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                مَن كَانَ عَدُوًّا لِّلَّهِ وَمَلَائِكَتِهِ وَرُسُلِهِ وَجِبْرِيلَ وَمِيكَالَ فَإِنَّ اللَّهَ عَدُوٌّ لِّلْكَافِرِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "جو کوئی اللہ کا، اس کے فرشتوں کا، اس کے رسولوں کا، اور جبرائیل و میکائیل کا دشمن ہو، تو بیشک اللہ بھی ایسے کافروں کا دشمن ہے۔"</p>
+            
+            <div class="important-note">
+                <p><strong>📌 حاصلِ کلام:</strong> فرشتوں کی اپنی کوئی مرضی نہیں ہوتی، وہ صرف اللہ کے حکم کی تعمیل کرتے ہیں۔ لہٰذا، حضرت جبرائیلؑ سے دشمنی دراصل خود اللہ تعالیٰ سے دشمنی اور کھلا کفر ہے۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ سوم: واقعۂ ہاروت و ماروت (بابل کا جادو) ==================== -->
+        <div class="part-header">
+            <h2>🔮 حصہ سوم: واقعۂ ہاروت و ماروت (بابل کا جادو) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 102)</p>
+        </div>
+
+        <div class="topic-card harut-card">
+            <h3>1۔ واقعے کا پس منظر (Historical Background)</h3>
+            <p>حضرت سلیمان علیہ السلام کے زمانے میں عراق کے شہر <strong>بابل (Babylon)</strong> میں جادو گری بہت زیادہ پھیل گئی تھی۔ یہودی اپنے انبیاء کی کتابوں اور تورات کو چھوڑ کر جادو ٹونے کے پیچھے لگ گئے تھے۔ وہ یہ جھوٹا پروپیگنڈا کرتے تھے کہ (نعوذ باللہ) حضرت سلیمان علیہ السلام جادو کے زور پر حکومت کرتے تھے۔ اللہ نے ان کے اس جھوٹ کی تردید فرمائی کہ سلیمانؑ نے کوئی کفر یا جادو نہیں کیا، بلکہ جادو شیطانوں کا کام تھا۔</p>
+
+            <h3>2۔ ہاروت اور ماروت کون تھے؟</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 102)</div>
+            <p>عوام کو آزمائش میں ڈالنے اور جادو و معجزے کا فرق سمجھانے کے لیے اللہ تعالیٰ نے بابل کے شہر میں دو فرشتے بھیجے جن کے نام <strong>ہاروت اور ماروت</strong> تھے۔ وہ انسانی شکل میں لوگوں کے درمیان رہتے تھے۔</p>
+
+            <h3>3۔ جادو سکھانے کا طریقہ اور آزمائش</h3>
+            <p>وہ فرشتے لوگوں کو جادو کا علم سکھاتے تھے، لیکن وہ علم سکھانے سے پہلے لوگوں کو واضح طور پر خبردار کر دیتے تھے:</p>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ...
+            </div>
+            <p><strong>ترجمہ:</strong> "ہم تو صرف ایک آزمائش (امتحان) ہیں، پس تم (جادو سیکھ کر اور اس پر عمل کر کے) کافر مت بنو..."</p>
+            <p>لیکن لوگ اس کے باوجود ان سے ایسا جادو سیکھتے تھے جس کے ذریعے <strong>میاں اور بیوی کے درمیان جدائی اور دشمنی</strong> ڈال دی جائے۔</p>
+
+            <h3>4۔ واقعے سے ملنے والے اہم اسباق اور عقائد</h3>
+            <ul>
+                <li><strong>جادو نقصان نہیں پہنچا سکتا جب تک اللہ نہ چاہے:</strong> قرآن مجید نے واضح فرما دیا کہ جادوگر اپنے جادو سے کسی کا کچھ نہیں بگاڑ سکتے جب تک کہ اللہ کا اذن (حکم یا مشیت) شامل نہ ہو: <strong>"وَمَا هُم بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ"</strong>۔ یعنی نفع اور نقصان کا اصل مالک صرف اللہ ہے۔</li>
+                <li><strong>جادو سیکھنے کا انجام:</strong> جادو کا سیکھنا اور کرنا دنیا اور آخرت کو برباد کر دیتا ہے۔ اللہ فرماتا ہے کہ وہ ایسی چیز سیکھتے تھے جو انہیں نقصان پہنچائے اور فائدہ نہ دے، اور جادو کرنے والوں کا آخرت میں کوئی حصہ نہیں ہے۔</li>
+            </ul>
+            <div class="point-item">
+                <p><strong>📖 عبرت:</strong> یہ واقعہ ہمیں سکھاتا ہے کہ علم اور طاقت انسان کے لیے آزمائش ہوتی ہے۔ بابل کے لوگوں نے فرشتوں کی تنبیہ کو نظرانداز کر کے اپنی عاقبت خراب کر لی۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ میثاقِ بنی اسرائیل میں 6 شقیں، حضرت جبرائیلؑ کی دشمنی میں آیت 97-98 کا ترجمہ اور حاصل کلام، اور ہاروت و ماروت میں جادو کے متعلق دو اہم عقائد ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - میثاقِ بنی اسرائیل، حضرت جبرائیلؑ سے دشمنی، واقعہ ہاروت و ماروت | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - توحید کے دلائل، اعجاز قرآن، قرآنی تمثیلات، قصہ آدم و ابلیس | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.tawheed-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.quran-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.parables-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+        .topic-card.adam-card { border-right-color: #95d5b2; background: linear-gradient(135deg, #ffffff, #f0f9ea); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">40 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(چار حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: توحید کے دلائل ==================== -->
+        <div class="part-header">
+            <h2>🕋 حصہ اول: توحید کے دلائل — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 21, 22, 164)</p>
+        </div>
+
+        <div class="topic-card tawheed-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>"توحید" کا مطلب ہے اللہ تعالیٰ کو اپنی ذات، صفات اور حقوقِ عبادت میں اکیلا اور واحد ماننا۔ سورہ البقرہ میں اللہ تعالیٰ نے کائنات کے مادی اور عقلی حقائق کو سامنے رکھ کر انسان کو توحید کی دعوت دی ہے۔ سورہ البقرہ کی <strong>آیت نمبر 21، 22 اور 164</strong> اس سلسلے میں بنیادی اہمیت کی حامل ہیں۔</p>
+
+            <h3>2۔ کائنات اور فطرت سے توحید کے دلائل (Evidences)</h3>
+            <ul>
+                <li><strong>تخلیقِ انسانی (The Creation of Humans):</strong> اللہ فرماتا ہے: <strong>"يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِن قَبْلِكُمْ..."</strong> (اے لوگو! اپنے اس رب کی عبادت کرو جس نے تمہیں اور تم سے پہلے لوگوں کو پیدا کیا)۔ عدم (کچھ نہ ہونے) سے وجود میں لانے والی ذات صرف اللہ کی ہے، لہٰذا عبادت کا حقدار بھی وہی ہے۔</li>
+                <li><strong>زمین و آسمان کا نظام:</strong> اللہ نے زمین کو انسان کے لیے بچھونا (فرش) بنایا اور آسمان کو ایک محفوظ چھت بنایا۔ کائنات کا یہ توازن خود گواہی دیتا ہے کہ اس کا بنانے والا ایک ہی ہے۔</li>
+                <li><strong>بارش اور رزق کا انتظام:</strong> آسمان سے پانی برسا کر مردہ زمین سے ہر قسم کے پھل اور غلہ اگانا، جو انسانوں اور جانوروں کی غذا بنتے ہیں۔ یہ صفت کسی بت یا انسان میں نہیں ہو سکتی۔</li>
+                <li><strong>لیل و نہار کا اختلاف (آیت 164):</strong> دن اور رات کا اپنے مقررہ وقت پر آنا اور جانا، سمندروں میں انسانوں کے فائدے کے لیے کشتیوں کا چلنا، اور ہواؤں کا رخ بدل بدل کر چلنا۔ یہ پورا مربوط نظام (Ecosystem) ایک اکیلے ناظمِ کائنات کا پتہ دیتا ہے۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: اعجازِ قرآن ==================== -->
+        <div class="part-header">
+            <h2>📖 حصہ دوم: اعجازِ قرآن (The Miracle of Quran) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 23-24)</p>
+        </div>
+
+        <div class="topic-card quran-card">
+            <h3>1۔ اعجاز کا مفہوم (Meaning of Inimitability)</h3>
+            <p>"اعجاز" کے معنی عاجز کر دینے کے ہیں۔ اعجازِ قرآن سے مراد یہ ہے کہ قرآن مجید اللہ کا ایسا معجزہ ہے کہ پوری کائنات مل کر بھی اس جیسی ایک سورت یا آیت بنانے سے بالکل عاجز (قاصر) ہے۔</p>
+
+            <h3>2۔ منکرینِ قرآن کو کھلا چیلنج (The Quranic Challenge)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 23-24)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَإِن كُنتُمْ فِي رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ وَادْعُوا شُهَدَاءَكُم مِّن دُونِ اللَّهِ إِن كُنتُمْ صَادِقِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "اور اگر تم اس کلام کے بارے میں کسی شک میں ہو جو ہم نے اپنے بندے پر نازل کیا ہے، تو اس جیسی ایک ہی سورت بنا لاؤ، اور اللہ کے سوا اپنے تمام مددگاروں کو بلا لو اگر تم سچے ہو!"</p>
+
+            <h3>3۔ قرآن کے معجزہ ہونے کے پہلو</h3>
+            <ul>
+                <li><strong>فصاحت و بلاغت:</strong> اس دور کے عرب اپنی زبان دانی پر ناز کرتے تھے اور دوسروں کو "عجمی" (گونگا) کہتے تھے، لیکن قرآن کے الفاظ، اسلوب اور بحر کے سامنے بڑے بڑے عرب شعراء گھٹنے ٹیکنے پر مجبور ہو گئے۔</li>
+                <li><strong>غیب کی خبریں:</strong> قرآن نے ماضی کی قوموں کے وہ سچے واقعات بیان کیے جن کا علم کسی انسان کو نہیں تھا، اور مستقبل کی ایسی پیشگوئیاں کیں جو حرف بہ حرف سچ ثابت ہوئیں۔</li>
+                <li><strong>تضاد سے پاک ہونا:</strong> انسان کی لکھی ہوئی کتاب میں وقت کے ساتھ خامیاں نکلتی ہیں، لیکن قرآن میں کوئی ایک بھی تضاد یا سائنسی و عقلی غلطی موجود نہیں ہے۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: قرآنی تمثیلات کی حقیقت ==================== -->
+        <div class="part-header">
+            <h2>💡 حصہ سوم: قرآنی تمثیلات کی حقیقت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 17-20, 26)</p>
+        </div>
+
+        <div class="topic-card parables-card">
+            <h3>1۔ تمثیل کا مفہوم اور مقصد (Purpose of Parables)</h3>
+            <p>"تمثیل" کے معنی مثال دینے کے ہیں۔ قرآن مجید میں اللہ تعالیٰ گہرے روحانی اور عقلی حقائق کو عام انسانوں کے فہم کے قریب لانے کے لیے روزمرہ کی زندگی سے مثالیں (Parables) پیش کرتا ہے۔ سورہ البقرہ میں منافقین، کافروں اور اعمالِ صالحہ کی تفہیم کے لیے کئی مثالیں دی گئی ہیں۔</p>
+
+            <h3>2۔ سورہ البقرہ کی چند اہم مثالیں</h3>
+            <ul>
+                <li><strong>آگ جلانے والے کی مثال (آیت 17):</strong> منافقین کی مثال اس شخص جیسی ہے جس نے اندھیری رات میں آگ جلائی، ماحول روشن ہوا تو اللہ نے اس کی روشنی چھین لی اور وہ اندھیروں میں بھٹکتا رہ گیا۔ یعنی منافق کلمہ پڑھ کر دنیا میں تو فائدے اٹھا لیتا ہے، لیکن آخرت میں اس کا ایمان غائب ہو جاتا ہے۔</li>
+                <li><strong>آسمانی بارش کی مثال (آیت 19):</strong> منافقین کی ایک اور مثال اس بارش جیسی ہے جس میں اندھیرے، گرج اور چمک ہو۔ وہ موت کے ڈر سے کڑک سن کر کانوں میں انگلیاں ٹھونس لیتے ہیں۔ یعنی اسلام کے احکام اور جہاد ان پر بھاری گزرتے ہیں۔</li>
+                <li><strong>مچھر کی مثال (آیت 26):</strong> جب قرآن میں مکھی اور مکڑی کی مثالیں بیان ہوئیں، تو کفار نے تمسخر اڑایا کہ اللہ اتنی حقیر چیزوں کی مثالیں کیوں دیتا ہے؟ اس پر اللہ نے فرمایا: <strong>"إِنَّ اللَّهَ لَا يَسْتَحْيِي أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا..."</strong> (بیشک اللہ اس بات سے نہیں شرماتا کہ مچھر یا اس سے بھی بڑھ کر کسی چیز کی مثال بیان فرمائے)۔</li>
+            </ul>
+
+            <h3>3۔ تمثیلات کی اصل حقیقت اور حکمت</h3>
+            <div class="important-note">
+                <p><strong>ہدایت اور گمراہی کا ذریعہ:</strong> اللہ واضح فرماتا ہے کہ ان مثالوں کے ذریعے مومنین کے ایمان میں اضافہ ہوتا ہے کیونکہ وہ کائنات کی ہر چیز میں الٰہی حکمت دیکھتے ہیں، جبکہ فاسق اور کافر اپنی کج عقلی کی وجہ سے اعتراضات کر کے مزید گمراہ ہو جاتے ہیں (<strong>"يُضِلُّ بِهِ كَثِيرًا وَيَهْدِي بِهِ كَثِيرًا"</strong>)۔</p>
+                <p>مثال کا مقصد مادی سائز نہیں ہوتا، بلکہ بات کی گہرائی کو سمجھانا ہوتا ہے۔ ایک مچھر کی ساخت میں بھی اللہ کی ویسی ہی قدرت جھلکتی ہے جیسی ہاتھی یا آسمانوں کی تخلیق میں۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ چہارم: قصہ آدمؑ و ابلیس ==================== -->
+        <div class="part-header">
+            <h2>👤 حصہ چہارم: قصہ آدمؑ و ابلیس — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 30-39)</p>
+        </div>
+
+        <div class="topic-card adam-card">
+            <h3>1۔ انسان کی تخلیق کا فیصلہ اور فرشتوں کا اندیشہ</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 30)</div>
+            <p>اللہ تعالیٰ نے جب زمین پر اپنا نائب (خلیفہ) بھیجنے کا ارادہ فرمایا، تو فرشتوں کے سامنے اس کا اظہار کیا: <strong>"إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً"</strong>۔</p>
+            <div class="point-item">
+                <p>فرشتوں نے انسانی جبلت کے پیشِ نظر اپنا ایک اندیشہ ظاہر کیا کہ کیا تو زمین پر ایسی مخلوق بنائے گا جو وہاں فساد پھیلائے گی اور خون بہائے گی؟ حالانکہ ہم تیری تسبیح و تقدیس بیان کرتے ہیں۔ اللہ نے فرمایا: <strong>"إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ"</strong> (بیشک میں وہ جانتا ہوں جو تم نہیں جانتے)۔</p>
+            </div>
+
+            <h3>2۔ حضرت آدم علیہ السلام کی علمی برتری</h3>
+            <p>اللہ نے فرشتوں پر انسان کی فضیلت ثابت کرنے کے لیے حضرت آدمؑ کو تمام اشیاء کے نام (علمِ اسماء/Knowledge) سکھا دیے، اور پھر وہ چیزیں فرشتوں کے سامنے پیش کر کے ان کے نام پوچھے تو فرشتے عاجز آ گئے۔ جب حضرت آدمؑ نے ان سب کے نام بتا دیے، تو انسان کی <strong>علمی برتری</strong> ثابت ہو گئی۔</p>
+
+            <h3>3۔ سجدے کا حکم اور ابلیس کا تکبر (The Rejection of Iblis)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 34)</div>
+            <p>اللہ تعالیٰ نے فرشتوں اور وہاں موجود جنات کے سردار (ابلیس) کو حکم دیا کہ آدم کو سجدہ (سجدۂ تعظیمی) کرو۔</p>
+            <div class="important-note">
+                <p>تمام فرشتوں نے سجدہ کیا لیکن ابلیس (شیطان) نے انکار کر دیا: <strong>"أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ"</strong> (اس نے انکار کیا اور تکبر کیا اور وہ کافروں میں سے ہو گیا)۔ ابلیس کا کہنا تھا کہ میں آگ سے بنا ہوں اور آدم مٹی سے، اس لیے میں اس سے افضل ہوں۔ اس تکبر کی وجہ سے وہ ہمیشہ کے لیے مردود بارگاہ ہو گیا۔</p>
+            </div>
+
+            <h3>4۔ جنت میں رہائش، لغزش اور زمین پر ہبوط (Descent to Earth)</h3>
+            <p>اللہ نے حضرت آدمؑ اور حضرت حواؑ کو جنت میں بسایا اور ہر چیز کھانے کی اجازت دی، سوائے ایک مخصوص درخت کے۔</p>
+            <ul>
+                <li>ابلیس نے حسد کی وجہ سے انہیں ورغلایا اور اس درخت کا پھل کھلوا کر ان سے لغزش کروا دی۔ جیسے ہی انہوں نے پھل کھایا، ان کا جنتی لباس اتر گیا اور انہیں اپنی غلطی کا احساس ہوا۔</li>
+                <li>انہوں نے اللہ سے توبہ کی، اللہ نے کلماتِ توبہ سکھائے اور ان کی توبہ قبول کر لی۔ تاہم، زمین کی خلافت کا اصل منصوبہ پورا کرنے کے لیے اللہ نے حکم دیا کہ اب تم سب زمین پر اتر جاؤ (ہبوط)۔ وہاں جو میری طرف سے آنے والی ہدایت کی پیروی کرے گا، اسے نہ کوئی خوف ہوگا اور نہ وہ غمگین ہوں گے۔</li>
+            </ul>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: چاروں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ توحید کے چار دلائل، اعجاز قرآن میں چیلنج اور تین پہلو، تمثیلات میں تین مثالیں اور قصہ آدمؑ میں علمی برتری، تکبر اور ہبوط ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - توحید کے دلائل، اعجاز قرآن، قرآنی تمثیلات، قصہ آدم و ابلیس | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

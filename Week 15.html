@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - 30 نمبر (آیت الکرسی، حضرت ابراہیمؑ کا مکالمہ، صدقات کے اصول) | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .part-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .part-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .part-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .part-card.ayat-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .part-card.ibrahim-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .part-card.sadaqat-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        .hadith-box {
+            background: #f4fae8;
+            padding: 0.7rem 1.2rem;
+            border-radius: 18px;
+            margin: 0.8rem 0;
+            border-right: 3px solid #95d5b2;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: آیت الکرسی ==================== -->
+        <div class="part-header">
+            <h2>📖 حصہ اول: آیت الکرسی کی فضیلت و اہمیت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 255)</p>
+        </div>
+
+        <div class="part-card ayat-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>آیت الکرسی سورہ البقرہ کی <strong>آیت نمبر 255</strong> ہے۔ یہ قرآن مجید کی عظیم ترین اور سب سے زیادہ فضیلت والی آیت ہے، کیونکہ اس میں اللہ تعالیٰ کی توحید، اس کی ذات، صفات، قدرت اور بادشاہت کا ایسا جامع ذکر ہے جو پورے قرآن میں کسی اور جگہ ایک ساتھ نہیں ملتا۔</p>
+
+            <h3>2۔ آیت الکرسی کی اہمیت (قرآنی مضامین کی روشنی میں)</h3>
+            <p>اس آیت میں اللہ تعالیٰ کی 10 بنیادی صفات بیان کی گئی ہیں جو عقیدہ توحید کو مضبوط کرتی ہیں:</p>
+            <ul>
+                <li><strong>اللہ کی حیات اور قیومیت:</strong> وہ 'حیّ' (ہمیشہ زندہ رہنے والا) اور 'قیوم' (ساری کائنات کو سنبھالنے والا) ہے۔</li>
+                <li><strong>کمزوریوں سے پاک ذات:</strong> اسے نہ اونگھ (سستی) آتی ہے اور نہ نیند۔ وہ ہر وقت بیدار اور نگہبان ہے۔</li>
+                <li><strong>کامل ملکیت:</strong> زمین اور آسمانوں میں جو کچھ بھی ہے، سب اسی کا ہے۔</li>
+                <li><strong>اذنِ الٰہی (شفاعت):</strong> اللہ کی اجازت کے بغیر کوئی اس کے سامنے کسی کی سفارش نہیں کر سکتا۔</li>
+                <li><strong>لامحدود علم:</strong> وہ انسانوں کے ماضی، حال، مستقبل اور ہر چھپی و کھلی بات کو جانتا ہے۔</li>
+                <li><strong>وسیع حکومت:</strong> اس کی "کرسی" (قدرت و سلطنت) نے تمام آسمانوں اور زمین کو اپنے گھیرے میں لے رکھا ہے۔</li>
+                <li><strong>تھکن سے پاک:</strong> زمین و آسمان کی حفاظت کرنا اس کے لیے ذرا بھی مشکل کام نہیں۔</li>
+            </ul>
+
+            <h3>3۔ احادیث کی روشنی میں فضیلت (Hadith References)</h3>
+            <div class="hadith-box">
+                <p>📚 <strong>قرآن کی عظیم ترین آیت:</strong> نبی کریم ﷺ نے حضرت ابی بن کعبؓ سے پوچھا کہ قرآن کی سب سے عظیم آیت کون سی ہے؟ انہوں نے عرض کیا: "آیت الکرسی"۔ آپ ﷺ نے فرمایا: "اے ابو المنذر! تمہیں تمہارا علم مبارک ہو" (صحیح مسلم)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>جنت میں داخلے کا ذریعہ:</strong> رسول اللہ ﷺ نے فرمایا: "جس شخص نے ہر فرض نماز کے بعد آیت الکرسی پڑھی، اس کے اور جنت میں داخل ہونے کے درمیان صرف موت کا فاصلہ ہے" (نسائی)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>شیطان سے حفاظت:</strong> رات کو سوتے وقت آیت الکرسی پڑھنے سے اللہ کی طرف سے ایک فرشتہ ساری رات انسان کی حفاظت کرتا ہے اور شیطان اس کے قریب نہیں آتا (صحیح بخاری)۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ دوم: حضرت ابراہیم علیہ السلام کا مکالمہ ==================== -->
+        <div class="part-header">
+            <h2>🕊️ حصہ دوم: حضرت ابراہیم علیہ السلام کا مکالمہ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 258، 260)</p>
+        </div>
+
+        <div class="part-card ibrahim-card">
+            <h3>1۔ پس منظر (Background)</h3>
+            <p>سورہ البقرہ (آیت 258 اور 260) میں حضرت ابراہیم علیہ السلام کے دو اہم مکالمے (Discussions) بیان کیے گئے ہیں۔ ایک مکالمہ وقت کے ظالم اور متکبر بادشاہ <strong>نمرود</strong> کے ساتھ ہے (جس نے خدائی کا دعویٰ کیا تھا) اور دوسرا مکالمہ (درخواست) خود <strong>اللہ تعالیٰ</strong> کے ساتھ ہے، جو ایمان کے اطمینان کے لیے تھا۔</p>
+
+            <h3>2۔ پہلا مکالمہ: نمرود کے ساتھ مناظرہ (آیت 258)</h3>
+            <p>جب نمرود نے حضرت ابراہیمؑ سے کہا کہ تمہارا رب کون ہے؟ تو دونوں کے درمیان یہ مکالمہ ہوا:</p>
+            <ul>
+                <li><strong>حضرت ابراہیمؑ کی پہلی دلیل:</strong> انہوں نے فرمایا: <em>"میرا رب وہ ہے جو زندگی دیتا ہے اور موت دیتا ہے"</em>۔</li>
+                <li><strong>نمرود کا جاہلانہ جواب:</strong> نمرود نے دو قیدی بلائے؛ ایک کو قتل کروا دیا اور ایک کو آزاد کر دیا اور کہنے لگا: <em>"دیکھو، زندگی اور موت تو میرے ہاتھ میں بھی ہے"</em>۔</li>
+                <li><strong>حضرت ابراہیمؑ کی دندان شکن دلیل:</strong> آپؑ نے فرمایا: <strong>"میرا اللہ سورج کو مشرق سے نکالتا ہے، تو ذرا اسے مغرب سے نکال کر دکھا!"</strong></li>
+                <li><strong>نتیجہ:</strong> یہ سنتے ہی وہ کافر بادشاہ متبہت (حیران و لاجواب) رہ گیا اور اس کی بولتی بند ہو گئی۔</li>
+            </ul>
+
+            <h3>3۔ دوسرا مکالمہ: اللہ تعالیٰ کے ساتھ (پرندوں کا واقعہ - آیت 260)</h3>
+            <p>حضرت ابراہیم علیہ السلام نے عرض کیا: <em>"اے میرے رب! مجھے دکھا کہ تو مردوں کو کیسے زندہ کرے گا؟"</em></p>
+            <ul>
+                <li><strong>اللہ کا سوال:</strong> اللہ نے فرمایا: <em>"کیا تمہیں ایمان نہیں؟"</em></li>
+                <li><strong>ابراہیمؑ کا جواب:</strong> <em>"ایمان تو ہے، لیکن میں دل کا اطمینان (عین الیقین) چاہتا ہوں"</em>۔</li>
+                <li><strong>اللہ کا حکم:</strong> چار پرندے لو، انہیں ذبح کر کے ان کے ذرات پہاڑوں پر رکھ دو، پھر انہیں آواز دو، وہ تمہاری طرف دوڑتے ہوئے آئیں گے۔</li>
+                <li><strong>نتیجہ:</strong> حضرت ابراہیمؑ نے ایسا ہی کیا اور پرندے زندہ ہو کر آپؑ کے پاس آ گئے۔ اس سے آپؑ کے دل کو کامل اطمینان مل گیا۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: صدقات کے اصول ==================== -->
+        <div class="part-header">
+            <h2>🤝 حصہ سوم: صدقات کے اصول — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 261-274)</p>
+        </div>
+
+        <div class="part-card sadaqat-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>اسلام میں غریبوں کی مدد کرنے اور اللہ کی راہ میں مال خرچ کرنے (انفاق فی سبیل اللہ) پر بہت زور دیا گیا ہے۔ لیکن سورہ البقرہ (خصوصاً آیات 261 سے 274) میں اللہ تعالیٰ نے صدقہ قبول ہونے اور اس کا ثواب پانے کے لیے کچھ <strong>بنیادی اصول اور ضابطے</strong> مقرر فرمائے ہیں۔</p>
+
+            <h3>2۔ صدقے کے 5 بڑے قرآنی اصول (Principles of Charity)</h3>
+
+            <h3>الف) اخلاصِ نیت (صرف اللہ کی رضا)</h3>
+            <p>صدقہ صرف اور صرف اللہ تعالیٰ کو خوش کرنے کے لیے دیا جائے۔ اس میں نام و نمود، شہرت، دکھاوا (ریاکاری) یا دنیاوی فائدے کا لالچ بالکل نہ ہو۔ قرآن کہتا ہے کہ دکھاوے کا صدقہ اس چٹان کی طرح ہے جس پر مٹی ہو اور تیز بارش اسے بالکل صاف کر دے (یعنی اس کا کوئی ثواب نہیں ملتا)۔</p>
+
+            <h3>ب) احسان نہ جتانا اور تکلیف نہ پہنچانا</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 264)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                لَا تُبْطِلُوا صَدَقَاتِكُم بِالْمَنِّ وَالْأَذَىٰ
+            </div>
+            <p><strong>ترجمہ:</strong> "اپنے صدقات کو احسان جتا کر اور تکلیف پہنچا کر برباد نہ کرو۔"</p>
+            <p>صدقہ دینے کے بعد غریب پر احسان نہ جتایا جائے اور نہ ہی اسے کوئی تکلیف یا طعنہ دیا جائے۔</p>
+
+            <h3>ج) حلال اور پاکیزہ کمائی</h3>
+            <p>اللہ کی راہ میں جو مال دیا جائے وہ بالکل حلال ذرائع سے کمایا گیا ہو۔ حرام مال سے دیا گیا صدقہ اللہ کے ہاں قبول نہیں ہوتا۔</p>
+
+            <h3>د) بہترین اور پسندیدہ چیز کا صدقہ</h3>
+            <p>انسان اللہ کی راہ میں وہ چیز دے جو اچھی اور کام کی ہو، نہ کہ اپنی فالتو، ردی، ٹوٹی ہوئی یا گھٹیا چیزیں غریبوں کو دے۔ قرآن فرماتا ہے: <em>"تم نیکی کو ہرگز نہیں پا سکتے جب تک اپنی پسندیدہ چیزوں میں سے خرچ نہ کرو"</em>۔</p>
+
+            <h3>ہ) عزتِ نفس کا خیال (خفیہ صدقہ)</h3>
+            <p>مستحقین کی عزتِ نفس کا پورا خیال رکھا جائے۔ اگرچہ علانیہ (سب کے سامنے) صدقہ دینا بھی جائز ہے، لیکن قرآن کہتا ہے کہ <strong>چپکے سے (خفیہ طور پر) غریبوں کو دینا سب سے بہترین طریقہ ہے</strong>، تاکہ لینے والے کو شرمندگی نہ ہو۔</p>
+
+            <h3>3۔ صدقے کا اجر و ثواب</h3>
+            <p>اللہ تعالیٰ نے فرمایا کہ جو ان اصولوں کے مطابق خرچ کرتا ہے، اس کے صدقے کی مثال اس دانے جیسی ہے جس سے سات بالیاں نکلیں اور ہر بالی میں سو دانے ہوں (یعنی اللہ ایک روپے کے بدلے <strong>سات سو گنا یا اس سے بھی زیادہ</strong> بڑھا کر اجر عطا فرماتا ہے)۔</p>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ آیت الکرسی کی 10 صفات، نمرود کے ساتھ مکالمہ، پرندوں والا واقعہ، اور صدقات کے 5 اصول ضرور لکھیں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - 30 نمبر (آیت الکرسی، حضرت ابراہیمؑ کا مکالمہ، صدقات کے اصول) | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

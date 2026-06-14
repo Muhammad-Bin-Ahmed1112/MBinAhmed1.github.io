@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - سود، قرض کے مسائل، بھول چوک کی دعا | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section, .point-item {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.riba-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.qard-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.dua-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        .hadith-box {
+            background: #f4fae8;
+            padding: 0.7rem 1.2rem;
+            border-radius: 18px;
+            margin: 0.8rem 0;
+            border-right: 3px solid #95d5b2;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: سود خوری کے نقصانات اور سود خوروں کے خلاف اعلانِ جنگ ==================== -->
+        <div class="part-header">
+            <h2>💰 حصہ اول: سود خوری کے نقصانات اور سود خوروں کے خلاف اعلانِ جنگ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 275-279)</p>
+        </div>
+
+        <div class="topic-card riba-card">
+            <h3>1۔ سود کا مفہوم (Meaning of Riba)</h3>
+            <p>سود کو عربی میں "ربوا" کہتے ہیں، جس کا لغوی معنی "زیادتی یا بڑھنا" ہے۔ شریعت میں قرض پر طے شدہ مدت کے بدلے جو لازمی اضافہ یا نفع وصول کیا جاتا ہے، اسے سود کہتے ہیں۔ اسلام میں سود کو قطعی حرام قرار دیا گیا ہے۔</p>
+
+            <h3>2۔ سود خوری کے نقصانات (Disadvantages of Usury/Interest)</h3>
+            <p>سورہ البقرہ (آیات 275 سے 276) کی روشنی میں سود کے انفرادی اور اجتماعی نقصانات درج ذیل ہیں:</p>
+            <ul>
+                <li><strong>روحانی اور نفسیاتی نقصان (پاگل پن):</strong> قرآن مجید فرماتا ہے کہ سود کھانے والے قیامت کے دن اس شخص کی طرح اٹھیں گے جسے شیطان نے چھو کر مخبط الحواس (پاگل) بنا دیا ہو۔ سود خور دنیا میں بھی ہر وقت مال کی ہوس اور لالچ میں ذہنی مریض بنا رہتا ہے۔</li>
+                <li><strong>برکت کا خاتمہ:</strong> اللہ تعالیٰ کا واضح قانون ہے: <strong>"يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ"</strong> (اللہ سود کو مٹاتا ہے اور صدقات کو بڑھاتا ہے)۔ سودی مال ظاہری طور پر کتنا ہی زیادہ کیوں نہ لگے، اللہ اس سے برکت، سکون اور عافیت ختم کر دیتا ہے۔</li>
+                <li><strong>معاشی تباہی اور ظلم:</strong> سود کے نتیجے میں امیر امیر تر اور غریب غریب تر ہو جاتا ہے۔ معاشرے کا سرمایا چند ہاتھوں میں جمع ہو جاتا ہے اور غریب قرض کے بوجھ تلے دب کر خودکشیوں پر مجبور ہو جاتے ہیں۔</li>
+                <li><strong>بے حسی اور خود غرضی:</strong> سود انسان کے اندر سے ہمدردی، اخوت اور انسانیت کا جذبہ ختم کر دیتا ہے اور وہ دوسروں کی مجبوری سے فائدہ اٹھانے لگتا ہے۔</li>
+            </ul>
+
+            <h3>3۔ سود خوروں کے خلاف اعلانِ جنگ (Declaration of War)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 278-279)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِن كُنتُم مُّؤْمِنِينَ<br>
+                فَإِن لَّمْ تَفْعَلُوا فَأْذَنُوا بِحَرْبٍ مِّنَ اللَّهِ وَرَسُولِهِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اے ایمان والو! اللہ سے ڈرو اور جو سود باقی رہ گیا ہے اسے چھوڑ دو اگر تم سچے مومن ہو۔ پھر اگر تم نے ایسا نہ کیا، تو اللہ اور اس کے رسول کی طرف سے جنگ کا اعلان سن لو..."</p>
+            <div class="point-item">
+                <p>📌 <strong>اہمیت:</strong> یہ آیت واضح کرتی ہے کہ سود پر اصرار کرنا اللہ اور اس کے رسول ﷺ کے خلاف ہتھیار اٹھانے کے مترادف ہے۔ کائنات کے مالک سے جنگ کر کے کوئی بھی قوم یا فرد کبھی کامیاب نہیں ہو سکتا، یہی وجہ ہے کہ سودی نظام پر چلنے والی معیشتیں ہمیشہ بحرانوں کا شکار رہتی ہیں۔</p>
+            </div>
+            <p>قرآن میں کسی بھی گناہ (یہاں تک کہ شرک اور قتل) پر اتنی سخت وعید نہیں آئی جتنی سود پر آئی ہے۔</p>
+        </div>
+
+        <!-- ==================== حصہ دوم: قرض کے مسائل اور احکام (آیتِ مُدایَنَہ) ==================== -->
+        <div class="part-header">
+            <h2>📝 حصہ دوم: قرض کے مسائل اور احکام (آیتِ مُدایَنَہ) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 282-283)</p>
+        </div>
+
+        <div class="topic-card qard-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>سورہ البقرہ کی <strong>آیت نمبر 282</strong> قرآن مجید کی سب سے طویل آیت ہے، جسے <strong>"آیتِ مُدایَنَہ"</strong> (قرض کی آیت) کہا جاتا ہے۔ اس ایک ہی آیت میں اسلام نے مالی معاملات اور قرض کے لین دین کو محفوظ اور صاف ستھرا رکھنے کے لیے بہترین قانونی اور معاشرتی اصول بیان فرمائے ہیں تاکہ بعد میں کوئی لڑائی جھگڑا نہ ہو۔</p>
+
+            <h3>2۔ قرض کے بڑے شرعی احکام و مسائل</h3>
+            <ul>
+                <li><strong>لکھت پڑھت (قرض کو لکھنا):</strong> اللہ تعالیٰ کا حکم ہے کہ جب بھی تم آپس میں ایک مقررہ مدت کے لیے قرض کا معاملہ کرو، تو اسے <strong>لکھ لیا کرو</strong>۔ لکھنے والا (کاتب) بالکل انصاف کے ساتھ لکھے اور لکھنے سے انکار نہ کرے۔</li>
+                <li><strong>املا کروانا (Dictation):</strong> جس شخص نے قرض دینا ہے (یعنی مقروض)، تحریر وہ املا کروائے کیونکہ حق اسی کے ذمے ہے، اور وہ لکھواتے وقت اللہ سے ڈرے اور رقم میں کوئی کمی نہ کرے۔ اگر مقروض نادان یا کمزور ہو، تو اس کا ولی انصاف کے ساتھ املا کروائے۔</li>
+                <li><strong>گواہ مقرر کرنا (Witnesses):</strong> اپنے مالی معاملات پر دو مردوں کو گواہ بناؤ۔ اگر دو مرد نہ ہوں، تو <strong>ایک مرد اور دو عورتوں</strong> کو گواہ بنا لو (تاکہ اگر ایک عورت بھول جائے تو دوسری اسے یاد دلا دے)۔ گواہوں کو جب گواہی کے لیے بلایا جائے، تو وہ انکار نہ کریں۔</li>
+                <li><strong>معاملہ چھوٹا ہو یا بڑا:</strong> اس بات سے سستی نہ کرو کہ معاملہ چھوٹا سا ہے، اسے کیا لکھنا۔ اللہ کے نزدیک یہ لکھنا انصاف قائم رکھنے، گواہی کو مضبوط کرنے اور شک و شبہ سے بچنے کا بہترین ذریعہ ہے۔</li>
+                <li><strong>نقد سودے کا استثنیٰ:</strong> اگر کوئی سودا نقد (ہاتھوں ہاتھ) ہو رہا ہو، تو اسے نہ لکھنے پر کوئی گناہ نہیں ہے، لیکن تجارتی معاملات میں پھر بھی گواہ بنا لینا بہتر ہے۔</li>
+                <li><strong>کاتب اور گواہ کی حفاظت:</strong> لکھنے والے اور گواہ کو کوئی نقصان یا تکلیف نہ پہنچائی جائے (مثلاً انہیں زبردستی اپنی مرضی کی گواہی پر مجبور نہ کیا جائے)۔</li>
+                <li><strong>رہن (Security) کا مسئلہ (آیت 283):</strong> اگر تم سفر میں ہو اور کوئی لکھنے والا نہ ملے، تو قرض کے بدلے کوئی چیز <strong>قرض خواہ کے پاس بطورِ ضمانت (رہن/گروی)</strong> رکھ دی جائے۔ اور اگر آپس میں ایک دوسرے پر بھروسہ ہو، تو جس پر امانت رکھی گئی ہے (مقروض) وہ امانت کو دیانتداری سے ادا کرے۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: بھول چوک کی دعا (سورہ البقرہ کا اختتام) ==================== -->
+        <div class="part-header">
+            <h2>🤲 حصہ سوم: بھول چوک کی دعا (سورہ البقرہ کا اختتام) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 285-286)</p>
+        </div>
+
+        <div class="topic-card dua-card">
+            <h3>1۔ پس منظر اور اہمیت (Background)</h3>
+            <p>سورہ البقرہ کی آخری دو آیات (<strong>آیات 285 اور 286</strong>) امتِ مسلمہ کے لیے اللہ تعالیٰ کا ایک عظیم تحفہ ہیں۔ احادیث میں آتا ہے کہ یہ آیات نبی کریم ﷺ کو معراج کی رات عرش کے نیچے موجود خزانے سے عطا کی گئیں۔ ان آیات میں مسلمانوں کو اللہ سے مانگنے کے لیے ایک جامع ترین دعا سکھائی گئی ہے، جو امتِ محمدیہ پر اللہ کی خاص رحمت و شفقت کی دلیل ہے۔</p>
+
+            <h3>2۔ بھول چوک کی دعا اور اس کے اجزاء (آیت 286)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 286)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا...
+            </div>
+            <p><strong>ترجمہ:</strong> "اے ہمارے رب! اگر ہم سے بھول چوک ہو جائے یا کوئی غلطی ہو جائے تو ہماری پکڑ نہ فرما..."</p>
+
+            <ul>
+                <li><strong>پہلی التجا (بھول چوک کی معافی):</strong> انسان خطا کا پتلا ہے۔ اس دعا کے ذریعے اللہ نے امت کو یہ خوشخبری دی کہ اگر سچے دل سے یہ دعا مانگی جائے، تو نیت صاف ہونے کی صورت میں بھولے سے یا نادانی میں ہونے والے گناہوں پر اللہ گرفت نہیں فرماتا۔</li>
+                <li><strong>دوسری التجا (بھاری بوجھ سے پناہ):</strong> <em>"اے ہمارے رب! ہم پر ایسا بھاری بوجھ نہ ڈال جیسا تو نے ہم سے پہلی امتوں (جیسے بنی اسرائیل) پر ڈالا تھا"</em>۔ پہلی امتوں پر ان کی نافرمانیوں کی وجہ سے بہت سخت احکام تھے (مثلاً توبہ کے لیے جان دینا، یا ناپاک کپڑے کو پھاڑنا)۔ اسلام نے ان سخت بوجھ اور بیڑیوں کو کاٹ کر دین کو آسان بنا دیا۔</li>
+                <li><strong>تیسری التجا (طاقت سے زیادہ آزمائش):</strong> <em>"اے ہمارے رب! ہم سے وہ بوجھ نہ اٹھوا جس کی ہمیں طاقت نہیں"</em>۔ یعنی ہمیں ایسی آزمائش، بیماری یا مصیبت میں نہ ڈال جو ہمارے بس سے باہر ہو۔</li>
+                <li><strong>خاتمہ (رحمت و مغفرت کی پکار):</strong> <em>"اور ہمارے گناہوں سے درگزر فرما، ہمیں بخش دے، اور ہم پر رحم کر۔ تو ہی ہمارا کارساز ہے، پس کافروں کے مقابلے میں ہماری مدد فرما۔"</em></li>
+            </ul>
+
+            <h3>3۔ اس دعا کی فضیلت (Hadith Reference)</h3>
+            <div class="hadith-box">
+                <p>📚 رسول اللہ ﷺ نے فرمایا: "جس شخص نے رات کے وقت سورہ البقرہ کی یہ آخری دو آیات پڑھ لیں، وہ اس (کی آفتوں اور شیطان سے حفاظت) کے لیے کافی ہو جائیں گی" (صحیح بخاری)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 حدیثِ قدسی میں ہے کہ جب نبی کریم ﷺ نے یہ دعائیں مانگیں، تو اللہ تعالیٰ نے ہر دعا کے جواب میں فرمایا: <strong>"قَدْ فَعَلْتُ"</strong> (یعنی میں نے تمہاری یہ دعا قبول کر لی)۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ سود کے نقصانات اور اعلانِ جنگ، قرض کی آیت میں 7 اصول، اور بھول چوک کی دعا کے چار اجزاء ضرور لکھیں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - سود کے نقصانات، اعلانِ جنگ، قرض کے مسائل، بھول چوک کی دعا | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

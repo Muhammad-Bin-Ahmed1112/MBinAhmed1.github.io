@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>عائلی قوانین - ایلاء، طلاق، عدت، مہر، رضاعت | سورہ البقرہ | A4 پرنٹ ایڈیشن</title>
+    <!-- Fonts: Jameel Noori Nastaleeq for Urdu + Scheherazade/Amiri for Arabic -->
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* === PRINT STYLES - A4 OPTIMIZED (NO BORDERS, WHITE BACKGROUND) === */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .important-note, .verse-ref, .exam-tip {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #555;
+                }
+            }
+            .topic-card, .verse-ref, .important-note {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - clean white background, NO BORDERS */
+        body {
+            background: white;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2a2418;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: white;
+            margin: 0 auto;
+            box-shadow: none;
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #7a4c1d;
+            text-align: center;
+            border-bottom: 2px solid #dabb8c;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 1.2rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #96662c;
+            margin-top: 1.8rem;
+            margin-bottom: 0.85rem;
+            border-right: 5px solid #caa56e;
+            padding-right: 1rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        /* Topic card style for each family law */
+        .topic-card {
+            background: #fefcf8;
+            margin: 1.2rem 0;
+            padding: 0.9rem 1.3rem;
+            border-radius: 16px;
+            border-right: 4px solid #dabb8c;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-title {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: #8f5c2a;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            padding-bottom: 2px;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-subtitle {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #7a5a3a;
+            margin: 0.5rem 0 0.3rem 0;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+        }
+
+        .verse-ref {
+            background: #f5f2ea;
+            padding: 0.6rem 1rem;
+            border-radius: 16px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #5f523b;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+        }
+
+        .important-note {
+            background: #faf6ef;
+            padding: 0.8rem 1.3rem;
+            border-radius: 16px;
+            margin: 1rem 0;
+            line-height: 2;
+            border-right: 4px solid #e0b070;
+        }
+
+        hr {
+            margin: 0.8rem 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(to left, #dec194, transparent);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #b6976f;
+            border-top: 1px solid #e7ddcd;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .exam-tip {
+            background: #fef9ef;
+            padding: 0.7rem 1.2rem;
+            border-radius: 30px;
+            text-align: center;
+            font-weight: 600;
+            margin: 1.2rem 0 0.2rem;
+            border: none;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .topic-title {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <h1>عائلی قوانین (Family Laws)<br><span style="font-size:1rem; color:#9b734b;">سورہ البقرہ کی روشنی میں</span></h1>
+        </div>
+
+        <!-- تعارفی جملہ -->
+        <p style="margin-bottom: 1rem;">یہ تمام موضوعات عائلی قوانین (Family Laws) سے تعلق رکھتے ہیں جن کا تفصیلی ذکر قرآن مجید کی <strong>سورہ البقرہ</strong> میں آیا ہے۔ امتحانی نقطہ نظر سے ان پانچوں اصطلاحات کو آسان اور واضح الفاظ میں نیچے بیان کیا جا رہا ہے:</p>
+
+        <!-- 1. ایلاء -->
+        <h2>1۔ ایلاء (Oath of Abstinence)</h2>
+        <div class="topic-card">
+            <div class="topic-title">📖 مفہوم:</div>
+            <p>ایلاء کا لغوی معنی ہے "قسم کھانا"۔ شریعت میں اس کا مطلب یہ ہے کہ کوئی شوہر غصے یا ناراضگی میں یہ قسم کھا لے کہ وہ اپنی بیوی سے چار مہینے یا اس سے زیادہ عرصے تک جسمانی تعلق (میاں بیوی کے تعلقات) نہیں رکھے گا۔</p>
+            <div class="verse-ref">📖 قرآنی حکم: سورہ البقرہ (آیت 226-227)</div>
+            <p>اسلام سے پہلے عرب میں لوگ قسم کھا کر بیویوں کو سالوں لٹکا کر رکھتے تھے۔ اسلام نے اس کی حد مقرر کر دی:</p>
+            <ul>
+                <li>شوہر کو <strong>چار مہینے</strong> کی مہلت دی جاتی ہے۔</li>
+                <li>اگر ان چار مہینوں کے اندر شوہر کا غصہ ٹھنڈا ہو جائے اور وہ تعلق بحال کر لے (رجوع کر لے)، تو وہ قسم کا کفارہ دے گا اور نکاح برقرار رہے گا۔</li>
+                <li>اگر چار مہینے گزر جائیں اور شوہر رجوع نہ کرے، تو بیوی پر ایک طلاق (طلاقِ بائن) واقع ہو جاتی ہے تاکہ عورت کی زندگی برباد نہ ہو۔</li>
+            </ul>
+        </div>
+
+        <!-- 2. طلاق -->
+        <h2>2۔ طلاق (Divorce)</h2>
+        <div class="topic-card">
+            <div class="topic-title">📖 مفہوم:</div>
+            <p>میاں بیوی کے درمیان نکاح کے مروجہ رشتے کو ختم کرنے کو طلاق کہتے ہیں۔</p>
+            <div class="verse-ref">📖 قرآنی حکم: سورہ البقرہ (آیت 229-230)</div>
+            <p>اسلام میں طلاق کو ناپسندیدہ ترین حلال کام قرار دیا گیا ہے اور اس کے لیے ایک باقاعدہ طریقہ کار مقرر کیا ہے:</p>
+            <ul>
+                <li><strong>مرتبہ:</strong> طلاق (رجعی) جس میں رجوع کا حق ہوتا ہے، <strong>دو بار</strong> ہے۔ یعنی پہلی یا دوسری طلاق کے بعد عدت کے اندر شوہر بغیر نکاح کے اور عدت کے بعد نئے نکاح کے ساتھ بیوی کو واپس لا سکتا ہے۔</li>
+                <li><strong>طلاقِ مغلظہ (تین طلاقیں):</strong> اگر کوئی شوہر تیسری طلاق بھی دے دے، تو اب وہ عورت اس کے لیے بالکل حرام ہو جاتی ہے۔ وہ اب اس سے تب تک نکاح نہیں کر سکتا جب تک اس عورت کا کسی دوسرے مرد سے باقاعدہ نکاح نہ ہو اور وہ دوسرا شوہر اپنی مرضی سے اسے طلاق نہ دے دے یا فوت نہ ہو جائے (جسے حلالہ شرعی کہتے ہیں)۔</li>
+            </ul>
+        </div>
+
+        <!-- 3. عدت -->
+        <h2>3۔ عدت (Waiting Period)</h2>
+        <div class="topic-card">
+            <div class="topic-title">📖 مفہوم:</div>
+            <p>طلاق یا شوہر کی وفات کے بعد عورت کے لیے مقررہ وقت تک دوسری جگہ نکاح کرنے پر پابندی کو عدت کہتے ہیں۔ اس کا مقصد رحم کی صفائی (تاکہ نسب خلط ملط نہ ہو) اور سوگ بنانا ہے۔</p>
+            <div class="verse-ref">📖 قرآنی حکم: سورہ البقرہ (آیت 228, 234)</div>
+            <p>عدت کی مختلف حالتیں ہیں:</p>
+            <ul>
+                <li><strong>طلاق کی عدت (آیت 228):</strong> ایسی طلاق یافتہ عورتیں جنہیں حیض (Periods) آتا ہو، ان کی عدت <strong>تین حیض</strong> (ثلاثۃ قروء) ہے۔</li>
+                <li><strong>وفات کی عدت (آیت 234):</strong> اگر کسی عورت کا شوہر فوت ہو جائے، تو اس کی عدت <strong>چار مہینے اور دس دن</strong> ہے۔</li>
+                <li><strong>حاملہ عورت کی عدت:</strong> حاملہ (Pregnant) عورت کی عدت بچے کی پیدائش (وضع حمل) تک ہوتی ہے، چاہے وہ طلاق کی ہو یا وفات کی۔</li>
+            </ul>
+        </div>
+
+        <!-- 4. مہر -->
+        <h2>4۔ مہر (Dower / Marriage Gift)</h2>
+        <div class="topic-card">
+            <div class="topic-title">📖 مفہوم:</div>
+            <p>مہر وہ مال یا رقم ہے جو نکاح کے وقت شوہر کے ذمے بیوی کو دینا واجب ہوتا ہے۔ یہ عورت کا اپنا ذاتی حق ہے۔</p>
+            <div class="verse-ref">📖 قرآنی حکم: سورہ البقرہ (آیت 229, 237)</div>
+            <p>اسلام نے مہر کو عورت کی معاشی حفاظت کا ذریعہ بنایا ہے:</p>
+            <ul>
+                <li>طلاق کی صورت میں شوہر کے لیے یہ بالکل حلال نہیں کہ وہ دیا ہوا مہر یا تحائف عورت سے واپس چھینے۔</li>
+                <li>اگر نکاح کے بعد (جسمانی تعلق قائم ہونے سے پہلے) ہی طلاق ہو جائے اور مہر مقرر ہو چکا ہو، تو شوہر پر <strong>آدھا مہر</strong> دینا لازم ہوتا ہے، الا یہ کہ عورت خود یا اس کا ولی اپنے حق سے دستبردار ہو جائے۔</li>
+            </ul>
+        </div>
+
+        <!-- 5. رضاعت -->
+        <h2>5۔ رضاعت (Breastfeeding / دودھ پلانا)</h2>
+        <div class="topic-card">
+            <div class="topic-title">📖 مفہوم:</div>
+            <p>بچے کو ماں کا دودھ پلانا رضاعت کہلاتا ہے۔ اسلام میں طلاق کے بعد بھی بچے کے حقوق کو ضائع ہونے سے بچانے کے لیے اس کے احکام دیے گئے ہیں۔</p>
+            <div class="verse-ref">📖 قرآنی حکم: سورہ البقرہ (آیت 233)</div>
+            <ul>
+                <li><strong>مدت:</strong> رضاعت کی مکمل مدت <strong>دو سال</strong> ہے۔ جو مائیں اپنے بچے کو پورا دودھ پلانا چاہیں، وہ دو سال تک پلا سکتی ہیں۔</li>
+                <li><strong>باپ کی ذمہ داری:</strong> اگر میاں بیوی میں طلاق ہو چکی ہو، تب بھی بچے کی ماں کو دودھ پلانے کے زمانے میں روٹی، کپڑا اور خرچہ فراہم کرنا بچے کے باپ کی ذمہ داری ہے۔</li>
+                <li><strong>باہمی رضامندی:</strong> اگر والدین دو سال سے پہلے ہی باہمی رضامندی اور مشورے سے بچے کا دودھ چھڑانا چاہیں، تو ان پر کوئی گناہ نہیں۔ اسی طرح اگر باپ کسی دوسری دایہ (Wet nurse) سے بچے کو دودھ پلوانا چاہے تو معروف طریقے سے اجرت دے کر ایسا کر سکتا ہے۔</li>
+            </ul>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: پانچوں موضوعات (ایلاء، طلاق، عدت، مہر، رضاعت) کی تعریف، قرآنی آیات کے حوالے، اور تفصیلی احکام لکھنا ضروری ہے۔ طلاق کے مراتب اور عدت کی تینوں اقسام خاص طور پر یاد رکھیں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - عائلی قوانین | سورہ البقرہ (آیات 226-230, 233, 234, 237)<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

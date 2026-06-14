@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - تحویل قبلہ اور فرائض نبوت | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.qibla-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.prophethood-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">20 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(دو حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: تحویلِ قبلہ ==================== -->
+        <div class="part-header">
+            <h2>🕋 حصہ اول: تحویلِ قبلہ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 142-144)</p>
+        </div>
+
+        <div class="topic-card qibla-card">
+            <h3>1۔ تحویلِ قبلہ کا مفہوم (Meaning of Changing the Qiblah)</h3>
+            <p>"تحویل" کے معنی بدلنے یا منتقل کرنے کے ہیں، اور "قبلہ" سے مراد وہ رخ یا سمت ہے جس کی طرف منہ کر کے نماز پڑھی جاتی ہے۔ شریعت کی اصطلاح میں، نماز کا رخ <strong>بیت المقدس (یروشلم)</strong> سے بدل کر <strong>بیت اللہ (خانہ کعبہ، مکہ)</strong> کی طرف کرنے کے واقعے کو تحویلِ قبلہ کہا جاتا ہے۔ یہ واقعہ ہجرت کے تقریباً 16 یا 17 ماہ بعد مدینہ منورہ میں پیش آیا۔</p>
+
+            <h3>2۔ واقعے کا پس منظر اور نبی کریم ﷺ کی خواہش</h3>
+            <p>نبی کریم ﷺ جب تک مکہ میں رہے، آپ ﷺ اس طرح نماز پڑھتے تھے کہ خانہ کعبہ اور بیت المقدس دونوں آپ کے سامنے رہتے۔ لیکن مدینہ منورہ ہجرت کرنے کے بعد بیت المقدس کی طرف منہ کر کے نماز پڑھنا لازم تھا، جس کی وجہ سے خانہ کعبہ پشت (پیچھے) کی طرف چلا جاتا تھا۔</p>
+            <div class="point-item">
+                <p>رسول اللہ ﷺ کی یہ شدید دلی خواہش تھی کہ مسلمانوں کا قبلہ حضرت ابراہیم علیہ السلام کا بنایا ہوا گھر (خانہ کعبہ) بنے۔ آپ ﷺ اسی تڑپ میں بار بار اپنا چہرہ آسمان کی طرف اٹھاتے تھے کہ کاش کوئی وحی نازل ہو جائے۔</p>
+            </div>
+
+            <h3>3۔ قرآنی حکم اور قبلہ کی تبدیلی</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 144)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "(اے نبی!) ہم آپ کے چہرے کا بار بار آسمان کی طرف اٹھنا دیکھ رہے ہیں، اس لیے ہم آپ کو اسی قبلے کی طرف پھیر دیں گے جسے آپ پسند کرتے ہیں۔ پس اب اپنا رخ مسجدِ حرام (خانہ کعبہ) کی طرف پھیر لیجیے..."</p>
+            <p>جب یہ حکم نازل ہوا، تو نبی کریم ﷺ مسجدِ بنو سلمہ میں نمازِ ظہر یا عصر پڑھا رہے تھے۔ آپ ﷺ نے نماز کے دوران ہی اپنا رخ موڑ لیا اور پوری جماعت بھی آپ کے ساتھ گھوم گئی۔ اسی وجہ سے اس مسجد کو <strong>"مسجدِ قبلتین"</strong> (دو قبلوں والی مسجد) کہا جاتا ہے۔</p>
+
+            <h3>4۔ قبلہ کی تبدیلی کی حکمتیں اور آزمائش</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 143)</div>
+            <ul>
+                <li><strong>اطاعت کا امتحان:</strong> اللہ تعالیٰ نے واضح فرمایا کہ قبلہ کی تبدیلی دراصل لوگوں کے ایمان کا امتحان تھی: <em>"اور ہم نے یہ قبلہ جس پر آپ پہلے تھے صرف اس لیے مقرر کیا تھا تاکہ ہم جان لیں کہ کون رسول کی پیروی کرتا ہے اور کون اپنی ایڑیوں کے بل پھر جاتا ہے"</em>۔ سچے مسلمانوں نے بغیر کسی سوال کے فوراً رخ بدل لیا، جبکہ منافقین شک میں پڑ گئے۔</li>
+                <li><strong>امتِ مسلمہ کی الگ پہچان:</strong> مسلمانوں کو یہود و نصاریٰ کے قبلے سے الگ کر کے ایک مستقل امت اور الگ مرکز عطا کیا گیا، تاکہ ان کی اپنی ایک عالمی پہچان قائم ہو۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: فرائضِ نبوت ==================== -->
+        <div class="part-header">
+            <h2>📖 حصہ دوم: فرائضِ نبوت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 129 اور 151)</p>
+        </div>
+
+        <div class="topic-card prophethood-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>اللہ تعالیٰ نے انسانوں کی ہدایت اور ان کی زندگیوں کو سنوارنے کے لیے انبیاء کرام کو مبعوث فرمایا۔ سورہ البقرہ کی روشنی میں، ایک رسول کا منصب صرف پیغام پہنچا دینا نہیں ہے، بلکہ وہ ایک استاد اور مربی (تربیت کرنے والے) کی حیثیت سے کام کرتا ہے۔ سورہ البقرہ کی <strong>آیت نمبر 129</strong> (حضرت ابراہیمؑ کی دعا) اور <strong>آیت نمبر 151</strong> (اللہ کا جواب) میں فرائضِ نبوت کے <strong>چار بنیادی ارکان</strong> بیان کیے گئے ہیں۔</p>
+
+            <h3>2۔ فرائضِ نبوت کے چار بنیادی ارکان</h3>
+
+            <h3>الف) تلاوتِ آیات (Recitation of Verses)</h3>
+            <p><strong>مفہوم و وضاحت:</strong> تلاوت کا مطلب ہے اللہ کے نازل کردہ کلام کے الفاظ لوگوں تک جوں کے توں پہنچانا اور انہیں پڑھ کر سنانا۔ یہ دعوتِ دین کا پہلا زینہ ہے۔ قرآن مجید کے الفاظ میں خود ایک معجزانہ تاثیر ہے، جسے سن کر دل نرم ہو جاتے ہیں اور ان میں ایمان کا بیج بویا جاتا ہے۔</p>
+
+            <h3>ب) تزکیہ (Spiritual and Moral Purification)</h3>
+            <p><strong>مفہوم و وضاحت:</strong> تزکیہ کا مطلب ہے "پاک کرنا"۔ نبی کا ایک بڑا فرض یہ ہوتا ہے کہ وہ انسانوں کے باطن (دل، روح اور اخلاق) کی صفائی کرے۔ وہ لوگوں کو شرک، کفر، تکبر، حسد اور باطنی گندگیوں سے پاک کر کے انہیں اعلیٰ اخلاق اور تقویٰ سکھاتا ہے۔ یہ فرائضِ نبوت کا عملی اور تربیتی نتیجہ ہے۔</p>
+
+            <h3>ج) تعلیمِ کتاب (Teaching of the Divine Book)</h3>
+            <p><strong>مفہوم و وضاحت:</strong> صرف الفاظ پہنچا دینا کافی نہیں، بلکہ کتاب کے اصل مفاہیم، احکام، اوامر و نواہی (کیا کرنا ہے اور کس سے بچنا ہے) اور حلال و حرام کے قوانین کی گہری سمجھ بوجھ دینا بھی رسول کا منصب ہے۔ نبی کریم ﷺ نے امت کو قرآن کے ایک ایک حکم کے عملی قوانین سکھائے۔</p>
+
+            <h3>د) تعلیمِ حکمت (Teaching of Wisdom)</h3>
+            <p><strong>مفہوم و وضاحت:</strong> 'حکمت' سے مراد دانشمندی، عقلِ سلیم، دین کی گہری سمجھ اور احکامِ الٰہی پر عمل کرنے کا وہ عملی طریقہ ہے جسے ہم <strong>"سنتِ نبوی"</strong> کہتے ہیں۔ نبی کریم ﷺ نے مسلمانوں کو صرف قوانین نہیں سکھائے، بلکہ اخلاقیات، معاشرت، سیاست اور تمدن کے وہ اصول سکھائے جو انسانی زندگی کو متوازن بناتے ہیں۔</p>
+
+            <h3>3۔ ایک اہم علمی نکتہ (ترتیب کا فرق)</h3>
+            <div class="important-note">
+                <p>اگر ہم سورہ البقرہ کی دونوں آیات کا موازنہ کریں تو ان کے الفاظ کی ترتیب میں ایک گہرا فرق نظر آتا ہے:</p>
+                <ul>
+                    <li><strong>حضرت ابراہیمؑ کی دعا (آیت 129) میں ترتیب:</strong> پہلے 'تلاوت'، پھر 'تعلیمِ کتاب و حکمت' کا ذکر ہے، اور <strong>'تزکیہ' کو سب سے آخر میں</strong> رکھا گیا ہے۔</li>
+                    <li><strong>اللہ تعالیٰ کے جواب (آیت 151) میں ترتیب:</strong> اللہ تعالیٰ نے 'تلاوتِ آیات' کے فوراً بعد <strong>'تزکیہ' کا ذکر پہلے فرمایا</strong> اور تعلیم کو بعد میں ذکر کیا۔</li>
+                </ul>
+                <p><strong>اس کی حکمت:</strong> اللہ تعالیٰ نے واضح فرمایا کہ علمِ کتاب اور حکمت سے فائدہ اٹھانے کے لیے <strong>دل کا صاف ہونا (تزکیہ) پہلی شرط ہے</strong>۔ جب تک انسان کا دل ضد، ہٹ دھرمی اور تکبر سے پاک نہیں ہوگا، وہ کتاب اور حکمت کے نور کو جذب نہیں کر سکے گا۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: دونوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ تحویلِ قبلہ میں آیت 144 کا ترجمہ، "مسجدِ قبلتین" کا واقعہ اور امتحان کی حکمت ضرور لکھیں۔ فرائضِ نبوت میں چاروں ارکان اور ترتیب کے فرق کو واضح کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - تحویلِ قبلہ اور فرائضِ نبوت | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

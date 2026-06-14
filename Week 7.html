@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - یہود و نصاریٰ کی مخاصمت، حضرت ابراہیمؑ، خانہ کعبہ، دعا | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.enmity-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.ibrahim-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.kaaba-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+        .topic-card.dua-card { border-right-color: #95d5b2; background: linear-gradient(135deg, #ffffff, #f0f9ea); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">40 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(چار حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: یہود و نصاریٰ کی باہمی مخاصمت ==================== -->
+        <div class="part-header">
+            <h2>⚔️ حصہ اول: یہود و نصاریٰ کی باہمی مخاصمت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 113)</p>
+        </div>
+
+        <div class="topic-card enmity-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>"مخاصمت" کا مطلب شدید دشمنی، لڑائی اور ایک دوسرے کی مخالفت کرنا ہے۔ اسلام سے پہلے اور نبی کریم ﷺ کے زمانے میں یہودیوں (یہود) اور عیسائیوں (نصاریٰ) کے درمیان شدید مذہبی تعصب اور نفرت پائی جاتی تھی۔ سورہ البقرہ کی <strong>آیت نمبر 113</strong> میں اللہ تعالیٰ نے ان کی اس باہمی دشمنی کو بے نقاب کیا ہے۔</p>
+
+            <h3>2۔ قرآنی آیت اور ترجمہ (Quranic Reference)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 113)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَىٰ عَلَىٰ شَيْءٍ وَقَالَتِ النَّصَارَىٰ لَيْسَتِ الْيَهُودُ عَلَىٰ شَيْءٍ وَهُمْ يَتْلُونَ الْكِتَابَ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اور یہودی کہتے ہیں کہ عیسائی کسی (سچی) بنیاد پر نہیں ہیں، اور عیسائی کہتے ہیں کہ یہودی کسی (سچی) بنیاد پر نہیں ہیں، حالانکہ یہ دونوں (اللہ کی) کتاب پڑھتے ہیں..."</p>
+
+            <h3>3۔ مخاصمت کا پس منظر اور نوعیت</h3>
+            <ul>
+                <li><strong>ایک دوسرے کی مکمل نفی:</strong> جب مدینہ منورہ میں نجران کے عیسائیوں اور وہاں کے یہودیوں کا آمنا سامنا ہوا، تو دونوں نے ایک دوسرے پر کفر کے فتوے لگائے۔ یہودیوں کا کہنا تھا کہ عیسائیت کوئی دین نہیں ہے اور حضرت عیسیٰ علیہ السلام سچے نبی نہیں ہیں (نعوذ باللہ)۔ دوسری طرف عیسائیوں کا کہنا تھا کہ یہودیوں کا دین اب باطل ہو چکا ہے اور وہ سچے نہیں ہیں۔</li>
+                <li><strong>علم کے باوجود گمراہی:</strong> اللہ تعالیٰ نے ان پر سب سے بڑا علمی اعتراض یہ کیا کہ <strong>"وَهُمْ يَتْلُونَ الْكِتَابَ"</strong> (حالانکہ یہ دونوں کتاب پڑھتے ہیں)۔ یہودیوں کے پاس تورات تھی اور عیسائیوں کے پاس انجیل۔ دونوں کتابیں ایک ہی اللہ کی طرف سے آئی تھیں اور ان میں ایک دوسرے کی تصدیق موجود تھی، لیکن ان کا یہ جھگڑا علم کی کمی کی وجہ سے نہیں بلکہ صرف <strong>مذہبی تعصب، ضد اور حسد</strong> کی وجہ سے تھا۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: حضرت ابراہیمؑ کی آزمائش اور اللہ کے انعامات ==================== -->
+        <div class="part-header">
+            <h2>🕊️ حصہ دوم: حضرت ابراہیمؑ کی آزمائش اور اللہ کے انعامات — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 124-125)</p>
+        </div>
+
+        <div class="topic-card ibrahim-card">
+            <h3>1۔ حضرت ابراہیم علیہ السلام کی آزمائشیں (Trials)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 124)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اور جب ابراہیم کو اس کے رب نے چند باتوں سے آزمایا، تو اس نے وہ سب پوری کر دیں۔"</p>
+            <p>حضرت ابراہیم علیہ السلام کو اللہ تعالیٰ نے "خلیل اللہ" (اللہ کا دوست) کا لقب دیا، لیکن اس منصب تک پہنچنے کے لیے انہیں زندگی کے ہر موڑ پر سخت آزمائشوں سے گزرنا پڑا۔</p>
+            <div class="point-item">
+                <p><strong>بڑی آزمائشیں:</strong> ان آزمائشوں میں نمرود کی آگ میں کودنا، وطن سے ہجرت کرنا، بیوی اور معصوم بچے (حضرت اسماعیلؑ) کو مکہ کی بے آب و گیاہ وادی میں اکیلا چھوڑنا، اور پھر بڑھاپے میں اکلوتے بیٹے کی قربانی کا حکم شامل تھا۔ حضرت ابراہیمؑ ہر آزمائش میں پورے اترے۔</p>
+            </div>
+
+            <h3>2۔ اللہ تعالیٰ کے انعامات (Rewards)</h3>
+            <p>جب حضرت ابراہیمؑ تمام آزمائشوں میں سرخرو ہو گئے، تو اللہ تعالیٰ نے ان پر درج ذیل عظیم انعامات فرمائے:</p>
+            <ul>
+                <li><strong>دنیا کی امامت (لیڈرشپ):</strong> اللہ نے فرمایا: <strong>"قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا"</strong> (اللہ نے فرمایا: بے شک میں تمہیں تمام انسانوں کا پیشوا/امام بنانے والا ہوں)۔</li>
+                <li><strong>نبوت کا تسلسل:</strong> اللہ نے نبوت کو ان کی نسل میں رکھ دیا۔ ان کے بعد جتنے بھی بڑے انبیاء آئے (جیسے حضرت یعقوب، حضرت یوسف، حضرت موسیٰ، حضرت عیسیٰ اور سب سے آخر میں حضرت محمد ﷺ)، وہ سب حضرت ابراہیمؑ کی ہی اولاد ہیں۔ اسی لیے آپؑ کو <strong>"ابو الانبیاء"</strong> (نبیوں کے باپ) کہا جاتا ہے۔</li>
+                <li><strong>خانہ کعبہ کی تعمیر کا شرف:</strong> اللہ نے اپنے پہلے گھر کی دوبارہ تعمیر اور اس کی پاکیزگی کی خدمت کے لیے حضرت ابراہیمؑ اور ان کے بیٹے کا انتخاب فرمایا۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: خانہ کعبہ کی فضیلت ==================== -->
+        <div class="part-header">
+            <h2>🕋 حصہ سوم: خانہ کعبہ کی فضیلت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 125)</p>
+        </div>
+
+        <div class="topic-card kaaba-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>خانہ کعبہ (بیت اللہ) زمین پر اللہ کی عبادت کے لیے بنایا گیا سب سے پہلا گھر ہے۔ سورہ البقرہ کی <strong>آیت نمبر 125</strong> میں اللہ تعالیٰ نے اس متبرک گھر کی عظمت اور فضیلت کے چند اہم پہلو بیان فرمائے ہیں۔</p>
+
+            <h3>2۔ کعبہ کی فضیلت کے قرآنی پہلو</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 125)</div>
+            <ul>
+                <li><strong>مرجعِ خلائق (لوگوں کے لوٹنے کی جگہ):</strong> اللہ فرماتا ہے: <strong>"وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ"</strong> (اور جب ہم نے اس گھر کو لوگوں کے لیے بار بار لوٹ کر آنے کی جگہ بنایا)۔ 'مثابہ' کا مطلب ہے ایسی جگہ جہاں انسان کا دل بار بار جانے کو تڑپے۔ یہی وجہ ہے کہ دنیا بھر کے مسلمان حج اور عمرے کے لیے ہر سال وہاں کھچے چلے جاتے ہیں اور ان کا دل کبھی نہیں بھرتا۔</li>
+                <li><strong>امن اور سلامتی کا مرکز:</strong> اللہ نے فرمایا: <strong>"وَأَمْنًا"</strong> (اور اسے امن کی جگہ بنایا)۔ کعبہ اور اس کے اردگرد کا علاقہ (حدودِ حرم) مکہ میں امن کا گہوارہ ہے۔ وہاں کسی انسان تو کیا، کسی جانور کو مارنے یا درخت کاٹنے کی بھی اجازت نہیں ہے۔</li>
+                <li><strong>مقامِ ابراہیم کی فضیلت:</strong> اللہ نے حکم دیا: <strong>"وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى"</strong> (اور مقامِ ابراہیم کو نماز کی جگہ بنا لو)۔ مقامِ ابراہیم وہ پتھر ہے جس پر کھڑے ہو کر حضرت ابراہیمؑ کعبہ کی دیواریں اٹھاتے تھے۔ اللہ کو اپنے خلیل کی یہ ادا اتنی پسند آئی کہ طواف کے بعد اس پتھر کے پیچھے دو رکعت پڑھنا لازم کر دیا۔</li>
+                <li><strong>طواف اور اعتکاف کی جگہ:</strong> اللہ نے خود حضرت ابراہیمؑ اور اسماعیلؑ کو حکم دیا کہ: <em>"میرے اس گھر کو طواف کرنے والوں، اعتکاف کرنے والوں، اور رکوع و سجدہ کرنے والوں کے لیے بالکل پاک صاف رکھو"</em>۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ چہارم: حضرت ابراہیمؑ اور حضرت اسماعیلؑ کی دعا ==================== -->
+        <div class="part-header">
+            <h2>🤲 حصہ چہارم: حضرت ابراہیمؑ اور حضرت اسماعیلؑ کی دعا — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 127-129)</p>
+        </div>
+
+        <div class="topic-card dua-card">
+            <h3>1۔ پس منظر (Background)</h3>
+            <p>جب حضرت ابراہیم اور ان کے بیٹے حضرت اسماعیل علیہما السلام مکہ کے تپتے ہوئے صحرا میں کعبہ کی دیواریں اٹھا رہے تھے، تو وہ کوئی فخر یا تکبر نہیں کر رہے تھے، بلکہ ان کے دل اللہ کے خوف اور عاجزی سے لبریز تھے۔ اس وقت انہوں نے نہایت خوبصورت دعائیں مانگیں جن کا ذکر سورہ البقرہ کی <strong>آیات 127 سے 129</strong> میں ہے۔</p>
+
+            <h3>2۔ دعاؤں کے اہم نکات (Key Points of Duas)</h3>
+            <ul>
+                <li><strong>عمل کی قبولیت کی دعا:</strong> کعبہ بنانے جیسے عظیم کام کے بعد بھی وہ عاجزی سے کہہ رہے تھے: <strong>"رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ"</strong> (اے ہمارے رب! ہم سے یہ خدمت قبول فرما، بے شک تو ہی سب کچھ سننے والا اور جاننے والا ہے)۔ یہ ہمیں سکھاتا ہے کہ نیکی جتنی بھی بڑی ہو، ہمیشہ اللہ سے اس کی قبولیت کی دعا کرنی چاہیے۔</li>
+                <li><strong>فرمانبرداری اور مسلم امت کی دعا:</strong> انہوں نے عرض کیا: <em>"اے ہمارے رب! ہمیں اپنا فرمانبردار (مسلم) بنا اور ہماری اولاد میں سے بھی ایک ایسی امت پیدا کر جو تیری فرمانبردار ہو"</em>۔ اللہ نے اس دعا کے بدلے امتِ مسلمہ کو پیدا فرمایا۔</li>
+                <li><strong>عبادت کے طریقے سکھانے کی دعا:</strong> <em>"اور ہمیں ہماری عبادت کے طریقے (مناسکِ حج) سکھا اور ہماری توبہ قبول فرما"۔</em></li>
+                <li><strong>آخری نبی ﷺ کی بعثت کی تاریخی دعا:</strong> انہوں نے مکہ کے لوگوں اور اپنی اولاد کے لیے یہ تاریخی دعا مانگی:
+                    <div class="verse-ref">📖 سورہ البقرہ (آیت 129)</div>
+                    <div class="arabic-verse" style="font-size:1.1rem;">
+                        رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ...
+                    </div>
+                    <p><strong>ترجمہ:</strong> "اے ہمارے رب! ان میں انہی میں سے ایک ایسا رسول بھیج جو ان کے سامنے تیری آیاتوں کی تلاوت کرے، انہیں کتاب اور حکمت کی تعلیم دے اور ان کا تزکیہ کرے۔"</p>
+                </li>
+            </ul>
+
+            <h3>3۔ دعا کا نتیجہ</h3>
+            <div class="point-item">
+                <p>اللہ تعالیٰ نے اپنے خلیل اور ذبیح کی اس دعا کو قبول فرمایا اور صدیوں بعد اسی مکہ کی دھرتی پر حضرت اسماعیلؑ کی اولاد میں سے سید الانبیاء <strong>حضرت محمد ﷺ</strong> کو مبعوث فرمایا۔ خود نبی کریم ﷺ فرماتے تھے کہ: <em>"میں اپنے باپ حضرت ابراہیمؑ کی دعا کا نتیجہ ہوں"</em>۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: چاروں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ مخاصمت میں آیت 113 کا ترجمہ اور علمی اعتراض، حضرت ابراہیمؑ میں آزمائشیں اور تین انعامات، کعبہ کی چار فضیلتیں، اور دعا کے چار اہم نکات ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - یہود و نصاریٰ کی مخاصمت، حضرت ابراہیمؑ کی آزمائش، خانہ کعبہ کی فضیلت، حضرت ابراہیمؑ و اسماعیلؑ کی دعا | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

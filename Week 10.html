@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - توحید، شرک، اکل حلال، فلسفہ روزہ | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.tawheed-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.shirk-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.halal-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+        .topic-card.fasting-card { border-right-color: #95d5b2; background: linear-gradient(135deg, #ffffff, #f0f9ea); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">40 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(چار حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: توحیدِ باری تعالیٰ اور اس کے دلائل ==================== -->
+        <div class="part-header">
+            <h2>🕋 حصہ اول: توحیدِ باری تعالیٰ اور اس کے دلائل — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 21, 22, 164)</p>
+        </div>
+
+        <div class="topic-card tawheed-card">
+            <h3>1۔ عقیدہ توحید کا مفہوم (Concept of Tawheed)</h3>
+            <p>توحید کا مطلب ہے اللہ تعالیٰ کو اس کی ذات، صفات، اور حقوقِ عبادت میں اکیلا، یکتا اور لاشریک ماننا۔ سورہ البقرہ کی بنیاد ہی عقیدہ توحید پر ہے، جہاں انسان کو کائنات کے جھوٹے خداؤں کی بندگی چھوڑ کر صرف ایک سچے رب کی عبادت کی طرف بلایا گیا ہے۔</p>
+
+            <h3>2۔ توحید کے عقلی و کونیاتی دلائل (Proofs of Tawheed)</h3>
+            <p>سورہ البقرہ (خصوصاً آیات 21، 22 اور 164) میں اللہ تعالیٰ نے انسان کو اندھی تقلید کے بجائے اپنے اردگرد کی کائنات پر غور کرنے کی دعوت دی ہے اور توحید کے درج ذیل دلائل پیش کیے ہیں:</p>
+            <ul>
+                <li><strong>تخلیقِ انسانی:</strong> اللہ فرماتا ہے کہ اسی نے تمہیں اور تم سے پہلے گزرے ہوئے تمام انسانوں کو عدم (کچھ نہ ہونے) سے وجود بخشا، لہٰذا جو خالق ہے، وہی عبادت کا مستحق ہے۔</li>
+                <li><strong>زمین و آسمان کا متوازن نظام:</strong> آسمان کو ایک محفوظ چھت بنانا اور زمین کو بچھونا (فرش) بنا کر اس پر زندگی کو ممکن بنانا کسی انسان یا بت کے بس کی بات نہیں، یہ کائنات کے ایک ہی عظیم ڈیزائنر کے ہونے کی دلیل ہے۔</li>
+                <li><strong>بارش اور نباتات کا چکر:</strong> آسمان سے پانی برسا کر مردہ زمین سے ہر قسم کے رنگ برنگے پھل، اناج اور رزق اگانا صرف ایک اللہ ہی کی قدرت اور حکمت کو ظاہر کرتا ہے۔</li>
+                <li><strong>دن اور رات کا بدلنا:</strong> دن اور رات کا اپنے مقررہ وقت پر آنا اور جانا، سمندروں میں انسانوں کے فائدے کے لیے کشتیوں کا چلنا، اور ہواؤں کا رخ بدلنا اس بات کا منہ بولتا ثبوت ہے کہ اس پوری کائنات کا نظام ایک ہی سپریم پاور چلا رہی ہے۔ اگر ایک سے زیادہ خدا ہوتے تو کائنات کا یہ توازن کب کا بگڑ چکا ہوتا۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: شرک اور اس کا عبرت ناک انجام ==================== -->
+        <div class="part-header">
+            <h2>❌ حصہ دوم: شرک اور اس کا عبرت ناک انجام — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 23, 24, 165, 257)</p>
+        </div>
+
+        <div class="topic-card shirk-card">
+            <h3>1۔ شرک کا مفہوم (Meaning of Shirk)</h3>
+            <p>شرک کا مطلب ہے اللہ کی ذات، صفات، اختیارات یا حقوقِ عبادت میں کسی مخلوق، انسان، بت، چاند سورج یا نظریے کو شریک ٹھہرانا۔ سورہ البقرہ کے مطابق شرک کائنات کا سب سے بڑا جھوٹ، گمراہی اور ظلمِ عظیم ہے۔</p>
+
+            <h3>2۔ شرک کا عبرت ناک انجام</h3>
+            <p>قرآن مجید میں مشرکین اور کافروں کے لیے سخت ترین وعیدیں آئی ہیں، جن کے مطابق شرک کا انجام درج ذیل ہے:</p>
+            <ul>
+                <li><strong>اعمال کی بربادی:</strong> قرآن مجید واضح کرتا ہے کہ شرک کی حالت میں انسان کے تمام نیک اعمال (نماز، صدقہ، خیرات وغیرہ) دنیا ہی میں ضائع اور برباد ہو جاتے ہیں اور آخرت میں ان کا کوئی وزن نہیں ہوتا۔</li>
+                <li><strong>شفاعت اور مدد سے محرومی:</strong> قیامت کے دن مشرکوں کا کوئی سفارش کرنے والا، حامی یا مددگار نہیں ہوگا، نہ ہی ان سے کوئی فدیہ (بدلہ) قبول کیا جائے گا۔</li>
+                <li><strong>ہمیشہ کی جہنم:</strong> جو شخص شرک کی حالت میں مرا، اللہ اس کا یہ گناہ کبھی معاف نہیں فرمائے گا۔ ان کا آخری اور مستقل ٹھکانہ ہمیشہ کی تپتی ہوئی آگ (جہنم) ہے، جس سے وہ کبھی نہیں نکل سکیں گے۔</li>
+            </ul>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 257)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ ۖ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُم مِّنَ النُّورِ إِلَى الظُّلُمَاتِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اللہ ایمان والوں کا ولی ہے، وہ انہیں اندھیروں سے روشنی کی طرف نکالتا ہے، اور کافروں کے ولی طاغوت (شیطان) ہیں جو انہیں روشنی سے اندھیروں کی طرف لے جاتے ہیں..."</p>
+        </div>
+
+        <!-- ==================== حصہ سوم: اکلِ حلال کے احکام ==================== -->
+        <div class="part-header">
+            <h2>🥩 حصہ سوم: اکلِ حلال کے احکام — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 168, 173)</p>
+        </div>
+
+        <div class="topic-card halal-card">
+            <h3>1۔ اکلِ حلال کی اہمیت (Importance of Halal Food & Earnings)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 168)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا وَلَا تَتَّبِعُوا خُطُوَاتِ الشَّيْطَانِ ۚ إِنَّهُ لَكُمْ عَدُوٌّ مُّبِينٌ
+            </div>
+            <p><strong>ترجمہ:</strong> "اے لوگو! زمین میں جو کچھ حلال اور پاکیزہ چیزیں ہیں وہ کھاؤ، اور شیطان کے نقشِ قدم پر مت چلو، بے شک وہ تمہارا کھلا دشمن ہے۔"</p>
+            <p>اسلام نے پیٹ میں جانے والے لقمے کو انسانی روح اور دعاؤں کی قبولیت سے جوڑا ہے۔ حرام مال انسان کے اندر سے نیکی کا جذبہ ختم کر دیتا ہے۔</p>
+
+            <h3>2۔ حرام کردہ چیزیں اور استثنیٰ</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 173)</div>
+            <p>آیت 173 میں اللہ تعالیٰ نے چار چیزوں کو قطعی طور پر حرام قرار دیا ہے:</p>
+            <ul>
+                <li><strong>مردار:</strong> وہ جانور جو بغیر ذبح کیے اپنی طبعی موت مر جائے یا کسی حادثے کا شکار ہو جائے۔</li>
+                <li><strong>بہتا ہوا خون:</strong> جانور کو ذبح کرتے وقت جو خون نکلتا ہے۔</li>
+                <li><strong>سور کا گوشت:</strong> اس کی ہر چیز حرام ہے۔</li>
+                <li><strong>غیر اللہ کے نام کا جانور:</strong> جس جانور کو ذبح کرتے وقت اللہ کے سوا کسی اور بت، بزرگ، آستانے یا جن وغیرہ کا نام لیا گیا ہو۔</li>
+            </ul>
+            <div class="point-item">
+                <p><strong>⚠️ مجبوری کا استثنیٰ (رخصت):</strong> اگر کوئی شخص ایسی شدید مجبوری (بھوک یا جان جانے کے خطرے) میں ہو جہاں کوئی حلال چیز نہ ملے، تو جان بچانے کے لیے حدِ ضرورت کے مطابق حرام چیز کھانے کی رخصت ہے، بشرطیکہ وہ لذت کے لیے نہ کھائے اور نہ ہی ضرورت کی حد سے آگے بڑھے۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ چہارم: فلسفۂ روزہ ==================== -->
+        <div class="part-header">
+            <h2>🌙 حصہ چہارم: فلسفۂ روزہ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 183-185)</p>
+        </div>
+
+        <div class="topic-card fasting-card">
+            <h3>1۔ روزے کی فرضیت (Fasting in Islam)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 183)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ
+            </div>
+            <p><strong>ترجمہ:</strong> "اے ایمان والو! تم پر روزے فرض کیے گئے ہیں جیسے تم سے پہلے لوگوں پر فرض کیے گئے تھے، تاکہ تم تقویٰ اختیار کرو۔"</p>
+            <p>سورہ البقرہ کی آیات (183 سے 185) میں روزے کی فرضیت کا حکم دیتے ہوئے فرمایا گیا کہ تم پر روزے اسی طرح فرض کیے گئے ہیں جیسے تم سے پہلی امتوں پر فرض کیے گئے تھے۔ یہ عبادت انسان کی ظاہری اور باطنی اصلاح کا بہترین ذریعہ ہے۔</p>
+
+            <h3>2۔ روزے کا اصل فلسفہ اور مقاصد</h3>
+            <ul>
+                <li><strong>تقویٰ کا حصول (اصل مقصد):</strong> قرآن مجید فرماتا ہے: <strong>"لَعَلَّكُمْ تَتَّقُونَ"</strong> (تاکہ تم متقی اور پرہیزگار بن جاؤ)۔ روزے کا اصل فلسفہ انسان کے اندر ضبطِ نفس (Self-control) پیدا کرنا ہے۔ جب انسان اللہ کے حکم پر دن بھر حلال چیزیں (روٹی، پانی) چھوڑ دیتا ہے، تو اس کے نفس کو یہ تربیت ملتی ہے کہ وہ عام دنوں میں حرام چیزوں (جھوٹ، رشوت، گناہ) سے آسانی سے بچ سکے۔</li>
+                <li><strong>نفسانی خواہشات پر قابو:</strong> روزہ انسان کی حیوانی اور نفسانی خواہشات کو کچلتا ہے اور اس کی روح کو پاکیزہ اور طاقتور بناتا ہے، جس سے انسان گناہوں کی دلدل سے نکل جاتا ہے۔</li>
+                <li><strong>نعمتوں کا احساس اور شکر گزاری:</strong> سارا دن پیاس اور بھوک برداشت کرنے سے انسان کو پانی کے ایک گھونٹ اور روٹی کے ایک نوالے کی حقیقی قیمت معلوم ہوتی ہے۔ یہ احساس انسان کے دل میں اللہ کی نعمتوں کے لیے سچی شکر گزاری پیدا کرتا ہے۔</li>
+                <li><strong>معاشرتی ہمدردی اور غریبوں کا درد:</strong> جب ایک امیر یا خوشحال انسان خود بھوک اور پیاس کا عملی تجربہ کرتا ہے، تو اسے اپنے معاشرے کے غریب، یتیم اور بھوکے طبقے کی تکلیف کا حقیقی اندازہ ہوتا ہے۔ یہی وجہ ہے کہ یہ مہینہ انسانوں کے اندر صدقہ، خیرات اور دوسروں کی مدد کا جذبہ ابھارتا ہے۔</li>
+            </ul>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 185)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "رمضان وہ مہینہ ہے جس میں قرآن نازل کیا گیا، جو لوگوں کے لیے ہدایت اور راہِ راست کے واضح دلائل اور حق و باطل کی تمیز کرنے والا ہے..."</p>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: چاروں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ توحید کے چار دلائل، شرک کے تین عبرت ناک انجام، اکل حلال میں چار حرام چیزیں اور مجبوری کا استثنیٰ، فلسفہ روزہ میں چار مقاصد ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - توحید، شرک، اکلِ حلال، فلسفۂ روزہ | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

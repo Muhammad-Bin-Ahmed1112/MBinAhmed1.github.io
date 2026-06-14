@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - واقعہ سبت، واقعہ ذبح بقرہ، بنی اسرائیل کے باطل عقائد | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.sabbath-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.cow-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.beliefs-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: واقعۂ سبت (ہفتے کے دن کا واقعہ) ==================== -->
+        <div class="part-header">
+            <h2>🐟 حصہ اول: واقعۂ سبت (ہفتے کے دن کا واقعہ) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 65-66)</p>
+        </div>
+
+        <div class="topic-card sabbath-card">
+            <h3>1۔ مقدمہ اور پس منظر (Background)</h3>
+            <p>"سبت" عربی زبان میں ہفتے کے دن (Saturday) کو کہتے ہیں۔ بنی اسرائیل کی ایک جماعت (جو سمندر کے کنارے 'ایلہ' نامی بستی میں رہتی تھی) کے لیے ہفتے کا دن عبادت کے لیے مخصوص تھا اور اس دن ان کے لیے مچھلی کا شکار کرنا اور دنیاوی کام کرنا سخت ممنوع تھا۔ یہ ان کے ایمان اور اطاعت کا ایک بڑا امتحان تھا۔</p>
+
+            <h3>2۔ اللہ کی آزمائش اور بنی اسرائیل کا حیلہ (The Trial)</h3>
+            <p>اللہ تعالیٰ نے ان کی آزمائش اس طرح فرمائی کہ ہفتے کے دن سمندر میں بے شمار مچھلیاں سطح پر آ جاتیں، جبکہ باقی دنوں میں مچھلیاں غائب رہتیں۔ بنی اسرائیل نے اللہ کے حکم سے بچنے کے لیے ایک <strong>شرعی حیلہ (دھوکہ)</strong> تیار کیا:</p>
+            <ul>
+                <li>انہوں نے سمندر کے کنارے بڑے بڑے گڑھے اور تالاب کھود لیے۔</li>
+                <li>ہفتے کے دن جب مچھلیاں آتیں، تو وہ انہیں ان گڑھوں میں ہانک دیتے اور راستے بند کر دیتے تاکہ مچھلیاں واپس نہ جا سکیں۔</li>
+                <li>پھر اتوار کے دن وہ ان مچھلیوں کو پکڑ لیتے اور کہتے کہ "ہم نے ہفتے کے دن شکار نہیں کیا"۔</li>
+            </ul>
+
+            <h3>3۔ بستی کے لوگوں کے تین گروہ</h3>
+            <p>اس نافرمانی پر بستی کے لوگ تین گروہوں میں تقسیم ہو گئے:</p>
+            <ul>
+                <li><strong>نافرمان گروہ:</strong> جو کھلم کھلا حیلے بہانے کر کے مچھلیوں کا شکار کر رہا تھا۔</li>
+                <li><strong>اصلاح کرنے والا گروہ:</strong> جو نیک لوگوں پر مشتمل تھا اور نافرمانوں کو برائی سے روکتا تھا۔</li>
+                <li><strong>خاموش گروہ:</strong> جو خود تو نیکی پر تھا لیکن نافرمانوں کو ٹوکتا نہیں تھا، بلکہ روکنے والوں سے کہتا تھا کہ تم ایسی قوم کو کیوں نصیحت کرتے ہو جسے اللہ ہلاک کرنے والا ہے۔</li>
+            </ul>
+
+            <h3>4۔ الٰہی عذاب اور عبرتناک انجام</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 65)</div>
+            <div class="arabic-verse" style="font-size:1.3rem;">
+                فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "تو ہم نے ان سے کہا کہ تم دھتکارے ہوئے بندر بن جاؤ۔"</p>
+            <p>جب نافرمان اپنی ضد پر اڑے رہے، تو اللہ کا عذاب نازل ہوا اور ان کی شکلیں مسخ کر دی گئیں جبکہ اللہ نے نصیحت کرنے والوں کو بچا لیا۔ یہ واقعہ قیامت تک کے لیے اللہ کے احکام کے ساتھ مذاق کرنے اور حیلے بہانے تلاش کرنے والوں کے لیے ایک بڑی عبرت ہے۔</p>
+        </div>
+
+        <!-- ==================== حصہ دوم: واقعۂ ذبحِ بقرہ (گائے کا واقعہ) ==================== -->
+        <div class="part-header">
+            <h2>🐄 حصہ دوم: واقعۂ ذبحِ بقرہ (گائے کا واقعہ) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 67-73)</p>
+        </div>
+
+        <div class="topic-card cow-card">
+            <h3>1۔ واقعے کا پس منظر (The Murder Mystery)</h3>
+            <p>سورہ البقرہ کا نام اسی واقعے کے نام پر "البقرہ" (یعنی گائے) رکھا گیا ہے۔ بنی اسرائیل میں ایک مالدار شخص کو اس کے بھتیجے نے مال کی خاطر رات کے اندھیرے میں قتل کر دیا اور لاش دوسرے محلے میں پھینک دی۔ صبح اس قتل پر بستی والوں میں شدید اختلاف اور جھگڑا پیدا ہو گیا اور قاتل کا پتہ نہیں چل رہا تھا۔ آخر کار وہ لوگ انصاف کے لیے حضرت موسیٰ علیہ السلام کے پاس آئے۔</p>
+
+            <h3>2۔ اللہ کا حکم اور بنی اسرائیل کی حجت بازیاں</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 67)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً
+            </div>
+            <p>حضرت موسیٰ علیہ السلام نے اللہ کے حکم سے فرمایا کہ <strong>"إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً"</strong> (بے شک اللہ تمہیں حکم دیتا ہے کہ ایک گائے ذبح کرو)۔ بنی اسرائیل نے سیدھا سا حکم ماننے کے بجائے حجت بازیاں اور بحث شروع کر دی:</p>
+            <ul>
+                <li><strong>پہلا اعتراض:</strong> انہوں نے کہا کہ کیا آپ ہم سے مذاق کرتے ہیں؟ حضرت موسیٰؑ نے فرمایا کہ میں جاہلوں میں سے ہونے سے اللہ کی پناہ مانگتا ہوں۔</li>
+                <li><strong>دوسرا سوال:</strong> انہوں نے کہا اپنے رب سے پوچھیں وہ گائے کیسی ہو؟ جواب ملا: نہ بوڑھی ہو، نہ بالکل بچھیا، بلکہ درمیانی عمر کی ہو۔</li>
+                <li><strong>تیسرا سوال:</strong> انہوں نے رنگ پوچھا۔ جواب ملا: گہرے زرد (سنہرے) رنگ کی ہو جو دیکھنے والوں کو بھلی لگے۔</li>
+                <li><strong>چوتھا سوال:</strong> انہوں نے کہا گائے ہم پر مشتبہ ہو گئی ہے، اس کی مزید نشانیاں بتائیں۔ جواب ملا: وہ ایسی گائے ہو جس سے زمین جوتنے یا کھیتی کو پانی دینے کا کام نہ لیا گیا ہو، بالکل بے عیب ہو۔</li>
+            </ul>
+            <div class="point-item">
+                <p>اگر وہ پہلی بار ہی کوئی سی بھی گائے ذبح کر دیتے تو حکم پورا ہو جاتا، لیکن ان کے بار بار کے سوالات کی وجہ سے اللہ نے ان پر شرائط سخت کر دیں۔</p>
+            </div>
+
+            <h3>3۔ معجزہ اور قاتل کی نشاندہی</h3>
+            <p>آخر کار انہوں نے بہت مہنگی قیمت پر وہ گائے خریدی اور اسے ذبح کیا۔ اللہ کے حکم کے مطابق اس گائے کا ایک ٹکڑا مقتول کی لاش پر مارا گیا۔</p>
+            <ul>
+                <li>لاش میں معجزاتی طور پر جان آ گئی، وہ زندہ ہوا اور اس نے اپنے اصل قاتل (بھتیجے) کا نام بتا دیا اور دوبارہ مر گیا۔</li>
+                <li><strong>حکمت:</strong> اللہ نے اس واقعے کے ذریعے بنی اسرائیل کو دکھایا کہ وہ مرنے کے بعد انسانوں کو کیسے زندہ کرے گا، اور ان کے سخت دلوں کو نرم کرنے کی نصیحت فرمائی۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: بنی اسرائیل کے باطل عقائد و نظریات ==================== -->
+        <div class="part-header">
+            <h2>📚 حصہ سوم: بنی اسرائیل کے باطل عقائد و نظریات — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 80, 88, 93)</p>
+        </div>
+
+        <div class="topic-card beliefs-card">
+            <h3>1۔ جہنم کی آگ کے متعلق خام خیالی (آیت 80)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 80)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَقَالُوا لَن تَمَسَّنَا النَّارُ إِلَّا أَيَّامًا مَّعْدُودَةً...
+            </div>
+            <p><strong>ترجمہ:</strong> "اور انہوں نے کہا کہ ہمیں آگ ہرگز نہیں چھوئے گی مگر صرف گنتی کے چند دن..."</p>
+            <p>بنی اسرائیل کا یہ پکا باطل عقیدہ تھا کہ وہ چونکہ انبیاء کی اولاد ہیں، اس لیے وہ جہنم میں ہرگز نہیں جائیں گے اور اگر گئے بھی تو صرف چند دنوں کے لیے۔ اللہ نے اس کی تردید کرتے ہوئے فرمایا کہ کیا تم نے اللہ سے کوئی وعدہ لے رکھا ہے؟ بلکہ قانون یہ ہے کہ جو بھی برائی کمائے گا وہ جہنم کا حقدار ہے۔</p>
+
+            <h3>2۔ نسلی برتری کا گھمنڈ (محبوبِ خدا ہونے کا دعویٰ)</h3>
+            <p>ان کا عقیدہ تھا کہ وہ اللہ کی چنیدہ اور سب سے لاڈلی قوم ہیں، لہٰذا ان کا ہر گناہ معاف ہے۔ اسی گھمنڈ کی وجہ سے وہ دوسری اقوام (امیوں) کو حقیر سمجھتے تھے اور ان کے حقوق غصب کرنا اپنا حق جانتے تھے۔</p>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 88)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَقَالُوا قُلُوبُنَا غُلْفٌ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اور انہوں نے کہا کہ ہمارے دل پردوں (میں ڈھکے ہوئے) ہیں۔"</p>
+
+            <h3>3۔ اندھی تقلید اور انبیاء کی تکذیب</h3>
+            <p>وہ حق کو پہچاننے کے باوجود صرف اس لیے رد کر دیتے تھے کہ وہ حق ان کی اپنی خواہشات یا ان کے آباء و اجداد کے طریقے کے خلاف ہوتا تھا۔ جب ان کے پاس کوئی رسول ایسی بات لے کر آتا جو ان کے نفس کو پسند نہ ہوتی، تو وہ یا تو اس رسول کو جھٹلا دیتے یا اسے شہید کر دیتے: <strong>"فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ"</strong> (تو تم نے ایک گروہ کو جھٹلایا اور ایک گروہ کو قتل کر دیا)۔</p>
+
+            <h3>4۔ بچھڑے کی پوجا (شرک کی طرف میلان)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 93)</div>
+            <p>فرعون سے نجات پانے اور معجزات دیکھنے کے باوجود، ان کا عقیدہ اتنا کمزور تھا کہ جیسے ہی حضرت موسیٰ علیہ السلام تورات لینے کوہِ طور پر گئے، انہوں نے سامری کے بہکاوے میں آ کر سونے کا بچھڑا بنایا اور اس کی پوجا شروع کر دی۔ یہ ان کے باطن میں بیٹھے ہوئے شرک اور مادہ پرستی کی عکاسی کرتا ہے۔</p>
+            
+            <div class="important-note">
+                <p><strong>📌 حاصلِ کلام:</strong> بنی اسرائیل کے یہ باطل عقائد ان کے زوال کی سب سے بڑی وجہ بنے۔ وہ اللہ کی رحمت سے محروم ہو گئے اور ان پر ذلت و رسوائی مسلط کر دی گئی۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ واقعہ سبت میں حیلہ سازی اور تین گروہ، واقعہ گائے میں چار سوالات اور معجزہ، اور بنی اسرائیل کے چار باطل عقائد ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - واقعہ سبت، واقعہ ذبح بقرہ، بنی اسرائیل کے باطل عقائد | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

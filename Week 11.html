@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - اہمیت دعا، جہاد، انفاق فی سبیل اللہ | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.dua-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.jihad-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.infaaq-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: اہمیتِ دعا ==================== -->
+        <div class="part-header">
+            <h2>🤲 حصہ اول: اہمیتِ دعا (سورہ البقرہ کی روشنی میں) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 186)</p>
+        </div>
+
+        <div class="topic-card dua-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>دعا کے لغوی معنی "پکارنے" یا "مانگنے" کے ہیں۔ اسلام میں دعا کو عبادت کا مغز (اصل روح) قرار دیا گیا ہے۔ سورہ البقرہ میں جہاں روزے اور احکامِ شریعت کا تفصیلی ذکر ہے، وہاں عین درمیان میں اللہ تعالیٰ نے دعا کی اہمیت کو ایسے خوبصورت انداز میں بیان فرمایا ہے جو بندے کا اپنے خالق پر بھروسہ مضبوط کر دیتا ہے۔</p>
+
+            <h3>2۔ قرآنی آیت اور ترجمہ (Quranic Reference)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 186)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اور (اے نبی!) جب میرے بندے آپ سے میرے بارے میں پوچھیں، تو (کہہ دیجیے کہ) میں بالکل قریب ہوں۔ جب کوئی پکارنے والا مجھے پکارتا ہے، تو میں اس کی دعا قبول کرتا ہوں..."</p>
+
+            <h3>3۔ دعا کی اہمیت اور فلسفہ</h3>
+            <ul>
+                <li><strong>بندے اور رب کا براہِ راست تعلق:</strong> اس آیت سے معلوم ہوتا ہے کہ اللہ اور بندے کے درمیان کوئی پردہ یا تیسرا واسطہ نہیں ہے۔ انسان جب چاہے، جہاں چاہے، اپنے رب کو پکار سکتا ہے اور وہ اس کی فریاد سنتا ہے۔</li>
+                <li><strong>اللہ کی رحمت کا دلاسا:</strong> اللہ تعالیٰ نے یہ نہیں فرمایا کہ "انہیں کہہ دو کہ میں قریب ہوں"، بلکہ فرمایا "میں قریب ہوں"۔ یہ اندازِ بیان ظاہر کرتا ہے کہ اللہ اپنے بندوں سے کس قدر محبت فرماتا ہے۔</li>
+                <li><strong>قبولیت کا وعدہ:</strong> اللہ کا وعدہ ہے کہ وہ پکارنے والے کی پکار کو سنتا اور قبول فرماتا ہے۔ حدیث کے مطابق دعا کبھی ضائع نہیں ہوتی؛ یا تو وہ دنیا میں پوری کر دی جاتی ہے، یا اس کے بدلے کوئی مصیبت ٹال دی جاتی ہے، یا پھر اسے آخرت کے اجر کے لیے جمع کر دیا جاتا ہے۔</li>
+                <li><strong>دعا کی شرائط:</strong> آیت کے اگلے حصے میں اللہ نے فرمایا: <em>"پس انہیں چاہیے کہ وہ میرا حکم مانیں اور مجھ پر ایمان رکھیں تاکہ وہ ہدایت پا جائیں"</em>۔ یعنی دعا کی کامل قبولیت کے لیے اطاعت اور پکا ایمان ضروری ہے۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: جہاد فی سبیل اللہ ==================== -->
+        <div class="part-header">
+            <h2>⚔️ حصہ دوم: جہاد فی سبیل اللہ (سورہ البقرہ کی روشنی میں) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 190-193, 216)</p>
+        </div>
+
+        <div class="topic-card jihad-card">
+            <h3>1۔ مفہوم (Concept of Jihad)</h3>
+            <p>جہاد کا لغوی معنی "کوشش اور جدوجہد کرنا" ہے۔ شریعت میں اللہ کے دین کی سربلندی، مظلوموں کی حفاظت، اور زمین سے ظلم و فساد کو مٹانے کے لیے اپنی جان اور مال کے ساتھ لڑنے کو جہاد فی سبیل اللہ (قتال) کہتے ہیں۔ سورہ البقرہ وہ سورت ہے جس میں مسلمانوں کو پہلی بار باقاعدہ جنگ کی اجازت دی گئی۔</p>
+
+            <h3>2۔ جہاد کے قرآنی احکام اور اصول (Rules of War)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 190-193)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "اور اللہ کی راہ میں ان سے لڑو جو تم سے لڑتے ہیں، اور زیادتی نہ کرو، بے شک اللہ زیادتی کرنے والوں کو پسند نہیں کرتا۔"</p>
+            <ul>
+                <li><strong>صرف ظالموں سے جنگ (دفاعی اصول):</strong> اسلام میں بلاوجہ کسی پر حملہ کرنے یا بے گناہوں (عورتوں، بچوں، بوڑھوں) کو نقصان پہنچانے کی سخت ممانعت ہے۔</li>
+                <li><strong>فتنے اور فساد کا خاتمہ:</strong> قرآن مجید فرماتا ہے: <strong>"وَالْفِتْنَةُ أَشَدُّ مِنَ الْقَتْلِ"</strong> (اور فتنہ قتل سے بھی زیادہ سخت گناہ ہے)۔ یہاں فتنے سے مراد کفر و شرک پر مجبور کرنا اور مسلمانوں پر ظلم کرنا ہے۔ جہاد کا مقصد دنیا پر قبضہ کرنا نہیں، بلکہ ظلم کے اس فتنے کو مٹانا ہے۔</li>
+                <li><strong>امن کی ترجیح:</strong> اگر دشمن ظلم سے باز آ جائے اور جنگ بند کر دے، تو مسلمانوں کو بھی جنگ روکنے کا حکم ہے۔ ارشاد ہے: <em>"پھر اگر وہ باز آ جائیں تو (سمجھ لو کہ) ظالموں کے سوا کسی پر زیادتی روا نہیں"</em>۔</li>
+            </ul>
+
+            <h3>3۔ جہاد کی فرضیت اور اہمیت</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 216)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                كُتِبَ عَلَيْكُمُ الْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ...
+            </div>
+            <p><strong>ترجمہ:</strong> "تم پر قتال فرض کیا گیا ہے اگرچہ وہ تمہیں ناگوار گزرے..."</p>
+            <p>اللہ نے واضح فرمایا کہ بعض اوقات ایک چیز تمہیں ناپسند ہوتی ہے لیکن اس میں تمہارے لیے خیر (بھلائی) ہوتی ہے۔ جہاد قوموں کو غلامی اور ذلت سے بچاتا ہے اور معاشرے میں عدل و انصاف قائم کرتا ہے۔</p>
+        </div>
+
+        <!-- ==================== حصہ سوم: انفاق فی سبیل اللہ ==================== -->
+        <div class="part-header">
+            <h2>💰 حصہ سوم: انفاق فی سبیل اللہ (سورہ البقرہ کی روشنی میں) — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 261-265, 195)</p>
+        </div>
+
+        <div class="topic-card infaaq-card">
+            <h3>1۔ مفہوم (Concept of Spending in Allah's Way)</h3>
+            <p>انفاق کا مطلب ہے "خرچ کرنا"۔ اپنے حلال اور پسندیدہ مال کو غریبوں، محتاجوں، یتیموں، مسافروں اور دین کے کاموں کے لیے خالص اللہ کی رضا کی خاطر خرچ کرنا انفاق فی سبیل اللہ کہلاتا ہے۔ سورہ البقرہ کا ایک بہت بڑا حصہ اس موضوع پر مشتمل ہے۔</p>
+
+            <h3>2۔ انفاق فی سبیل اللہ کی اہمیت اور فضیلت</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 261)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                مَّثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنبُلَةٍ مِّائَةُ حَبَّةٍ...
+            </div>
+            <p><strong>ترجمہ:</strong> "اللہ کی راہ میں اپنے مال خرچ کرنے والوں کی مثال اس دانے کی طرح ہے جس سے سات بالیاں نکلیں اور ہر بالی میں سو دانے ہوں، اور اللہ جسے چاہے زیادہ بڑھا دے..."</p>
+            <ul>
+                <li><strong>سات سو گنا ثواب (آیت 261):</strong> اللہ کی راہ میں خرچ کرنے والے کے ثواب کی مثال ایک ایسے دانے سے دی گئی ہے جس سے سات بالیاں نکلیں اور ہر بالی میں سو دانے ہوں یعنی اللہ ایک روپے کے بدلے <strong>700 گنا یا اس سے بھی زیادہ</strong> بڑھا کر اجر عطا فرماتا ہے۔</li>
+                <li><strong>ہلاکت سے بچاؤ کا ذریعہ (آیت 195):</strong> اللہ تعالیٰ فرماتا ہے: <strong>"وَأَنفِقُوا فِي سَبِيلِ اللَّهِ وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ..."</strong> (اور اللہ کی راہ میں خرچ کرو اور اپنے ہی ہاتھوں خود کو ہلاکت میں نہ ڈالو)۔ مفسرین کے مطابق، جو قومیں بخیلی کرتی ہیں اور اللہ کی راہ میں مال نہیں لگاتیں، وہ معاشی اور اخلاقی طور پر تباہ (ہلاک) ہو جاتی ہیں۔</li>
+                <li><strong>خوف اور غم سے نجات:</strong> جو لوگ رات اور دن، چھپ کر اور ظاہر کر کے اللہ کی راہ میں خرچ کرتے ہیں، اللہ فرماتا ہے کہ قیامت کے دن ان کے لیے نہ کوئی خوف ہوگا اور نہ وہ غمگین ہوں گے۔</li>
+            </ul>
+
+            <h3>3۔ مال خرچ کرنے کے سنہری اصول</h3>
+            <p>سورہ البقرہ ہمیں یہ بھی سکھاتی ہے کہ ہر خرچ کیا ہوا مال قبول نہیں ہوتا، بلکہ اس کے لیے کچھ اصول ہیں:</p>
+            <ul>
+                <li><strong>احسان نہ جتانا:</strong> دینے کے بعد غریب کو طعنہ نہ دیا جائے اور نہ ہی اسے ذلیل کیا جائے، ورنہ ثواب برباد ہو جاتا ہے۔</li>
+                <li><strong>حلال اور طیب مال:</strong> مال بالکل حلال کمائی سے ہو اور اچھی چیز دی جائے، گھٹیا یا فالتو چیزیں اللہ کے نام پر نہ دی جائیں۔</li>
+                <li><strong>اخلاص (دکھاوے سے پاک):</strong> صرف اللہ کو خوش کرنے کے لیے دیا جائے، شہرت یا نام کمانے کے لیے نہ ہو۔</li>
+            </ul>
+            <div class="point-item">
+                <p><strong>📖 مزید رہنمائی (آیت 265):</strong> "جو لوگ اپنا مال اللہ کی خوشنودی کے حصول اور اپنے دلوں کے استحکام (پکے ایمان) کے لیے خرچ کرتے ہیں، ان کی مثال اس باغ کی طرح ہے جو اونچی زمین پر ہو اور اس پر زور کی بارش برسے تو اپنے پھل دُگنے لگے..."</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ دعا کے حصے میں آیت 186 کا ترجمہ اور فلسفہ، جہاد میں دفاعی اصول اور فتنے کی وضاحت، انفاق میں 700 گنا ثواب اور ہلاکت سے بچاؤ ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - اہمیت دعا، جہاد فی سبیل اللہ، انفاق فی سبیل اللہ | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - متقین کی صفات، کفار و منافقین کے خصائل، منافقین کی مثالیں | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.muttaqeen-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.kufr-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.parables-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: متقین کی صفات ==================== -->
+        <div class="part-header">
+            <h2>🌿 حصہ اول: متقین کی صفات — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 2-5)</p>
+        </div>
+
+        <div class="topic-card muttaqeen-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>سورہ البقرہ کی ابتدا ہی میں اللہ تعالیٰ نے واضح فرما دیا کہ یہ کتاب (قرآن مجید) ہدایت کا سرچشمہ ہے، لیکن اس سے حقیقی ہدایت صرف "متقین" (تقویٰ اختیار کرنے والے، اللہ سے ڈرنے والے) ہی حاصل کر سکتے ہیں۔ سورت کے پہلے رکوع (آیات 2 سے 5) میں متقین کی 5 بنیادی صفات بیان کی گئی ہیں۔</p>
+
+            <h3>2۔ متقین کی 5 بڑی صفات (Characteristics of the Pious)</h3>
+            <ul>
+                <li><strong>غیب پر ایمان لانا (Belief in the Unseen):</strong> متقین کی پہلی صفت <strong>"الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ"</strong> ہے۔ وہ ان تمام حقائق پر بن دیکھے پکا ایمان رکھتے ہیں جن کی خبر اللہ اور اس کے رسول ﷺ نے دی ہے، جیسے کہ خود اللہ کی ذات، فرشتے، وحی، جنت، دوزخ اور قیامت کا دن۔</li>
+                <li><strong>نماز قائم کرنا (Establishing Prayer):</strong> وہ صرف نماز پڑھتے نہیں، بلکہ <strong>"وَيُقِيمُونَ الصَّلَاةَ"</strong> (نماز قائم کرتے ہیں)۔ قائم کرنے کا مطلب ہے نماز کو اس کے تمام ظاہری ارکان (وضو، رکوع، سجدہ) اور باطنی آداب (خشوع و خضوع) کے ساتھ وقت پر ادا کرنا۔</li>
+                <li><strong>انفاق فی سبیل اللہ (اللہ کی راہ میں خرچ کرنا):</strong> وہ بخیل نہیں ہوتے، بلکہ <strong>"وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ"</strong>۔ اللہ نے انہیں جو بھی رزق (مال، علم، طاقت) دیا ہے، اس میں سے وہ غریبوں، رشتہ داروں اور دین کے کاموں میں خرچ کرتے ہیں۔ وہ مال کو اللہ کی امانت سمجھتے ہیں۔</li>
+                <li><strong>آسمانی کتابوں پر ایمان (Belief in Divine Books):</strong> وہ رسول اللہ ﷺ پر نازل ہونے والی کتاب (قرآن مجید) پر بھی ایمان رکھتے ہیں اور آپ ﷺ سے پہلے نازل ہونے والی کتابوں (تورات، زبور، انجیل وغیرہ) پر بھی ایمان لاتے ہیں کہ وہ اپنے وقت میں سچی کتابیں تھیں۔</li>
+                <li><strong>آخرت پر کامل یقین (Certainty of the Hereafter):</strong> وہ آخرت کی زندگی پر محض ایمان نہیں رکھتے، بلکہ <strong>"وَبِالْآخِرَةِ هُمْ يُوقِنُونَ"</strong> (وہ آخرت پر کامل یقین رکھتے ہیں)۔ اسی یقین کی وجہ سے وہ دنیا میں ہر کام سوچ سمجھ کر کرتے ہیں کہ انہیں ایک دن اللہ کے سامنے جوابدہ ہونا ہے۔</li>
+            </ul>
+
+            <h3>3۔ متقین کا انجام</h3>
+            <div class="important-note">
+                <p>اللہ تعالیٰ فرماتا ہے کہ یہی وہ لوگ ہیں جو اپنے رب کی طرف سے ہدایت پر ہیں اور یہی لوگ آخرت میں حقیقی کامیابی (فلاح) پانے والے ہیں۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ دوم: کفار اور منافقین کے خصائل ==================== -->
+        <div class="part-header">
+            <h2>⚠️ حصہ دوم: کفار اور منافقین کے خصائل — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 6-16)</p>
+        </div>
+
+        <div class="topic-card kufr-card">
+            <p>سورہ البقرہ کے پہلے رکوع میں متقین کا ذکر کرنے کے بعد، اللہ تعالیٰ نے اگلے دو رکوعوں میں کفر اور منافقت کا پردہ چاک کرتے ہوئے ان کی نشانیاں (خصائل) بیان فرمائی ہیں۔</p>
+
+            <h3>1۔ کفار کے خصائل (Traits of Disbelievers - آیات 6-7)</h3>
+            <p>کفار سے مراد وہ لوگ ہیں جنہوں نے حق کو پہچاننے کے بعد بھی اس کا انکار کر دیا۔ قرآن کے مطابق ان کی بڑی نشانیاں یہ ہیں:</p>
+            <ul>
+                <li><strong>ضد اور ہٹ دھرمی:</strong> ان کے سامنے دعوتِ دین پیش کی جائے یا نہ کی جائے، ان کے لیے برابر ہے، وہ ایمان لانے والے نہیں ہیں۔</li>
+                <li><strong>دلوں اور کانوں پر مہر:</strong> مسلسل کفر اور ضد کی وجہ سے اللہ نے ان کے دلوں اور کانوں پر مہر لگا دی ہے اور ان کی آنکھوں پر پردہ پڑ گیا ہے، جس کی وجہ سے اب حق بات ان کے دل میں داخل نہیں ہوتی۔ ان کے لیے آخرت میں بڑا عذاب ہے۔</li>
+            </ul>
+
+            <h3>2۔ منافقین کے خصائل (Traits of Hypocrites - آیات 8-16)</h3>
+            <p>منافق وہ ہوتا ہے جو زبان سے اسلام کا دعویٰ کرے لیکن دل میں کفر چھپائے رکھے۔ قرآن نے ان کی درج ذیل نشانیاں بیان کی ہیں:</p>
+            <ul>
+                <li><strong>دھوکہ دہی اور جھوٹ:</strong> وہ زبان سے کہتے ہیں کہ ہم اللہ اور آخرت پر ایمان لائے، لیکن دل سے وہ مومن نہیں ہوتے۔ وہ اللہ اور مومنوں کو دھوکہ دینے کی کوشش کرتے ہیں، حالانکہ وہ خود اپنے آپ کو دھوکہ دے رہے ہوتے ہیں۔</li>
+                <li><strong>دلوں کی بیماری (حسد و بغض):</strong> منافقین کے دلوں میں حسد اور بغض کی بیماری ہوتی ہے، اور اسلام کی ترقی دیکھ کر ان کی یہ بیماری مزید بڑھتی جاتی ہے۔</li>
+                <li><strong>زمین پر فساد پھیلانا:</strong> جب ان سے کہا جائے کہ زمین میں فساد نہ پھیلاؤ، تو وہ عذر پیش کرتے ہیں کہ <strong>"إِنَّمَا نَحْنُ مُصْلِحُونَ"</strong> (ہم تو صرف اصلاح کرنے والے ہیں)۔ حالانکہ حقیقت میں وہی فسادی ہوتے ہیں۔</li>
+                <li><strong>ایمان والوں کو حقیر سمجھنا:</strong> وہ مخلص مسلمانوں اور صحابہ کرام کو "بے وقوف" کہتے ہیں، جبکہ اللہ فرماتا ہے کہ اصل میں یہ خود بے وقوف ہیں لیکن جانتے نہیں۔</li>
+                <li><strong>دغابازی (دوغلی پالیسی):</strong> جب مسلمانوں سے ملتے ہیں تو کہتے ہیں ہم تمہارے ساتھ ہیں، اور جب تنہائی میں اپنے شیطانی مقتداؤں (سرداروں) سے ملتے ہیں تو کہتے ہیں کہ ہم تو مسلمانوں سے صرف مذاق کر رہے تھے۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: منافقین کی قرآنی مثالوں کی مختصر وضاحت ==================== -->
+        <div class="part-header">
+            <h2>🔥 حصہ سوم: منافقین کی قرآنی مثالوں کی مختصر وضاحت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 17-20)</p>
+        </div>
+
+        <div class="topic-card parables-card">
+            <p>سورہ البقرہ کی آیات 17 سے 20 میں اللہ تعالیٰ نے منافقین کی نفسیات، ان کی اندرونی کیفیت اور ان کے انجام کو واضح کرنے کے لیے <strong>دو نہایت بلیغ مثالیں (Parables)</strong> بیان فرمائی ہیں:</p>
+
+            <h3>1۔ پہلی مثال: آگ جلانے والے کی مثال (آیت 17-18)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 17)</div>
+            <div class="arabic-verse">
+                مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا...
+            </div>
+            <ul>
+                <li><strong>مثال کی وضاحت:</strong> منافقین کی مثال اس شخص جیسی ہے جس نے گھپ اندھیری رات میں (راستہ دیکھنے کے لیے) آگ جلائی۔ جب آگ نے اس کے اردگرد کے ماحول کو روشن کر دیا، تو اچانک اللہ نے اس کی روشنی چھین لی اور اسے مٹا دیا، اور انہیں ایسے اندھیروں میں چھوڑ دیا جہاں انہیں کچھ سجھائی نہیں دیتا۔ وہ اب بہرے، گونگے اور اندھے ہیں، پس وہ حق کی طرف نہیں لوٹیں گے۔</li>
+                <li><strong>حکمت و تطبیق:</strong> منافق نے دنیا میں کلمہ پڑھ کر اسلام کی ظاہری روشنی حاصل کر لی، جس کی وجہ سے اسے مسلمانوں میں جان و مال کا تحفظ مل گیا (یہ آگ کا روشن ہونا تھا)۔ لیکن دل میں کفر ہونے کی وجہ سے، جیسے ہی اسے موت آئے گی، یہ ظاہری روشنی ختم ہو جائے گی اور وہ آخرت کے ہولناک اندھیروں اور عذاب میں اکیلا رہ جائے گا۔</li>
+            </ul>
+
+            <h3>2۔ دوسری مثال: اندھیری رات اور کڑکتی بارش کی مثال (آیت 19-20)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 19)</div>
+            <div class="arabic-verse">
+                أَوْ كَصَيِّبٍ مِّنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ...
+            </div>
+            <ul>
+                <li><strong>مثال کی وضاحت:</strong> ان کی دوسری مثال اس بارش جیسی ہے جو آسمان سے برس رہی ہو، جس میں سیاہ اندھیرے ہوں، اور بادلوں کی کڑک (گرج) اور بجلی کی چمک ہو۔ وہ منافقین موت کے ڈر سے کڑک کی آواز سن کر اپنی انگلیاں اپنے کانوں میں ٹھونس لیتے ہیں۔ جب بجلی چمکتی ہے تو اس کی روشنی میں دو قدم چل لیتے ہیں، اور جب اندھیرا ہوتا ہے تو کھڑے کے کھڑے رہ جاتے ہیں۔</li>
+                <li><strong>حکمت و تطبیق:</strong> اس مثال میں 'بارش' سے مراد قرآن اور اسلام ہے، جو دنیا کے لیے رحمت ہے۔ 'اندھیروں اور کڑک' سے مراد وہ آزمائشیں، سخت احکام اور جہاد کے احکامات ہیں جو منافقین پر بہت بھاری گزرتے ہیں۔ جب اسلام میں فتح اور مالِ غنیمت ملتا ہے، تو منافق خوش ہو کر مسلمانوں کے ساتھ چل پڑتے ہیں (یہ بجلی کی روشنی میں چلنا ہے)۔ لیکن جیسے ہی اسلام پر کوئی آزمائش، بھوک یا جہاد کا مشکل وقت آتا ہے، تو وہ سستی کا شکار ہو کر وہیں رک جاتے ہیں (یہ اندھیرے میں کھڑے رہ جانا ہے)۔ وہ ہر وقت موت اور رسوائی کے ڈر میں مبتلا رہتے ہیں۔</li>
+            </ul>
+
+            <div class="important-note">
+                <p><strong>📌 خلاصہ:</strong> یہ دونوں مثالیں منافقین کی دو مختلف ذہنی اور نفسیاتی کیفیات کو ظاہر کرتی ہیں۔ پہلی مثال ان کے اندرونی کفر اور آخرت کی تباہی کی طرف اشارہ کرتی ہے، جبکہ دوسری مثال دنیا میں اسلام کے ساتھ ان کے دوغلے پن اور موقع پرستی کو ظاہر کرتی ہے۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ متقین کی 5 صفات اور ان کا انجام، کفار کی 2 اور منافقین کی 5 علامات، اور منافقین کی دونوں مثالوں کی وضاحت ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - متقین کی صفات، کفار و منافقین کے خصائل، منافقین کی مثالیں | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

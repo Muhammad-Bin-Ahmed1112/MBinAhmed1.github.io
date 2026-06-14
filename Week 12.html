@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - فلسفۂ حج، حرمت والے مہینے، دنیا کی حقیقت و ترجیحات | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.hajj-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.months-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.world-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: فلسفۂ حج ==================== -->
+        <div class="part-header">
+            <h2>🕋 حصہ اول: فلسفۂ حج — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 196-203)</p>
+        </div>
+
+        <div class="topic-card hajj-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>حج اسلام کا پانچواں بنیادی رکن ہے جو مالی اور بدنی عبادت کا ایک حسین سنگم ہے۔ سورہ البقرہ کی آیات (196 سے 203) میں حج کے احکام کے ساتھ ساتھ اس کا اصل روح اور فلسفہ بھی بیان کیا گیا ہے۔ حج کا مقصد صرف چند ظاہری مناسک ادا کرنا نہیں، بلکہ انسان کی باطنی اصلاح اور اللہ سے تعلق کو مضبوط کرنا ہے۔</p>
+
+            <h3>2۔ حج کا بنیادی فلسفہ اور مقاصد</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 197)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَىٰ
+            </div>
+            <p><strong>ترجمہ:</strong> "اور اپنے ساتھ سفر کا سامان لے لیا کرو، اور سب سے بہترین سامانِ سفر تقویٰ ہے۔"</p>
+            
+            <ul>
+                <li><strong>تقویٰ کا حصول (اصل زادِ راہ):</strong> احرام کی حالت میں ممنوعہ چیزوں سے بچ کر انسان ضبطِ نفس اور تقویٰ سکھتا ہے۔</li>
+                <li><strong>اخلاقی تربیت (برائیوں سے پاکیزگی):</strong> دورانِ حج لڑائی جھگڑے، گالی گلوچ اور شہوانی باتوں سے سختی سے منع کیا گیا ہے۔ ارشادِ باری تعالیٰ ہے: <em>"جو شخص ان مہینوں میں حج لازم کر لے، تو وہ حج کے دوران نہ کوئی فحش بات کرے، نہ گناہ کرے اور نہ کسی سے جھگڑا کرے"</em>۔ یہ پابندیاں انسان کو صبر اور حلم سکھاتی ہیں۔</li>
+                <li><strong>امتِ مسلمہ کا اتحاد (عالمی برادری):</strong> حج دنیا بھر کے مسلمانوں کو رنگ، نسل، زبان اور جغرافیائی حدود سے بالاتر کر کے ایک لباس (احرام) میں ایک مرکز پر جمع کرتا ہے۔ یہ مساوات اور اسلامی اخوت کا سب سے بڑا عملی نمونہ ہے۔</li>
+                <li><strong>اللہ کا کثرت سے ذکر:</strong> حج کا ایک فلسفہ یہ ہے کہ انسان دنیاوی مشاغل کو بھول کر صرف اللہ کی یاد میں گم ہو جائے۔ قرآن میں حکم ہے کہ جب تم عرفات سے واپس لوٹو تو "مشعرِ حرام" (مزدلفہ) کے پاس اللہ کا ذکر کرو، اور منیٰ کے دنوں میں بھی اللہ کو کثرت سے یاد کرو۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ دوم: حرمت والے مہینے ==================== -->
+        <div class="part-header">
+            <h2>📅 حصہ دوم: حرمت والے مہینے — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 217)</p>
+        </div>
+
+        <div class="topic-card months-card">
+            <h3>1۔ حرمت والے مہینوں کا تعارف (Sacred Months)</h3>
+            <p>اسلام سے پہلے (زمانۂ جاہلیت میں) بھی عرب کے لوگ سال کے چار مہینوں کا بے حد احترام کرتے تھے اور ان میں جنگ و جدل کو حرام سمجھتے تھے۔ اسلام نے بھی اس احترام کو برقرار رکھا۔ یہ چار مہینے درج ذیل ہیں:</p>
+            <div class="point-item">
+                <p>1. <strong>ذوالقعدہ</strong> (حج کا پہلا مہینہ) | 2. <strong>ذوالحجہ</strong> (حج کا مہینہ)<br>
+                3. <strong>محرم</strong> (سال کا پہلا مہینہ) | 4. <strong>رجب</strong> (سال کا ساتواں مہینہ)</p>
+            </div>
+
+            <h3>2۔ قرآنی احکام اور فلسفہ</h3>
+            <p>مدینہ منورہ میں ایک دفعہ مسلمانوں کے ایک دستے سے حرمت والے مہینے (رجب) کے آخر میں نادانی سے ایک کافر قتل ہو گیا، جس پر کفارِ مکہ نے شور مچایا کہ مسلمانوں نے حرمت والے مہینے کی بے حرمتی کی ہے۔ اس پر اللہ تعالیٰ نے سورہ البقرہ کی آیت 217 نازل فرمائی:</p>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 217)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                يَسْأَلُونَكَ عَنِ الشَّهْرِ الْحَرَامِ قِتَالٍ فِيهِ ۖ قُلْ قِتَالٌ فِيهِ كَبِيرٌ...
+            </div>
+            <p><strong>ترجمہ:</strong> "یہ لوگ آپ سے حرمت والے مہینے میں جنگ کرنے کے بارے میں پوچھتے ہیں، آپ کہہ دیجیے کہ اس میں جنگ کرنا بہت بڑا گناہ ہے..."</p>
+
+            <h3>3۔ حرمت والے مہینوں کے مسائل اور قوانین</h3>
+            <ul>
+                <li><strong>جنگ کی ممانعت:</strong> ان مہینوں میں اپنی طرف سے جنگ کی ابتدا کرنا گناہ ہے۔ ان مہینوں کو اللہ نے امن کا وقفہ بنایا تھا تاکہ لوگ بغیر کسی خوف کے حج اور عمرہ کر سکیں اور تجارت کر سکیں۔</li>
+                <li><strong>دفاعی جنگ کی اجازت:</strong> اگر کافر مسلمانوں پر ان مہینوں میں خود حملہ کر دیں، تو مسلمانوں کو اپنی جان اور دین کی حفاظت کے لیے جواب دینے (دفاعی جنگ) کی پوری اجازت ہے۔ (آیت 194 میں فرمایا: <em>"حرمت والے مہینے کا بدلہ حرمت والا مہینہ ہی ہے"</em>۔ یعنی اگر وہ احترام پامال کریں تو تم بھی جواب دے سکتے ہو)۔</li>
+                <li><strong>کفار کے جرائم کی سنگینی:</strong> اسی آیت میں اللہ نے واضح فرمایا کہ اگرچہ حرمت والے مہینے میں جنگ گناہ ہے، لیکن کافروں کے جرائم (لوگوں کو اللہ کے راستے سے روکنا، کفر کرنا، مسجدِ حرام سے مسلمانوں کو نکالنا اور انہیں شرک پر مجبور کرنا) اللہ کے نزدیک اس قتل سے کہیں زیادہ بڑے گناہ اور فتنہ ہیں۔</li>
+            </ul>
+        </div>
+
+        <!-- ==================== حصہ سوم: دنیا کی حقیقت اور ترجیحات کا تعین ==================== -->
+        <div class="part-header">
+            <h2>🌍 حصہ سوم: دنیا کی حقیقت اور ترجیحات کا تعین — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 155, 200-202, 212)</p>
+        </div>
+
+        <div class="topic-card world-card">
+            <h3>1۔ دنیا کی حقیقت (Reality of the World)</h3>
+            <p>سورہ البقرہ میں اللہ تعالیٰ نے دنیا کی زندگی کی اصل حقیقت کو بے نقاب کیا ہے تاکہ انسان اس کے دھوکے میں نہ آئے۔</p>
+            <ul>
+                <li><strong>ظاہری چمک دمک اور دھوکہ:</strong> آیت نمبر 212 میں ارشاد ہے: <strong>"زُيِّنَ لِلَّذِينَ كَفَرُوا الْحَيَاةُ الدُّنْيَا..."</strong> (کافروں کے لیے دنیا کی زندگی بڑی خوشنما بنا دی گئی ہے اور وہ ایمان والوں کا مذاق اڑاتے ہیں)۔ یعنی دنیا کی چمک دمک دراصل ایک امتحان ہے جس میں فاسق لوگ کھو جاتے ہیں، جبکہ یہ زندگی عارضی ہے۔</li>
+                <li><strong>آزمائش کا گھر:</strong> آیت 155 میں واضح کیا گیا کہ یہ دنیا عیش و عشرت کی جگہ نہیں بلکہ آزمائش کا گھر ہے: <em>"اور ہم ضرور تمہیں آزمائیں گے کچھ خوف، بھوک، مالوں اور جانوں کے نقصان اور پھلوں کی کمی سے"</em>۔</li>
+            </ul>
+
+            <h3>2۔ ترجیحات کا تعین (Setting Right Priorities)</h3>
+            <p>دنیا کی اس حقیقت کو جاننے کے بعد، ایک سچے مومن کو اپنی زندگی کی ترجیحات (Priorities) کیسے طے کرنی چاہئیں؟ سورہ البقرہ کی <strong>آیت نمبر 200 سے 202</strong> میں اللہ تعالیٰ نے انسانوں کی دو اقسام بیان کر کے ہماری ترجیحات کی اصلاح فرمائی ہے:</p>
+
+            <h3>الف) پہلی قسم (غلط ترجیح والے لوگ)</h3>
+            <p>کچھ لوگ ایسے ہیں جو مکہ کے میدان میں بھی اللہ سے صرف دنیا مانگتے ہیں: <strong>"رَبَّنَا آتِنَا فِي الدُّنْيَا"</strong> (اے ہمارے رب! ہمیں دنیا ہی میں سب کچھ دے دے)۔ ایسے لوگوں کی ترجیح صرف مال، دولت اور دنیاوی نفع ہوتی ہے۔ اللہ فرماتا ہے کہ ایسے لوگوں کا آخرت میں کوئی حصہ نہیں ہے۔</p>
+
+            <h3>ب) دوسری قسم (درست ترجیح والے لوگ - مومن)</h3>
+            <p>ایک سچے مومن کی ترجیح متوازن ہوتی ہے، وہ دنیا کو آخرت کی کھیتی سمجھتا ہے اور یہ جامع ترین دعا مانگتا ہے:</p>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 201)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ
+            </div>
+            <p><strong>ترجمہ:</strong> "اے ہمارے رب! ہمیں دنیا میں بھی بھلائی (صحت، حلال رزق، نیک اولاد) عطا فرما، اور آخرت میں بھی بھلائی (مغفرت، جنت) عطا فرما، اور ہمیں دوزخ کے عذاب سے بچا۔"</p>
+
+            <h3>3۔ حاصلِ کلام (Conclusion)</h3>
+            <div class="point-item">
+                <p>اللہ تعالیٰ فرماتا ہے کہ یہی وہ لوگ ہیں جن کے لیے ان کی نیک کمائی کے بدلے دونوں جہانوں میں بڑا حصہ ہے اور اللہ جلد حساب لینے والا ہے۔ اسلام ہمیں دنیا چھوڑنے (رہبانیت) کا حکم نہیں دیتا، بلکہ ہماری ترجیح یہ ہونی چاہیے کہ دنیا کا ہر کام اس نیت سے کیا جائے کہ اس سے ہماری آخرت سنور جائے اور ہم اللہ کے عذاب سے بچ جائیں۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ حج کے فلسفے میں تقویٰ، اخلاقی تربیت، اتحاد اور ذکر ضرور لکھیں۔ حرمت والے مہینوں میں چار مہینوں کے نام، قتال کی ممانعت اور دفاعی جنگ کا اصول واضح کریں۔ دنیا کی حقیقت میں دونوں اقسام اور جامع دعا (آیت 201) کو ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - فلسفۂ حج، حرمت والے مہینے، دنیا کی حقیقت و ترجیحات | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

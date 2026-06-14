@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - سورہ فاتحہ کی فضیلت، سورہ البقرہ کا تعارف و اہمیت، اہم مضامین | 30 نمبر</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip, .hadith-box {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref, .hadith-box {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.fatiha-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.baqarah-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.themes-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        .hadith-box {
+            background: #f4fae8;
+            padding: 0.7rem 1rem;
+            border-radius: 16px;
+            margin: 0.6rem 0;
+            border-right: 3px solid #95d5b2;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: سورۂ فاتحہ کی اہمیت و فضیلت ==================== -->
+        <div class="part-header">
+            <h2>📖 حصہ اول: سورۂ فاتحہ کی اہمیت و فضیلت — 10 نمبر</h2>
+            <p>سورہ الفاتحہ (مکی، 7 آیات)</p>
+        </div>
+
+        <div class="topic-card fatiha-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>سورہ الفاتحہ قرآن مجید کی سب سے پہلی سورت ہے، جو مکہ مکرمہ میں نازل ہوئی۔ "فاتحہ" کے معنی "افتتاح کرنے والی" یا "شروع کرنے والی" کے ہیں۔ یہ سورت پورے قرآن کا نچوڑ اور خلاصہ ہے، اسی لیے اسے <strong>"ام القرآن"</strong> (قرآن کی ماں) بھی کہا جاتا ہے۔</p>
+
+            <h3>2۔ اسماء اور ان کی اہمیت (Names of the Surah)</h3>
+            <p>حدیث مبارکہ کی روشنی میں اس سورت کے کئی اہم نام ہیں جو اس کی عظمت کو ظاہر کرتے ہیں:</p>
+            <ul>
+                <li><strong>السبع المثانی:</strong> اس کا مطلب ہے "بار بار دہرائی جانے والی سات آیات"۔ یہ وہ آیات ہیں جو ہر مسلمان اپنی زندگی میں روزانہ ہر نماز کی ہر رکعت میں بار بار پڑھتا ہے۔</li>
+                <li><strong>سورۃ الشفاء:</strong> یہ سورت روحانی اور جسمانی بیماریوں کے لیے سراسر شفا ہے۔</li>
+                <li><strong>الاساس:</strong> یہ قرآن مجید کی بنیاد ہے۔</li>
+            </ul>
+
+            <h3>3۔ احادیث کی روشنی میں فضیلت (Hadith References)</h3>
+            <div class="hadith-box">
+                <p>📚 <strong>قرآن کی عظیم ترین سورت:</strong> نبی کریم ﷺ نے حضرت ابو سعید بن معلیؓ سے فرمایا: "میں تمہیں مسجد سے نکلنے سے پہلے قرآن کی سب سے عظیم سورت سکھاؤں گا"، اور پھر آپ ﷺ نے سورہ فاتحہ کی تلاوت فرمائی (صحیح بخاری)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>اللہ اور بندے کے درمیان تقسیم:</strong> حدیثِ قدسی میں ہے کہ اللہ تعالیٰ فرماتا ہے: "میں نے نماز (سورہ فاتحہ) کو اپنے اور اپنے بندے کے درمیان آدھا آدھا تقسیم کر دیا ہے"۔ جب بندہ کہتا ہے 'الحمد للہ رب العالمین' تو اللہ فرماتا ہے 'میرے بندے نے میری تعریف کی' (صحیح مسلم)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>نور کی بشارت:</strong> ایک فرشتہ آسمان سے نازل ہوا اور اس نے رسول اللہ ﷺ کو خوشخبری دی کہ "آپ کو دو ایسے نور مبارک ہوں جو آپ سے پہلے کسی نبی کو نہیں دیے گئے؛ ایک سورہ فاتحہ اور دوسرا سورہ البقرہ کی آخری آیات" (صحیح مسلم)۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ دوم: سورۂ البقرہ کا تعارف اور اہمیت ==================== -->
+        <div class="part-header">
+            <h2>🐄 حصہ دوم: سورۂ البقرہ کا تعارف اور اہمیت — 10 نمبر</h2>
+            <p>سورہ البقرہ (مدنی، 286 آیات)</p>
+        </div>
+
+        <div class="topic-card baqarah-card">
+            <h3>1۔ تعارف (Introduction to Surah Al-Baqarah)</h3>
+            <ul>
+                <li><strong>مفہوم:</strong> "البقرہ" عربی زبان کا لفظ ہے جس کے معنی <strong>"گائے"</strong> کے ہیں۔ اس سورت کا نام اس میں بیان کردہ ایک خاص تاریخی واقعے (بنی اسرائیل کا گائے ذبح کرنے کا واقعہ) کی وجہ سے رکھا گیا ہے۔</li>
+                <li><strong>نزول:</strong> یہ قرآن مجید کی <strong>سب سے طویل سورت</strong> ہے۔ یہ مکہ سے مدینہ ہجرت کے بعد نازل ہونا شروع ہوئی (مدنی سورت ہے) اور اس کی تکمیل طویل عرصے میں ہوئی۔</li>
+                <li><strong>حجم:</strong> اس سورت میں کل <strong>286 آیات</strong>، 40 رکوع، 6,221 کلمات اور 25,500 حروف ہیں۔ یہ قرآن مجید کے پہلے، دوسرے اور تیسرے پارے پر محیط ہے۔</li>
+            </ul>
+
+            <h3>2۔ سورۂ البقرہ کی اہمیت و فضیلت (Hadith References)</h3>
+            <div class="hadith-box">
+                <p>📚 <strong>قرآن کا کوہان (سربراہ):</strong> رسول اللہ ﷺ نے فرمایا: "ہر چیز کی ایک چوٹی (کوہان) ہوتی ہے اور قرآن کی چوٹی سورہ البقرہ ہے" (جامع ترمذی)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>گھر سے شیطان کا فرار:</strong> آپ ﷺ نے فرمایا: "اپنے گھروں کو قبرستان نہ بناؤ، جس گھر میں سورہ البقرہ کی تلاوت کی جاتی ہے، شیطان وہاں سے بھاگ جاتا ہے" (صحیح مسلم)۔</p>
+            </div>
+            <div class="hadith-box">
+                <p>📚 <strong>قیامت کے دن سایہ:</strong> رسول اللہ ﷺ نے فرمایا: "قرآن پڑھا کرو، بالخصوص دو چمکتی ہوئی سورتیں (البقرہ اور آل عمران)، کیونکہ یہ قیامت کے دن دو بادلوں یا پرندوں کے دو جھنڈوں کی طرح آئیں گی اور اپنے پڑھنے والے کا دفاع کریں گی" (صحیح مسلم)۔</p>
+            </div>
+            <div class="important-note">
+                <p><strong>برکت کا ذریعہ:</strong> اس سورت کو پڑھنا اور اس پر عمل کرنا سراسر برکت ہے اور اس کو چھوڑنا حسرت (افسوس) کا باعث ہے۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ سوم: سورۂ البقرہ کے اہم مضامین کا تعارف ==================== -->
+        <div class="part-header">
+            <h2>📜 حصہ سوم: سورۂ البقرہ کے اہم مضامین کا تعارف — 10 نمبر</h2>
+            <p>عقائد، تاریخ، احکام اور دعائیں</p>
+        </div>
+
+        <div class="topic-card themes-card">
+            <p>سورہ البقرہ چونکہ مدنی زندگی کے آغاز میں نازل ہوئی، جب مسلمانوں کی ایک آزاد ریاست (مدینہ منورہ) قائم ہو رہی تھی، اس لیے اس میں عقائد کے ساتھ ساتھ اسلامی معاشرے کے لیے <strong>قوانین اور احکامات</strong> کثرت سے بیان کیے گئے ہیں۔ اس کے اہم مضامین درج ذیل ہیں:</p>
+
+            <h3>1۔ بنیادی عقائد کا تذکرہ (Core Beliefs)</h3>
+            <p>سورت کی ابتدا ہی میں متقین، کفار اور منافقین کا موازنہ کر کے ایمان بالغیب، نماز، زکوٰۃ اور آخرت پر یقین کی دعوت دی گئی ہے۔ توحید کے دلائل، کائنات کی تخلیق، اور حضرت آدم علیہ السلام کی پیدائش کا قصہ بیان کر کے عقیدۂ خلافتِ انسانی کو واضح کیا گیا ہے۔</p>
+
+            <h3>2۔ بنی اسرائیل کی تاریخ اور معزولی (History of Israelites)</h3>
+            <p>اس سورت کا ایک بہت بڑا حصہ (پہلا پارہ) بنی اسرائیل (یہودیوں) کے احوال پر مشتمل ہے۔ اللہ نے ان پر کیے گئے انعامات (فرعون سے نجات، من و سلویٰ، بادلوں کا سایہ) یاد دلائے اور ان کی سرکشی، حجت بازیوں اور عہد شکنیوں کا پردہ چاک کیا۔ چونکہ وہ دین کی امامت کے حقدار نہ رہے، اس لیے امامت ان سے چھین کر امتِ محمدیہ کے سپرد کر دی گئی اور اس کی علامت کے طور پر <strong>تحویلِ قبلہ</strong> (قبلہ کی تبدیلی) کا حکم دیا گیا۔</p>
+
+            <h3>3۔ فرائضِ شریعت اور احکاماتِ زندگی (Islamic Laws)</h3>
+            <p>ایک اسلامی معاشرے کو چلانے کے لیے اس سورت میں اہم ترین شرعی قوانین دیے گئے ہیں:</p>
+            <ul>
+                <li><strong>عبادات کے احکام:</strong> روزوں کی فرضیت، فلسفۂ روزہ، اعتکاف کے مسائل اور حج و عمرہ کے مناسک تفصیل سے بیان ہوئے ہیں۔</li>
+                <li><strong>معاشرتی احکام:</strong> نکاح، طلاق، عدت، رضاعت (بچوں کو دودھ پلانا) اور یتیموں کے حقوق کے قوانین۔</li>
+                <li><strong>معاشی احکام:</strong> انفاق فی سبیل اللہ (اللہ کی راہ میں خرچ کرنے) کے اصول، <strong>سود کی سخت حرمت</strong> اور سود خوروں کے خلاف اللہ کا اعلانِ جنگ۔ نیز، ادھار کے لین دین کو محفوظ کرنے کا قانون (آیتِ مُدایَنَہ)۔</li>
+                <li><strong>دفاعی احکام:</strong> اللہ کی راہ میں جہاد و قتال کی فرضیت اور اس کے ضوابط۔</li>
+            </ul>
+
+            <h3>4۔ دعاؤں پر خاتمہ</h3>
+            <div class="point-item">
+                <p>سورت کا اختتام کائنات کی عظیم ترین آیت (آیت الکرسی) کی عظمتِ توحید اور سورہ کی آخری دو آیات پر ہوتا ہے، جس میں مسلمانوں کو ایمان پر استقامت اور اپنی کمزوریوں پر اللہ سے عفو و درگزر اور "بھول چوک کی معافی" مانگنے کا طریقہ سکھایا گیا ہے۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ احادیث اور اہم نکات پیش کریں۔ سورہ فاتحہ کے نام اور فضائل، سورہ البقرہ کے تعارف (حجم، نام، نزول) اور 3-4 احادیث، اور سورہ البقرہ کے چار اہم مضامین (عقائد، بنی اسرائیل کی تاریخ، احکامِ شریعت، دعائیں) ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - سورہ فاتحہ کی فضیلت، سورہ البقرہ کا تعارف و اہمیت، اہم مضامین | قرآن مجید<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

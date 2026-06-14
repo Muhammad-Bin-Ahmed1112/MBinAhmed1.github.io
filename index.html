@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - سورہ البقرہ | مرکزی اشاریہ (تصحیح شدہ - Week 10 صحیح مقام پر)</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .container {
+                max-width: 100%;
+                padding: 0.5cm;
+            }
+            .category-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+            .stats, .description, .footer-note {
+                background: #f5f5f5;
+                break-inside: avoid;
+            }
+            .header {
+                margin-bottom: 1cm;
+            }
+            @page {
+                size: A4;
+                margin: 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page) " - مرکزی اشاریہ (سورہ البقرہ)";
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+        }
+
+        /* Screen styles */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 28px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            padding-bottom: 0.4rem;
+            margin-bottom: 0.5rem;
+        }
+        .sub-title {
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.3rem;
+        }
+        .description {
+            background: #f0f7ea;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #3a5a3a;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Stats Banner */
+        .stats {
+            background: #eaf4e4;
+            border-radius: 28px;
+            padding: 0.8rem 1.2rem;
+            margin: 1rem 0 1.5rem 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        .stats strong {
+            color: #2d6a4f;
+            font-size: 1.1rem;
+        }
+
+        /* Legend */
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .legend-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: white;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .legend-color {
+            width: 18px;
+            height: 18px;
+            border-radius: 4px;
+        }
+
+        /* Category Grid */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Category Cards */
+        .category-card {
+            background: white;
+            border-radius: 24px;
+            padding: 1rem 1.2rem 1.2rem 1.2rem;
+            box-shadow: 0 6px 14px rgba(60, 80, 40, 0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border-right: 5px solid;
+            break-inside: avoid;
+        }
+        .category-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 22px rgba(60, 80, 40, 0.1);
+        }
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #e2e8da;
+        }
+        .category-icon {
+            font-size: 1.8rem;
+        }
+        .category-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 0;
+            color: #3b6e47;
+        }
+        .category-desc {
+            font-size: 0.75rem;
+            color: #6f8f6a;
+            margin-bottom: 0.8rem;
+        }
+        .topic-list {
+            list-style: none;
+            padding: 0;
+        }
+        .topic-list li {
+            margin-bottom: 0.5rem;
+            padding-right: 0.4rem;
+            border-right: 2px solid #e0e8d0;
+        }
+        .topic-list a {
+            text-decoration: none;
+            color: #4a6e3e;
+            font-size: 0.85rem;
+            display: block;
+            padding: 0.2rem 0;
+            transition: color 0.2s, padding-right 0.2s;
+        }
+        .topic-list a:hover {
+            color: #1f5437;
+            padding-right: 0.2rem;
+            border-right-color: #74c69d;
+        }
+        .week-badge {
+            font-size: 0.65rem;
+            background: #eef2e8;
+            padding: 0.1rem 0.4rem;
+            border-radius: 20px;
+            margin-right: 0.3rem;
+            color: #5a7a4a;
+        }
+
+        /* Card border colors */
+        .card-aqaid { border-right-color: #40916c; }
+        .card-ahkam { border-right-color: #52b788; }
+        .card-tarikh { border-right-color: #74c69d; }
+        .card-fazail { border-right-color: #95d5b2; }
+        .card-dua { border-right-color: #b7e0b0; }
+        .card-misc { border-right-color: #c8e6c0; }
+
+        .footer-note {
+            background: #f8f6f0;
+            border-radius: 24px;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #6b8c60;
+            margin-top: 1.5rem;
+            border-right: 4px solid #dabb8c;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.2rem;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 0.8rem;
+            }
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="main-title">📚 امتحانی مٹیریل - سورہ البقرہ</div>
+        <div class="sub-title">جامع اسلامیات (اسلامیات لازمی) | ہر حصہ 10 نمبر | مکمل اسباق (تصحیح شدہ ترتیب)</div>
+        <div class="description">
+            یہ مرکزی اشاریہ تمام اسباق کو موضوعاتی انداز میں پیش کرتا ہے۔ <strong>Week 10 کو اب صحیح مقام پر رکھ دیا گیا ہے (توحید و عقائد کے بعد)</strong>۔ نیچے دیے گئے لنکس پر کلک کر کے متعلقہ مٹیریل تک رسائی حاصل کریں۔ ہر فائل A4 پرنٹ کے لیے بہتر بنائی گئی ہے۔
+        </div>
+    </div>
+
+    <div class="stats">
+        📊 مجموعی طور پر <strong>16 ہفتوں کے جامع اسباق</strong> شامل ہیں، جن میں <strong>40+ اہم موضوعات</strong> کا احاطہ کیا گیا ہے۔ ہر موضوع 10 نمبر کے مطابق ترتیب دیا گیا ہے۔
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+        <div class="legend-badge"><div class="legend-color" style="background:#40916c;"></div> عقائد و توحید</div>
+        <div class="legend-badge"><div class="legend-color" style="background:#52b788;"></div> عبادات و احکام</div>
+        <div class="legend-badge"><div class="legend-color" style="background:#74c69d;"></div> تاریخ و انبیاء</div>
+        <div class="legend-badge"><div class="legend-color" style="background:#95d5b2;"></div> فضائل و اخلاق</div>
+        <div class="legend-badge"><div class="legend-color" style="background:#b7e0b0;"></div> دعائیں و مناجات</div>
+        <div class="legend-badge"><div class="legend-color" style="background:#c8e6c0;"></div> متفرق / اہم واقعات</div>
+    </div>
+
+    <!-- Main Grid - CORRECTED ORDER (Week 10 now in proper position) -->
+    <div class="category-grid">
+        
+        <!-- CARD 1: سورہ فاتحہ و البقرہ تعارف -->
+        <div class="category-card card-fazail">
+            <div class="category-header">
+                <span class="category-icon">📖</span>
+                <div class="category-title">سورہ فاتحہ و البقرہ تعارف</div>
+            </div>
+            <div class="category-desc">سورہ فاتحہ کی فضیلت، سورہ البقرہ کا تعارف، اہم مضامین</div>
+            <ul class="topic-list">
+                <li><a href="Week%201.html" target="_blank">📌 سورہ فاتحہ کی فضیلت (10 نمبر) <span class="week-badge">Week 1</span></a></li>
+                <li><a href="Week%201.html" target="_blank">🐄 سورہ البقرہ کا تعارف و اہمیت (10 نمبر)</a></li>
+                <li><a href="Week%201.html" target="_blank">📜 سورہ البقرہ کے اہم مضامین (10 نمبر)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 2: متقین، کفار، منافقین -->
+        <div class="category-card card-aqaid">
+            <div class="category-header">
+                <span class="category-icon">🌿</span>
+                <div class="category-title">متقین، کفار، منافقین</div>
+            </div>
+            <div class="category-desc">متقین کی صفات، کفار و منافقین کے خصائل، منافقین کی مثالیں</div>
+            <ul class="topic-list">
+                <li><a href="Week%202.html" target="_blank">✨ متقین کی 5 صفات (آیات 2-5) <span class="week-badge">Week 2</span></a></li>
+                <li><a href="Week%202.html" target="_blank">⚠️ کفار کے خصائل (آیات 6-7)</a></li>
+                <li><a href="Week%202.html" target="_blank">🔥 منافقین کے خصائل (آیات 8-16)</a></li>
+                <li><a href="Week%202.html" target="_blank">💡 منافقین کی قرآنی مثالیں (آگ اور بارش)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 3: توحید، شرک، اعجاز قرآن، قصہ آدم -->
+        <div class="category-card card-aqaid">
+            <div class="category-header">
+                <span class="category-icon">🕋</span>
+                <div class="category-title">توحید و عقائد (حصہ اول)</div>
+            </div>
+            <div class="category-desc">توحید کے دلائل، شرک کا انجام، اعجاز قرآن، قصہ آدم و ابلیس</div>
+            <ul class="topic-list">
+                <li><a href="Week%203.html" target="_blank">📖 توحید کے دلائل (آیات 21,22,164) <span class="week-badge">Week 3</span></a></li>
+                <li><a href="Week%203.html" target="_blank">❌ شرک اور عبرت ناک انجام</a></li>
+                <li><a href="Week%203.html" target="_blank">✨ اعجازِ قرآن (چیلنج آیات 23-24)</a></li>
+                <li><a href="Week%203.html" target="_blank">👤 قصہ آدمؑ و ابلیس (سجدہ، تکبر، ہبوط)</a></li>
+                <li><a href="Week%203.html" target="_blank">💡 قرآنی تمثیلات (مچھر، آگ، بارش کی مثالیں)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 4: توحید، شرک، اکل حلال، فلسفہ روزہ (WEEK 10 - NOW IN CORRECT POSITION) -->
+        <div class="category-card card-aqaid">
+            <div class="category-header">
+                <span class="category-icon">🌙</span>
+                <div class="category-title">توحید، شرک، اکل حلال، فلسفہ روزہ</div>
+            </div>
+            <div class="category-desc">توحید کے 4 دلائل، شرک کا انجام، حلال گوشت کے 4 احکام، روزے کے 4 مقاصد</div>
+            <ul class="topic-list">
+                <li><a href="Week%2010.html" target="_blank">🕋 توحید کے دلائل (آیات 21,22,164) <span class="week-badge">Week 10</span></a></li>
+                <li><a href="Week%2010.html" target="_blank">❌ شرک کا عبرت ناک انجام (اعمال برباد، جہنم)</a></li>
+                <li><a href="Week%2010.html" target="_blank">🥩 اکلِ حلال کے احکام (4 حرام چیزیں، مجبوری کا استثنیٰ)</a></li>
+                <li><a href="Week%2010.html" target="_blank">🌙 فلسفۂ روزہ (تقویٰ، ضبط نفس، شکر گزاری، ہمدردی)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 5: بنی اسرائیل کا تعارف، فضیلت، انعامات -->
+        <div class="category-card card-tarikh">
+            <div class="category-header">
+                <span class="category-icon">📜</span>
+                <div class="category-title">بنی اسرائیل (حصہ اول)</div>
+            </div>
+            <div class="category-desc">بنی اسرائیل کا تعارف، تاریخی پس منظر، وجہ فضیلت، الٰہی انعامات</div>
+            <ul class="topic-list">
+                <li><a href="Week%204.html" target="_blank">🏛️ بنی اسرائیل کا تعارف و مفہوم <span class="week-badge">Week 4</span></a></li>
+                <li><a href="Week%204.html" target="_blank">⭐ عالمی فضیلت کی وجوہات (آیات 47,122)</a></li>
+                <li><a href="Week%204.html" target="_blank">🎁 6 عظیم انعامات (سمندر کا پھٹنا، من و سلویٰ، بادل کا سایہ وغیرہ)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 6: واقعہ سبت، ذبح بقرہ، باطل عقائد -->
+        <div class="category-card card-tarikh">
+            <div class="category-header">
+                <span class="category-icon">🐟</span>
+                <div class="category-title">بنی اسرائیل (واقعات و عقائد)</div>
+            </div>
+            <div class="category-desc">واقعہ سبت، واقعہ گائے (ذبح بقرہ)، بنی اسرائیل کے باطل عقائد</div>
+            <ul class="topic-list">
+                <li><a href="Week%205.html" target="_blank">🐟 واقعہ سبت (ہفتے کا واقعہ اور بندر بننا) <span class="week-badge">Week 5</span></a></li>
+                <li><a href="Week%205.html" target="_blank">🐄 واقعہ ذبح بقرہ (گائے والا واقعہ - سورہ کا نام)</a></li>
+                <li><a href="Week%205.html" target="_blank">📚 بنی اسرائیل کے 4 باطل عقائد (جہنم، نسلی برتری، شرک)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 7: میثاق بنی اسرائیل، جبرائیل سے دشمنی، ہاروت ماروت -->
+        <div class="category-card card-misc">
+            <div class="category-header">
+                <span class="category-icon">⚡</span>
+                <div class="category-title">میثاق، جبرائیل، ہاروت و ماروت</div>
+            </div>
+            <div class="category-desc">میثاقِ بنی اسرائیل، حضرت جبرائیلؑ سے دشمنی، واقعہ جادو (بابل)</div>
+            <ul class="topic-list">
+                <li><a href="Week%206.html" target="_blank">📜 میثاقِ بنی اسرائیل (آیات 83-84) <span class="week-badge">Week 6</span></a></li>
+                <li><a href="Week%206.html" target="_blank">⚡ یہودیوں کی حضرت جبرائیلؑ سے دشمنی (آیات 97-98)</a></li>
+                <li><a href="Week%206.html" target="_blank">🔮 واقعہ ہاروت و ماروت (جادو کا فتنہ - آیت 102)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 8: یہود و نصاریٰ، حضرت ابراہیم، خانہ کعبہ، دعا -->
+        <div class="category-card card-tarikh">
+            <div class="category-header">
+                <span class="category-icon">🕊️</span>
+                <div class="category-title">ابراہیمؑ، کعبہ، یہود و نصاریٰ</div>
+            </div>
+            <div class="category-desc">یہود و نصاریٰ کی مخاصمت، ابراہیمؑ کی آزمائش، کعبہ کی فضیلت، دعائے ابراہیمی</div>
+            <ul class="topic-list">
+                <li><a href="Week%207.html" target="_blank">⚔️ یہود و نصاریٰ کی باہمی مخاصمت (آیت 113) <span class="week-badge">Week 7</span></a></li>
+                <li><a href="Week%207.html" target="_blank">🕊️ حضرت ابراہیمؑ کی آزمائشیں اور انعامات (آیت 124)</a></li>
+                <li><a href="Week%207.html" target="_blank">🕋 خانہ کعبہ کی 4 فضیلتیں (آیت 125)</a></li>
+                <li><a href="Week%207.html" target="_blank">🤲 حضرت ابراہیمؑ و اسماعیلؑ کی دعا (آیات 127-129)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 9: تحویل قبلہ اور فرائض نبوت -->
+        <div class="category-card card-ahkam">
+            <div class="category-header">
+                <span class="category-icon">🕋</span>
+                <div class="category-title">تحویل قبلہ و فرائض نبوت</div>
+            </div>
+            <div class="category-desc">تحویلِ قبلہ (قبلہ کی تبدیلی)، فرائضِ نبوت (تلاوت، تزکیہ، تعلیم کتاب و حکمت)</div>
+            <ul class="topic-list">
+                <li><a href="Week%208.html" target="_blank">🕋 تحویلِ قبلہ (آیات 142-144) اور مسجد قبلتین <span class="week-badge">Week 8</span></a></li>
+                <li><a href="Week%208.html" target="_blank">📖 فرائضِ نبوت کے 4 ارکان (آیات 129, 151)</a></li>
+                <li><a href="Week%208.html" target="_blank">📌 ترتیب کا فرق (تزکیہ مقدم بر تعلیم)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 10: اہمیت دعا، جہاد، انفاق -->
+        <div class="category-card card-dua">
+            <div class="category-header">
+                <span class="category-icon">🤲</span>
+                <div class="category-title">دعا، جہاد، انفاق فی سبیل اللہ</div>
+            </div>
+            <div class="category-desc">دعا کی اہمیت (آیت 186)، جہاد کے اصول، انفاق کا تصور و ثواب</div>
+            <ul class="topic-list">
+                <li><a href="Week%2011.html" target="_blank">🤲 اہمیتِ دعا (آیت 186 - "اُجِیبُ دَعۡوَۃَ الدَّاعِ") <span class="week-badge">Week 11</span></a></li>
+                <li><a href="Week%2011.html" target="_blank">⚔️ جہاد فی سبیل اللہ کے احکام و اصول (آیات 190-193)</a></li>
+                <li><a href="Week%2011.html" target="_blank">💰 انفاق فی سبیل اللہ (700 گنا ثواب، ہلاکت سے بچاؤ)</a></li>
+                <li><a href="Week%2011.html" target="_blank">📌 انفاق کے 3 سنہری اصول (اخلاص، احسان نہ جتانا، حلال کمائی)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 11: فلسفہ حج، حرمت والے مہینے، دنیا کی حقیقت -->
+        <div class="category-card card-ahkam">
+            <div class="category-header">
+                <span class="category-icon">🕋</span>
+                <div class="category-title">فلسفہ حج و حرمت والے مہینے</div>
+            </div>
+            <div class="category-desc">حج کے 4 فلسفے، حرمت والے 4 مہینے، دنیا کی حقیقت اور ترجیحات کا تعین</div>
+            <ul class="topic-list">
+                <li><a href="Week%2012.html" target="_blank">🕋 فلسفۂ حج (تقویٰ، اتحاد، ذکر) <span class="week-badge">Week 12</span></a></li>
+                <li><a href="Week%2012.html" target="_blank">📅 حرمت والے مہینے اور ان کے مسائل (آیت 217)</a></li>
+                <li><a href="Week%2012.html" target="_blank">🌍 دنیا کی حقیقت اور مومن کی دعا (آیت 201)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 12: عائلی قوانین -->
+        <div class="category-card card-ahkam">
+            <div class="category-header">
+                <span class="category-icon">👨‍👩‍👧</span>
+                <div class="category-title">عائلی قوانین (Family Laws)</div>
+            </div>
+            <div class="category-desc">ایلاء، طلاق، عدت، مہر، رضاعت (آیات 226-230, 233-234, 237)</div>
+            <ul class="topic-list">
+                <li><a href="Week%2013.html" target="_blank">📖 ایلاء (قسم کھانا) اور 4 ماہ کی مہلت <span class="week-badge">Week 13</span></a></li>
+                <li><a href="Week%2013.html" target="_blank">💔 طلاق کے مراتب (دو طلاقیں، طلاق مغلظہ، حلالہ شرعی)</a></li>
+                <li><a href="Week%2013.html" target="_blank">⏳ عدت کی 3 اقسام (تین حیض، چار مہینے دس دن، وضع حمل)</a></li>
+                <li><a href="Week%2013.html" target="_blank">💰 مہر (حقوقِ نسواں، آدھا مہر)</a></li>
+                <li><a href="Week%2013.html" target="_blank">🍼 رضاعت (دو سال، باپ کی ذمہ داری، دایہ کا حق)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 13: حفاظت نماز، قرض حسنہ، واقعہ طالوت -->
+        <div class="category-card card-misc">
+            <div class="category-header">
+                <span class="category-icon">📿</span>
+                <div class="category-title">حفاظت نماز، قرض حسنہ، طالوت</div>
+            </div>
+            <div class="category-desc">حفاظت نماز (آیت 238)، صلوٰۃِ وُسطیٰ، قرض حسنہ (700 گنا)، جالوت کا قتل</div>
+            <ul class="topic-list">
+                <li><a href="Week%2014.html" target="_blank">📿 حفاظتِ نماز اور نمازِ عصر کی تاکید <span class="week-badge">Week 14</span></a></li>
+                <li><a href="Week%2014.html" target="_blank">💰 قرضِ حسنہ کے 5 اصول (آیت 245)</a></li>
+                <li><a href="Week%2014.html" target="_blank">⚔️ واقعہ طالوت و جالوت (دریا کا امتحان، تابعوت سکینہ، داؤدؑ کا قتل)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 14: آیت الکرسی، حضرت ابراہیمؑ کا مکالمہ، صدقات کے اصول -->
+        <div class="category-card card-fazail">
+            <div class="category-header">
+                <span class="category-icon">✨</span>
+                <div class="category-title">آیت الکرسی، ابراہیمؑ، صدقات</div>
+            </div>
+            <div class="category-desc">آیت الکرسی کی 10 صفات، نمرود سے مکالمہ، پرندوں کا واقعہ، صدقات کے 5 اصول</div>
+            <ul class="topic-list">
+                <li><a href="Week%2015.html" target="_blank">📖 آیت الکرسی کی فضیلت و 10 صفات <span class="week-badge">Week 15</span></a></li>
+                <li><a href="Week%2015.html" target="_blank">🕊️ حضرت ابراہیمؑ کا نمرود اور اللہ سے مکالمہ</a></li>
+                <li><a href="Week%2015.html" target="_blank">💝 صدقات کے 5 سنہری اصول (اخلاص، احسان نہ جتانا، حلال، بہترین مال، خفیہ صدقہ)</a></li>
+            </ul>
+        </div>
+
+        <!-- CARD 15: سود، قرض کے مسائل، بھول چوک کی دعا -->
+        <div class="category-card card-ahkam">
+            <div class="category-header">
+                <span class="category-icon">💰</span>
+                <div class="category-title">سود، قرض کے مسائل، بھول چوک کی دعا</div>
+            </div>
+            <div class="category-desc">سود کے نقصانات، اعلانِ جنگ، آیتِ مُدایَنہ (7 اصول)، آخری دو آیات کی دعا</div>
+            <ul class="topic-list">
+                <li><a href="Week%2016.html" target="_blank">⚠️ سود کے نقصانات اور سود خوروں کے خلاف اعلان جنگ (آیات 278-279) <span class="week-badge">Week 16</span></a></li>
+                <li><a href="Week%2016.html" target="_blank">📝 قرض کے 7 مسائل (آیتِ مُدایَنَہ - لکھنا، گواہ، رہن وغیرہ)</a></li>
+                <li><a href="Week%2016.html" target="_blank">🤲 بھول چوک کی دعا (سورہ البقرہ کی آخری دو آیات - 285-286)</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer Note -->
+    <div class="footer-note">
+        📌 <strong>رہنمائی:</strong> تمام فائلیں "Week X.html" کے نام سے محفوظ ہیں اور اسی ڈائریکٹری میں موجود ہیں۔ <strong>Week 10 (توحید، شرک، اکل حلال، فلسفہ روزہ) اب صحیح مقام پر رکھ دیا گیا ہے۔</strong> ہر فائل A4 سائز کے مطابق ڈیزائن کی گئی ہے، جمل نوری نستعلیق اور عربی فونٹس کے ساتھ۔
+    </div>
+
+    <footer>
+        © امتحانی مٹیریل - سورہ البقرہ (تفسیر و مضامین) | ہر حصہ 10 نمبر | مکمل اسلامیات لازمی<br>
+        تمام اسباق موضوعاتی ترتیب کے ساتھ | خط: جمل نوری نستعلیق & عربی: شہرزادہ / أميری
+    </footer>
+</div>
+</body>
+</html>

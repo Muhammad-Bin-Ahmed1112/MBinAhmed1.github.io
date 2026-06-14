@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - 30 نمبر (حفاظت نماز، قرض حسنہ، واقعہ طالوت) | سورہ البقرہ</title>
+    <!-- Fonts: Jameel Noori Nastaleeq for Urdu + Scheherazade/Amiri for Arabic -->
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* === PRINT STYLES - A4 OPTIMIZED === */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .part-card, .verse-ref, .exam-tip, .sub-section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .part-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - fresh greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        /* Main Title */
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        /* Part Headers (30 marks, 10 each) */
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        /* Cards for each part content */
+        .part-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        /* Green shades for different sections */
+        .part-card.salah-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .part-card.qard-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .part-card.talut-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        hr {
+            margin: 0.8rem 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(to left, #c8e0bc, transparent);
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">امتحانی مٹیریل - 30 نمبر کے سوال کے لیے</div>
+            <div class="sub-head">(ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: حفاظتِ نماز ==================== -->
+        <div class="part-header">
+            <h2>📿 حصہ اول: حفاظتِ نماز — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 238-239) کی روشنی میں</p>
+        </div>
+
+        <div class="part-card salah-card">
+            <h3>1۔ مقدمہ (Introduction)</h3>
+            <p>نماز دینِ اسلام کا دوسرا اہم ترین رکن ہے، لیکن سورہ البقرہ میں اللہ تعالیٰ نے صرف نماز پڑھنے کا نہیں، بلکہ نمازوں کی "حفاظت" کرنے کا حکم دیا ہے۔ حفاظت کا مطلب یہ ہے کہ نماز کو اس کے تمام ظاہری اور باطنی آداب، صحیح وقت اور خشوع و خضوع کے ساتھ ادا کیا جائے۔</p>
+
+            <h3>2۔ قرآنی آیت اور ترجمہ (Quranic Reference)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 238)</div>
+            <div class="arabic-verse">
+                حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ وَقُومُوا لِلَّهِ قَانِتِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "تمام نمازوں کی حفاظت کرو، بالخصوص درمیان والی نماز (نمازِ عصر) کی، اور اللہ کے سامنے باادب (خاموش) کھڑے رہا کرو۔"</p>
+
+            <h3>3۔ "نماز کی حفاظت" کے عملی طریقے</h3>
+            <ul>
+                <li><strong>وقت کی پابندی:</strong> نماز کو اس کے مقررہ وقت پر ادا کرنا۔ سستی کی وجہ سے نماز کو قضا کرنا حفاظت کے خلاف ہے۔</li>
+                <li><strong>ارکان کی درستگی:</strong> وضو اچھی طرح کرنا، قیام، رکوع اور سجدے کو اطمینان سے ادا کرنا اور جلد بازی سے پرہیز کرنا۔</li>
+                <li><strong>جماعت کا اہتمام:</strong> مردوں کے لیے مسجد میں باجماعت نماز کا اہتمام کرنا نماز کی حفاظت کا حصہ ہے۔</li>
+            </ul>
+
+            <h3>4۔ صلوٰۃِ وُسطیٰ (درمیان والی نماز) کی اہمیت</h3>
+            <p>آیت میں خاص طور پر "الصلوٰۃ الوسطیٰ" کی حفاظت کا حکم دیا گیا ہے۔</p>
+            <ul>
+                <li><strong>عصر کی نماز:</strong> جمہور مفسرین اور احادیث کے مطابق اس سے مراد <strong>عصر کی نماز</strong> ہے۔</li>
+                <li><strong>خاص تاکید کی وجہ:</strong> عصر کا وقت ایسا ہوتا ہے جب انسان یا تو کاروبار اور دکان داری میں مصروف ہوتا ہے یا سارا دن کام کر کے تھک چکا ہوتا ہے۔ ایسے وقت میں غفلت کا امکان زیادہ ہوتا ہے، اس لیے اللہ نے اس نماز کا نام الگ سے لے کر اس کی تاکید فرمائی۔</li>
+            </ul>
+
+            <h3>5۔ خوف اور جنگ کے حالات میں نماز (صلوٰۃِ خوف)</h3>
+            <p>اس سے اگلی ہی آیت (آیت 239) میں اللہ فرماتا ہے کہ اگر تم سفر میں ہو، یا دشمن کا خوف یا جنگ کی حالت ہو، تو تب بھی نماز معاف نہیں ہے۔ تم <strong>پیدل چلتے ہوئے یا سواری کی حالت میں</strong> جس طرح ممکن ہو، اشارے سے نماز پڑھو۔ اس سے معلوم ہوتا ہے کہ اسلام میں نماز کی حفاظت کس قدر لازمی ہے۔</p>
+        </div>
+
+        <!-- ==================== حصہ دوم: قرضِ حسنہ ==================== -->
+        <div class="part-header">
+            <h2>💰 حصہ دوم: قرضِ حسنہ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیت 245) کی روشنی میں</p>
+        </div>
+
+        <div class="part-card qard-card">
+            <h3>1۔ لغوی و اصطلاحی مفہوم (Meaning)</h3>
+            <ul>
+                <li><strong>قرضِ حسنہ کا مطلب:</strong> "خوبصورت اور اچھا قرض"۔</li>
+                <li><strong>شرعی تعریف:</strong> ایسا قرض جو کسی ضرورت مند کو خالص اللہ کی رضا کے لیے، بغیر کسی دنیاوی فائدے، سود یا احسان جتائے دیا جائے، اور واپسی کے لیے اس پر سختی نہ کی جائے۔ وسیع معنوں میں اللہ کی راہ میں مال خرچ کرنے (انفاق فی سبیل اللہ) کو بھی قرضِ حسنہ کہا جاتا ہے۔</li>
+            </ul>
+
+            <h3>2۔ قرآنی آیت اور ترجمہ (Quranic Reference)</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 245)</div>
+            <div class="arabic-verse">
+                مَّن ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا فَيُضَاعِفَهُ لَهُ أَضْعَافًا كَثِيرَةً...
+            </div>
+            <p><strong>ترجمہ:</strong> "کون ہے جو اللہ کو قرضِ حسنہ دے؟ تاکہ اللہ اسے اس کے لیے کئی گنا بڑھا چڑھا کر واپس کرے، اور اللہ ہی (رزق کو) تنگ بھی کرتا ہے اور کشادہ بھی۔"</p>
+
+            <h3>3۔ اللہ کو قرض دینے کی حکمت</h3>
+            <p>اللہ تعالیٰ تو سب کا رزاق ہے، اسے کسی سے قرض لینے کی ضرورت نہیں ہے۔ لیکن اللہ نے غریبوں کی مدد کو "اپنے ذمے قرض" قرار دیا تاکہ:</p>
+            <ul>
+                <li><strong>امیروں کا دل بڑا ہو:</strong> انسان یہ سمجھے کہ وہ کسی فقیر پر احسان نہیں کر رہا، بلکہ کائنات کے مالک کے ساتھ تجارت کر رہا ہے۔</li>
+                <li><strong>غریب کی عزتِ نفس قائم رہے:</strong> غریب کو مانگتے ہوئے شرمندگی نہ ہو کیونکہ اس کی مدد دراصل اللہ کو قرض دینا ہے۔</li>
+            </ul>
+
+            <h3>4۔ قرضِ حسنہ کی شرائط (مقبولیت کے اصول)</h3>
+            <ul>
+                <li><strong>اخلاصِ نیت:</strong> وہ صرف اور صرف اللہ کی خوشنودی کے لیے ہو، دکھاوے یا شہرت کے لیے نہ ہو۔</li>
+                <li><strong>احسان نہ جتانا:</strong> دینے کے بعد غریب کو طعنہ نہ دیا جائے اور نہ ہی اسے ذلیل کیا جائے۔</li>
+                <li><strong>حلال کمائی:</strong> مال بالکل حلال ذرائع سے کمایا گیا ہو۔</li>
+                <li><strong>طیب اور بہترین مال:</strong> اللہ کی راہ میں گھٹیا یا فالتو چیز نہ دی جائے، بلکہ وہ چیز دی جائے جو انسان خود اپنے لیے پسند کرتا ہو۔</li>
+            </ul>
+
+            <h3>5۔ اجر و ثواب</h3>
+            <p>اللہ کا وعدہ ہے کہ جو شخص یہ قرض دے گا، اللہ دنیا میں اس کے رزق میں برکت دے گا اور آخرت میں اسے <strong>سات سو گنا یا اس سے بھی زیادہ</strong> بڑھا کر واپس کرے گا۔</p>
+        </div>
+
+        <!-- ==================== حصہ سوم: واقعہ طالوت ==================== -->
+        <div class="part-header">
+            <h2>⚔️ حصہ سوم: واقعہ طالوت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 246-251) کی روشنی میں</p>
+        </div>
+
+        <div class="part-card talut-card">
+            <h3>1۔ واقعے کا پس منظر (Background)</h3>
+            <p>حضرت موسیٰ علیہ السلام کے بعد بنی اسرائیل پر ایک ایسا دور آیا جب وہ بہت کمزور ہو گئے اور عمالقہ نامی ایک ظالم قوم (جس کا بادشاہ <strong>جالوت</strong> تھا) نے ان پر حملہ کر کے انہیں گھروں سے نکال دیا اور ان کا مقدس صندوق (تابوتِ سکینہ) بھی چھین لیا۔ بنی اسرائیل نے اپنے وقت کے نبی (حضرت شموئیلؑ) سے درخواست کی کہ ہمارے لیے کوئی امیر یا بادشاہ مقرر کر دیں تاکہ ہم اس کی قیادت میں اللہ کی راہ میں جنگ لڑیں۔</p>
+
+            <h3>2۔ طالوت کا انتخاب اور بنی اسرائیل کا اعتراض</h3>
+            <p>اللہ کے حکم سے نبی نے <strong>"طالوت"</strong> کو ان کا بادشاہ مقرر کیا۔ طالوت ایک غریب لیکن نہایت عقلمند اور بہادر انسان تھے۔ بنی اسرائیل نے ان کی غریبی کی وجہ سے اعتراض کیا اور کہا: <em>"یہ ہمارے بادشاہ کیسے بن سکتے ہیں؟ ان کے پاس تو مال و دولت ہی نہیں ہے، ان سے زیادہ حقدار تو ہم ہیں۔"</em></p>
+
+            <h3>3۔ اللہ کا جواب اور طالوت کی نشانیاں</h3>
+            <p>ان کے نبی نے جواب دیا کہ اللہ نے طالوت کو دو بڑی بنیادوں پر منتخب کیا ہے:</p>
+            <ul>
+                <li><strong>علمی برتری:</strong> وہ جنگی حکمتِ عملی اور دین کا گہرا علم رکھتے ہیں۔</li>
+                <li><strong>جسمانی طاقت:</strong> وہ ایک قوی اور مضبوط جسم کے مالک ہیں (بادشاہت کے لیے مال سے زیادہ علم اور طاقت کی ضرورت ہوتی ہے)۔</li>
+            </ul>
+            <p><strong>سلطنت کی نشانی:</strong> اللہ نے ان کی بادشاہت کی سچائی کے لیے نشانی یہ دکھائی کہ فرشتے ان کا کھویا ہوا <strong>"تابوتِ سکینہ"</strong> (مقدس صندوق) اڑاتے ہوئے واپس لے آئے۔</p>
+
+            <h3>4۔ لشکر کی آزمائش (دریا کا واقعہ)</h3>
+            <p>جب طالوت ایک بڑا لشکر لے کر دشمن (جالوت) سے لڑنے نکلے، تو راستے میں شدید گرمی کے دوران ایک دریا آیا۔ طالوت نے اپنے لشکر کا امتحان لینے کے لیے کہا: <em>"اللہ تمہیں اس دریا سے آزمائے گا۔ جو اس کا پانی پیئے گا وہ میرے لشکر سے نہیں رہے گا، سوائے اس کے جو اپنے ہاتھ سے صرف ایک چُلو پانی پی لے"۔</em></p>
+            <p><strong>نتیجہ:</strong> اکثریت نے نافرمانی کی اور پیٹ بھر کر پانی پی لیا جس سے وہ سست ہو گئے۔ صرف چند سو (تقریباً 313) وفادار لوگ بچے جنہوں نے حکم مانا۔</p>
+
+            <h3>5۔ جالوت کا قتل اور فتح</h3>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                كَم مِّن فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ...
+            </div>
+            <p><strong>ترجمہ:</strong> "کئی مرتبہ ایسا ہوا ہے کہ ایک چھوٹی سی جماعت اللہ کے حکم سے بڑی جماعت پر غالب آ گئی ہے"۔</p>
+            <p>اس جنگ میں طالوت کے لشکر میں ایک نوجوان شامل تھے جن کا نام <strong>حضرت داؤد (علیہ السلام)</strong> تھا۔ انہوں نے اپنی گوپیا (غلیل نما ہتھیار) سے ظالم بادشاہ جالوت کو قتل کر دیا، جس کے بعد عمالقہ کا لشکر بھاگ کھڑا ہوا اور اللہ نے مسلمانوں کو فتح عطا فرمائی۔ بعد میں اللہ نے حضرت داؤدؑ کو نبوت اور بادشاہت دونوں عطا کیں۔</p>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ واقعہ طالوت میں دریا کا واقعہ، تابعوت سکینہ اور جالوت کا قتل ضرور لکھیں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - 30 نمبر (حفاظت نماز، قرض حسنہ، واقعہ طالوت) | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>

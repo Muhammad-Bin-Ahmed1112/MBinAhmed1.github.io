@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>امتحانی مٹیریل - بنی اسرائیل کا تعارف، وجہ فضیلت، اور الٰہی انعامات | سورہ البقرہ</title>
+    <style>
+        /* Jameel Noori Nastaleeq font */
+        @font-face {
+            font-family: 'Jameel Noori Nastaleeq';
+            src: local('Jameel Noori Nastaleeq'), local('JameelNooriNastaleeq'), url('https://raw.githubusercontent.com/sepso/awesome-fonts/main/JameelNooriNastaleeq.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Arabic fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* PRINT STYLES - A4 OPTIMIZED */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .paper-container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                padding: 0;
+                border-radius: 0;
+                width: 100%;
+                max-width: 100%;
+                background: white;
+            }
+            .content-inner {
+                padding: 1.2cm 1.5cm;
+            }
+            .topic-card, .verse-ref, .exam-tip {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            h2, h3 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+            @page {
+                size: A4;
+                margin: 1.8cm 1.5cm;
+                @bottom-center {
+                    content: "صفحہ " counter(page);
+                    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+                    font-size: 9pt;
+                    color: #4a6741;
+                }
+            }
+            .topic-card, .verse-ref {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Screen styles - greenish theme */
+        body {
+            background: #eef5e8;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Urdu Typesetting', 'Alvi Nastaleeq', serif;
+            color: #2c3a24;
+            line-height: 2.1;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .paper-container {
+            max-width: 1100px;
+            width: 100%;
+            background: #ffffff;
+            margin: 0 auto;
+            box-shadow: 0 8px 25px rgba(60, 80, 40, 0.08);
+            border: none;
+            border-radius: 0;
+        }
+
+        @media screen and (min-width: 800px) {
+            .paper-container {
+                width: 21cm;
+                max-width: 21cm;
+            }
+        }
+
+        .content-inner {
+            padding: 1.6cm 1.6cm;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            text-align: center;
+            border-bottom: 3px solid #95d5b2;
+            display: inline-block;
+            width: auto;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.4rem;
+            line-height: 1.7;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-head {
+            text-align: center;
+            color: #6c9e6f;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+        }
+
+        .part-header {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            margin: 1.8rem 0 1rem 0;
+            text-align: center;
+            border-right: 5px solid #52b788;
+        }
+        .part-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d6a4f;
+            margin: 0;
+            border: none;
+            background: none;
+            padding: 0;
+        }
+        .part-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #4a7c5c;
+        }
+
+        h2 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: #2f855a;
+            margin-top: 1.2rem;
+            margin-bottom: 0.7rem;
+            border-right: 6px solid #74c69d;
+            padding-right: 1rem;
+            background: linear-gradient(to left, #f2f9ec, transparent);
+            border-radius: 0 12px 12px 0;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #3b6e47;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            padding-right: 0.7rem;
+            border-right: 3px dashed #95d5b2;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        .topic-card {
+            background: #fefef9;
+            margin: 1rem 0;
+            padding: 0.9rem 1.5rem;
+            border-radius: 20px;
+            border-right: 5px solid;
+            box-shadow: 0 2px 10px rgba(60, 80, 40, 0.05);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .topic-card.intro-card { border-right-color: #40916c; background: linear-gradient(135deg, #ffffff, #f2f9ec); }
+        .topic-card.excellence-card { border-right-color: #52b788; background: linear-gradient(135deg, #ffffff, #eef5e5); }
+        .topic-card.blessings-card { border-right-color: #74c69d; background: linear-gradient(135deg, #ffffff, #eafaf1); }
+
+        .verse-ref {
+            background: #e9f5e6;
+            padding: 0.6rem 1rem;
+            border-radius: 20px;
+            margin: 0.8rem 0;
+            font-size: 0.95rem;
+            color: #2d6a4f;
+            font-family: 'Scheherazade New', 'Amiri', serif;
+            font-weight: 500;
+            border-right: 3px solid #74c69d;
+        }
+
+        .arabic-verse {
+            font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            background: #f6faf3;
+            padding: 0.7rem;
+            border-radius: 16px;
+            text-align: center;
+            color: #2d6a4f;
+            margin: 0.8rem 0;
+            border: none;
+        }
+
+        p {
+            margin-bottom: 0.7rem;
+            line-height: 2.1;
+            font-size: 1rem;
+            color: #2e3b2c;
+        }
+
+        ul, ol {
+            margin-bottom: 0.7rem;
+            padding-right: 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 2;
+            color: #2e3b2c;
+        }
+
+        .point-item {
+            background: #fafef5;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 12px;
+            border-right: 3px solid #95d5b2;
+        }
+
+        .important-note {
+            background: #faf0dd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 20px;
+            margin: 1rem 0;
+            border-right: 4px solid #e0b070;
+        }
+
+        .exam-tip {
+            background: linear-gradient(135deg, #eaf8e6, #d9f0d0);
+            padding: 0.85rem 1.3rem;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: 700;
+            margin: 1.8rem 0 0.2rem;
+            border: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            color: #2a6b47;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.75rem;
+            color: #86a788;
+            border-top: 1px solid #ddebd8;
+            padding-top: 1rem;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;
+        }
+
+        @media (max-width: 700px) {
+            .content-inner {
+                padding: 1rem;
+            }
+            .main-title {
+                font-size: 1.5rem;
+            }
+            h2 {
+                font-size: 1.35rem;
+            }
+            .part-header h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="paper-container">
+    <div class="content-inner">
+        <div class="title-wrapper">
+            <div class="main-title">30 نمبر کے سوال کے لیے جامع مٹیریل</div>
+            <div class="sub-head">(تین حصے، ہر حصہ 10 نمبر) | سورہ البقرہ کی روشنی میں</div>
+        </div>
+
+        <!-- ==================== حصہ اول: بنی اسرائیل کا تعارف ==================== -->
+        <div class="part-header">
+            <h2>📜 حصہ اول: بنی اسرائیل کا تعارف — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 40-60 وغیرہ)</p>
+        </div>
+
+        <div class="topic-card intro-card">
+            <h3>1۔ لغوی و اصطلاحی مفہوم (Meaning)</h3>
+            <ul>
+                <li><strong>بنی اسرائیل کا مطلب:</strong> "بنی" کے معنی ہیں اولاد یا بیٹے، اور <strong>"اسرائیل"</strong> حضرت یعقوب علیہ السلام کا لقب تھا۔ عبرانی زبان میں اسرائیل کا مطلب "اللہ کا بندہ" (عبد اللہ) ہے۔</li>
+                <li><strong>تعریف:</strong> حضرت یعقوب علیہ السلام کی اولاد اور ان کی نسل سے چلنے والے بارہ (12) قبیلوں کو تاریخ اور قرآن کی اصطلاح میں "بنی اسرائیل" کہا جاتا ہے۔</li>
+            </ul>
+
+            <h3>2۔ تاریخی پس منظر (Historical Background)</h3>
+            <ul>
+                <li><strong>آغاز:</strong> اس قوم کا آغاز حضرت یعقوبؑ اور ان کے بارہ بیٹوں (جن میں حضرت یوسف علیہ السلام بھی شامل تھے) سے ہوا۔ حضرت یوسفؑ کے دورِ حکومت میں یہ پورا خاندان کنعان (فلسطین) سے ہجرت کر کے مصر میں آباد ہو گیا۔</li>
+                <li><strong>فرعون کی غلامی:</strong> مصر میں صدیوں تک رہنے کے بعد وہاں کے قبطی بادشاہوں (فرعونوں) نے بنی اسرائیل کو اپنا غلام بنا لیا اور ان پر شدید مظالم ڈھائے (ان کے بیٹوں کو قتل کرنا اور بیٹیوں کو زندہ رکھنا)۔</li>
+                <li><strong>آزادی اور عروج:</strong> اللہ تعالیٰ نے بنی اسرائیل کی ہدایت اور نجات کے لیے <strong>حضرت موسیٰ علیہ السلام</strong> کو مبعوث فرمایا۔ حضرت موسیٰؑ انہیں فرعون کی غلامی سے نکال کر بحیرہ احمر (سمندر) پار کروا کے جزیرہ نما سینا لے آئے، جہاں سے ان کے ایک نئے سنہری دور کا آغاز ہوا۔</li>
+            </ul>
+
+            <h3>3۔ قرآن مجید میں اہمیت</h3>
+            <div class="point-item">
+                <p>قرآن مجید کی سب سے طویل سورت "سورہ البقرہ" کا ایک بہت بڑا حصہ بنی اسرائیل کے تذکرے پر مشتمل ہے۔ اللہ تعالیٰ نے اس سورت میں بار بار <strong>"يَا بَنِي إِسْرَائِيلَ"</strong> (اے بنی اسرائیل!) کہہ کر انہیں مخاطب کیا ہے، تاکہ امتِ محمدیہ ان کی تاریخ، عروج و زوال اور ان کی غلطیوں سے سبق حاصل کر سکے۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ دوم: بنی اسرائیل کی وجۂ فضیلت ==================== -->
+        <div class="part-header">
+            <h2>⭐ حصہ دوم: بنی اسرائیل کی وجۂ فضیلت — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 47, 122)</p>
+        </div>
+
+        <div class="topic-card excellence-card">
+            <h3>1۔ عالمی فضیلت کا قرآنی اعلان</h3>
+            <div class="verse-ref">📖 سورہ البقرہ (آیت 47)</div>
+            <div class="arabic-verse" style="font-size:1.2rem;">
+                يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
+            </div>
+            <p><strong>ترجمہ:</strong> "اے بنی اسرائیل! میری اس نعمت کو یاد کرو جو میں نے تم پر کی اور یہ کہ میں نے تمہیں دنیا جہان والوں پر فضیلت دی تھی۔"</p>
+
+            <h3>2۔ فضیلت اور برتری کی بنیادی وجوہات</h3>
+            <p>بنی اسرائیل کو درج ذیل بنیادوں پر دوسری قوموں پر فضیلت دی گئی تھی:</p>
+            <ul>
+                <li><strong>انبیاء کا تسلسل (صاحبِ کتاب قوم):</strong> کائنات کی تاریخ میں سب سے زیادہ انبیاء اور رسول بنی اسرائیل میں مبعوث کیے گئے۔ حضرت یوسفؑ، حضرت موسیٰؑ، حضرت ہارونؑ، حضرت داؤدؑ، حضرت سلیمانؑ، حضرت زکریاؑ، حضرت یحییٰؑ اور حضرت عیسیٰ علیہ السلام جیسے جلیل القدر انبیاء اسی قوم سے تھے۔ اللہ نے انہیں تورات، زبور اور انجیل جیسی مقدس کتابیں عطا فرمائیں۔</li>
+                <li><strong>دنیا کی امامت و قیادت:</strong> اللہ نے طویل عرصے تک دنیا کی ملوکیت (بادشاہت) اور مذہبی امامت و قیادت بنی اسرائیل کے سپرد رکھی۔ وہ زمین پر اللہ کے دین کے نمائندے تھے۔</li>
+                <li><strong>توحید کے علمبردار:</strong> جب پوری دنیا شرک، بت پرستی اور جہالت کے اندھیروں میں ڈوبی ہوئی تھی، اس وقت بنی اسرائیل ہی واحد قوم تھی جس کے پاس توحید کا نور اور آسمانی شریعت موجود تھی۔</li>
+            </ul>
+
+            <h3>3۔ فضیلت کا قانون (ایک اہم نکتہ)</h3>
+            <div class="important-note">
+                <p>بنی اسرائیل کی یہ فضیلت کوئی نسلی یا خاندانی بنیاد پر نہیں تھی، بلکہ <strong>ایمان، اطاعت اور دین کی ذمہ داری</strong> اٹھانے کی وجہ سے تھی۔ جب انہوں نے اللہ کے احکام کی نافرمانی کی، انبیاء کو جھٹلایا اور زمین پر فتنہ پھیلایا، تو اللہ نے ان سے یہ فضیلت چھین کر امتِ محمدیہ (مسلمانوں) کے سپرد کر دی۔</p>
+            </div>
+        </div>
+
+        <!-- ==================== حصہ سوم: بنی اسرائیل پر الٰہی انعامات کا تذکرہ ==================== -->
+        <div class="part-header">
+            <h2>🎁 حصہ سوم: بنی اسرائیل پر الٰہی انعامات کا تذکرہ — 10 نمبر</h2>
+            <p>سورہ البقرہ (آیات 49-60)</p>
+        </div>
+
+        <div class="topic-card blessings-card">
+            <p>سورہ البقرہ میں اللہ تعالیٰ نے بنی اسرائیل پر کیے گئے اپنے بے شمار مادی اور روحانی انعامات کا ذکر فرمایا ہے، جن میں سے بڑے انعامات درج ذیل ہیں:</p>
+
+            <h3>1۔ فرعون کے مظالم سے نجات (آیت 49)</h3>
+            <div class="point-item">
+                <p>اللہ کا سب سے بڑا انعام یہ تھا کہ اس نے بنی اسرائیل کو فرعون کے بدترین عذاب سے نجات دی۔ فرعون ان کے بیٹوں کو ذبح کر دیتا تھا اور عورتوں کو لونڈی بنا کر رکھتا تھا۔ اللہ نے حضرت موسیٰؑ کے ذریعے انہیں اس ذلت سے نکالا۔</p>
+            </div>
+
+            <h3>2۔ سمندر کا پھٹنا اور معجزاتی راستہ (آیت 50)</h3>
+            <p>جب فرعون نے اپنے لشکر کے ساتھ مسلمانوں (بنی اسرائیل) کا پیچھا کیا، تو آگے سمندر تھا اور پیچھے دشمن۔ اللہ نے معجزاتی طور پر سمندر کو درمیان سے پھاڑ کر اس میں بارہ خشک راستے بنا دیے، جن سے بنی اسرائیل باحفاظت گزر گئے اور ان کی آنکھوں کے سامنے فرعون کا پورا لشکر غرق ہو گیا۔</p>
+
+            <h3>3۔ میدانِ تیہ میں بادلوں کا سایہ (آیت 57)</h3>
+            <p>سمندر پار کرنے کے بعد جب بنی اسرائیل "میدانِ تیہ" کے تپتے ہوئے صحرا میں پہنچے، جہاں دور دور تک کوئی درخت یا چھت نہیں تھی، تو اللہ نے اپنی قدرت سے ان کے سروں پر <strong>بادلوں کا سایہ</strong> کر دیا جو انہیں تپتی دھوپ سے بچاتا تھا۔</p>
+
+            <h3>4۔ مَن و سلویٰ کا نزول (آیت 57)</h3>
+            <p>صحرا میں جب ان کے پاس کھانے پینے کا سامان ختم ہو گیا، تو اللہ نے آسمان سے ان کے لیے تیار حلوا نما خوراک <strong>"مَن"</strong> اور بھنے ہوئے بٹیر جیسے پرندے <strong>"سلویٰ"</strong> نازل کیے۔ انہیں بغیر کسی محنت کے روزانہ یہ لذیذ اور پاکیزہ رزق ملتا تھا۔</p>
+
+            <h3>5۔ پتھر سے بارہ چشموں کا جاری ہونا (آیت 60)</h3>
+            <p>جب وہ صحرا میں پیاس سے تڑپنے لگے اور حضرت موسیٰؑ نے اللہ سے پانی مانگا، تو اللہ نے فرمایا کہ اپنا عصا (لاٹھی) ایک پتھر پر مارو۔ جیسے ہی انہوں نے لاٹھی ماری، اس پتھر سے <strong>بارہ چشمے</strong> پھوٹ نکلے، اور بنی اسرائیل کے بارہ قبیلوں نے اپنے اپنے گھاٹ سے سکون کے ساتھ پانی پی لیا۔</p>
+
+            <h3>6۔ توبہ کی قبولیت اور گناہوں کی معافی</h3>
+            <div class="important-note">
+                <p>جب انہوں نے حضرت موسیٰؑ کے کوہِ طور پر جانے کے بعد بچھڑے کی پوجا (شرک) شروع کر دی، جو کہ ایک معاف نہ ہونے والا گناہ تھا، تب بھی اللہ نے ان کی توبہ کے بعد انہیں معاف کر دیا اور ہلاک ہونے سے بچا لیا۔</p>
+            </div>
+        </div>
+
+        <!-- امتحانی ہدایت -->
+        <div class="exam-tip">
+            📌 امتحانی نقطہ نظر: تینوں حصوں کو الگ الگ سرخیوں میں لکھیں۔ ہر حصے میں متعلقہ آیت کا ترجمہ، اہم نکات اور تفصیلی وضاحت پیش کریں۔ بنی اسرائیل کے تعارف میں تاریخی پس منظر، وجہ فضیلت میں تین بنیادی وجوہات اور الٰہی انعامات میں چھ بڑے انعامات ضرور تحریر کریں۔
+        </div>
+
+        <footer>
+            © امتحانی مٹیریل - بنی اسرائیل کا تعارف، وجہ فضیلت، اور الٰہی انعامات | سورہ البقرہ<br>
+            خط: جمل نوری نستعلیق (Jameel Noori Nastaleeq) & عربی کے لیے شہرزادہ / أميری
+        </footer>
+    </div>
+</div>
+</body>
+</html>
